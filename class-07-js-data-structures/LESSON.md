@@ -1,29 +1,40 @@
 # Class 07: ES6 Data Structures & Dynamic Pricing/CRM Rendering
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-06-components-animations/project` |
-| **End result** | `class-07-js-data-structures/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 06: Interactive SaaS Components, Modals & Micro-Animations](../class-06-components-animations/LESSON.md)  
+➡️ পরের ক্লাস: [Class 08: Real-Time Search & Multi-Field Pipeline Filtering](../class-08-search-filter-pipeline/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 06](../class-06-components-animations/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Array, object, function, `filter`, `reduce`, ES module।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. **`public` ফোল্ডার** থেকে Live Server চালু করো।
-2. DevTools Console খোলো এবং চালাও: `const m = await import('/assets/js/crm-logic.js')`
-3. উদাহরণ ডাটা:
-```js
-const clients = [{ name: "Rahim Traders", status: "Lead" }, { name: "Nova Studio", status: "Active Client" }];
-const invoices = [{ amount: 500, status: "Paid" }, { amount: "200", status: "Unpaid" }];
-m.filterClients(clients, "lead");
-m.calculatePaidRevenue(invoices);
-```
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ৬-এর প্রজেক্ট, VS Code, Live Server, Chrome
+
+### শূন্য থেকে ধাপে ধাপে
+1. `public/assets/js` ফোল্ডার বানান।
+2. `crm-logic.js` ও `api.js` ফাইল বানান।
+3. VS Code-এ `public` ফোল্ডারটাই খুলুন (File → Open Folder), তারপর `index.html` Live Server-এ চালান।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| `crm-logic.js` লেখা শেষ হলে | DevTools Console-এ চালান `const m = await import('/assets/js/crm-logic.js')`, তারপর নিজের sample array দিয়ে function পরীক্ষা করুন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- ফাইলে double click করে (`file://`) খুললে module import কাজ করবে না; Live Server লাগবে।
+- Live Server `public` থেকে না চালালে `/assets/...` path পাবে না।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `public/assets/js/crm-logic.js`
 
 ```js
@@ -64,19 +75,42 @@ export function calculatePaidRevenue(invoices) {
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
 ## ⚙️ কিভাবে কাজ করে
-Data → function → নতুন result। মূল array বদলায় না (pure function)। এই ফোল্ডারে `api.js`-ও আছে, সেটা ক্লাস ১০-এ পড়াবে। `crm-logic.js` এখনো `index.html`-এ যুক্ত নয়, তাই Console থেকে চালাচ্ছি।
+Data → function → নতুন result। মূল array বদলায় না (pure function)। এই ফোল্ডারে `api.js`-ও আছে, সেটা ক্লাস ১০-এ শিখবেন। `crm-logic.js` এখনো `index.html`-এ যুক্ত নয়, তাই Console থেকে চালাবেন।
 
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 লাইন ৯–১০ → `ClientsCRM.jsx` search (লাইন ৫৪–৫৭)। লাইন ১৪–১৬ → `Code.gs` `getStats` (লাইন ১৫১–১৫৩)।
+
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>public/assets/js/api.js</code> (নতুন)</summary>
+
+````js
+const API_URL = import.meta.env?.VITE_GAS_WEB_APP_URL ?? globalThis.API_URL;
+
+export async function apiRequest(action, payload = {}, token = "") {
+  const response = await fetch(API_URL, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify({ action, token, payload }),
+  });
+  const data = await response.json();
+  if (!data.success) throw new Error(data.message || "API Request Failed");
+  return data;
+}
+````
+
+</details>
 
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

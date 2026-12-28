@@ -1,24 +1,46 @@
 # Class 03: Tailwind CSS Setup, Design Tokens & Typography
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-02-forms-media/project` |
-| **End result** | `class-03-tailwind-intro/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 02: Lead Capture Forms, Inputs & Native Validation](../class-02-forms-media/LESSON.md)  
+➡️ পরের ক্লাস: [Class 04: Flexbox Navigation & Responsive Grid Layouts](../class-04-flexbox-grid/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 01](../class-01-html5-semantics/LESSON.md) · [ক্লাস 02](../class-02-forms-media/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Tailwind CSS utility class, design token (brand color, font), `@apply`।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. Node.js LTS ইনস্টল করো: `node -v`, `npm -v`।
-2. VS Code extension: **Tailwind CSS IntelliSense**।
-3. ইন্টারনেট রাখো (CDN লাগবে)।
-4. প্রজেক্ট ফোল্ডারে `npm install` (Tailwind **v3**; ক্লাস ১৩-র React অংশে v4 ব্যবহার হবে, দুটো আলাদা)।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ২-এর প্রজেক্ট
+- ইন্টারনেট (Tailwind CDN লোড হবে)
+- Node.js LTS (20 বা নতুন) — nodejs.org থেকে
+- VS Code extension: Tailwind CSS IntelliSense
+
+### শূন্য থেকে ধাপে ধাপে
+1. Node.js ইনস্টল করে নতুন terminal-এ `node -v` ও `npm -v` চালান।
+2. প্রজেক্টের মূল ফোল্ডারে `package.json` বানান।
+3. `npm install` চালান (`node_modules` তৈরি হবে)।
+4. `.gitignore` ফাইল বানিয়ে তাতে `node_modules` লিখুন।
+5. `tailwind.config.js` ও `src/input.css` বানান।
+6. `public/index.html` আপডেট করুন ও Live Server-এ দেখুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| CDN দিয়ে পেজ তৈরি হয়ে যাওয়ার পরে (ঐচ্ছিক, আসল build শিখতে) | `npx tailwindcss -i ./src/input.css -o ./public/assets/css/output.css --watch` চালান, তারপর `index.html` থেকে CDN script সরিয়ে `<link rel="stylesheet" href="assets/css/output.css">` দিন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- ইন্টারনেট না থাকলে CDN লোড হবে না, পেজ style ছাড়া দেখাবে।
+- `npm` চেনে না বললে Node ইনস্টলের পর terminal বন্ধ করে আবার খুলুন।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `public/index.html` (ফাইলের লাইন 1–28)
 
 ```html
@@ -74,7 +96,38 @@ Tailwind CSS utility class, design token (brand color, font), `@apply`।
 
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
-#### 📄 `public/index.html` (ফাইলের লাইন 30–70)
+#### 📄 `public/index.html` (ফাইলের লাইন 30–44)
+
+```html
+    <section id="features" class="grid md:grid-cols-3 gap-6 mb-20">
+      <article class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold mb-2">Multi-Tenant Client CRM</h3>
+        <p class="text-sm text-slate-600">Track leads, proposals, and active clients in isolated workspaces.</p>
+      </article>
+      <article class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold mb-2">Gemini AI Follow-Up Assistant</h3>
+        <p class="text-sm text-slate-600">Draft tailored B2B follow-up emails in one click.</p>
+      </article>
+      <article class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold mb-2">Invoices & Outbound Webhooks</h3>
+        <p class="text-sm text-slate-600">Generate invoices and trigger Zapier, Make, or Slack events automatically.</p>
+      </article>
+    </section>
+
+```
+
+**লাইন বাই লাইন ব্যাখ্যা:**
+
+- **লাইন 30** `<section id="features" class="grid md:grid-cols-3 gap-6 mb-20">` — Features section; nav-এর `#features` লিংক এখানে আসে। মোবাইলে ১, `md`-তে ৩ কলাম।
+- **লাইন 31** `<article class="bg-white p-6 rounded-2xl border border-slate-200">` — Feature card: সাদা ব্যাকগ্রাউন্ড, padding, গোল কোণা, border।
+- **লাইন 32** `<h3 class="font-bold mb-2">Multi-Tenant Client CRM</h3>` — Card-এর শিরোনাম।
+- **লাইন 33** `<p class="text-sm text-slate-600">Track leads, proposals, and active clients in isolated workspaces.</p>` — ছোট ধূসর বর্ণনা।
+- **লাইন 35–38** `<article class="bg-white p-6 rounded-2xl border border-slate-200">` … — দ্বিতীয় card: AI Follow-Up।
+- **লাইন 39–42** `<article class="bg-white p-6 rounded-2xl border border-slate-200">` … — তৃতীয় card: Invoices ও Webhooks।
+
+*(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
+
+#### 📄 `public/index.html` (ফাইলের লাইন 45–85)
 
 ```html
     <section id="pricing" class="grid md:grid-cols-3 gap-6">
@@ -122,23 +175,23 @@ Tailwind CSS utility class, design token (brand color, font), `@apply`।
 
 **লাইন বাই লাইন ব্যাখ্যা:**
 
-- **লাইন 30** `<section id="pricing" class="grid md:grid-cols-3 gap-6">` — `grid md:grid-cols-3 gap-6` — মোবাইলে ১ কলাম, `md` থেকে ৩ কলাম।
-- **লাইন 31** `<article class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:-translate-y-1 transition">` — Pricing card: border, shadow, `hover:-translate-y-1` hover-এ একটু ওপরে ওঠে।
-- **লাইন 32** `<h2 class="text-2xl font-bold">Free</h2>` — প্ল্যানের নাম।
-- **লাইন 33** `<p class="text-3xl font-extrabold text-blue-600 my-3">$0</p>` — দাম, বড় ও bold।
-- **লাইন 34** `<p class="text-sm text-slate-500 mb-6">Up to 5 Clients • Basic CRM</p>` — সীমা/বর্ণনা।
-- **লাইন 35** `<ul class="space-y-2 text-sm mb-8">` — `space-y-2` item-গুলোর মাঝে ফাঁক।
-- **লাইন 36–38** `<li>✓ Client Directory</li>` … — Free-র feature তালিকা।
-- **লাইন 40** `<a href="login.html" class="block text-center py-2.5 rounded-lg border border-blue-600 text-blue-600 font-s...` — Outline button।
-- **লাইন 43** `<article class="bg-white p-8 rounded-2xl border-2 border-blue-600 shadow-md hover:-translate-y-1 transition">` — Pro card — `border-2 border-blue-600` দিয়ে হাইলাইট।
-- **লাইন 44** `<span class="text-xs font-bold uppercase text-blue-600">Most Popular</span>` — "Most Popular" label।
-- **লাইন 45–47** `<h2 class="text-2xl font-bold">Pro</h2>` … — Pro-র নাম, দাম, বর্ণনা।
-- **লাইন 48–51** `<ul class="space-y-2 text-sm mb-8">` … — Pro-র feature তালিকা।
-- **লাইন 53** `<a href="login.html" class="block text-center py-2.5 rounded-lg bg-blue-600 text-white font-semibold hover:...` — Filled (প্রধান) button।
-- **লাইন 56–59** `<article class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:-translate-y-1 transition">` … — Business card-এর শুরু, নাম, দাম, বর্ণনা।
-- **লাইন 60–63** `<ul class="space-y-2 text-sm mb-8">` … — Business-এর feature তালিকা।
-- **লাইন 65** `<a href="login.html" class="block text-center py-2.5 rounded-lg border border-blue-600 text-blue-600 font-s...` — Business button।
-- **লাইন 70** `</html>` — পেজ শেষ।
+- **লাইন 45** `<section id="pricing" class="grid md:grid-cols-3 gap-6">` — `grid md:grid-cols-3 gap-6` — মোবাইলে ১ কলাম, `md` থেকে ৩ কলাম।
+- **লাইন 46** `<article class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:-translate-y-1 transition">` — Pricing card: border, shadow, `hover:-translate-y-1` hover-এ একটু ওপরে ওঠে।
+- **লাইন 47** `<h2 class="text-2xl font-bold">Free</h2>` — প্ল্যানের নাম।
+- **লাইন 48** `<p class="text-3xl font-extrabold text-blue-600 my-3">$0</p>` — দাম, বড় ও bold।
+- **লাইন 49** `<p class="text-sm text-slate-500 mb-6">Up to 5 Clients • Basic CRM</p>` — সীমা/বর্ণনা।
+- **লাইন 50** `<ul class="space-y-2 text-sm mb-8">` — `space-y-2` item-গুলোর মাঝে ফাঁক।
+- **লাইন 51–53** `<li>✓ Client Directory</li>` … — Free-র feature তালিকা।
+- **লাইন 55** `<a href="login.html" class="block text-center py-2.5 rounded-lg border border-blue-600 text-blue-600 font-s...` — Outline button।
+- **লাইন 58** `<article class="bg-white p-8 rounded-2xl border-2 border-blue-600 shadow-md hover:-translate-y-1 transition">` — Pro card — `border-2 border-blue-600` দিয়ে হাইলাইট।
+- **লাইন 59** `<span class="text-xs font-bold uppercase text-blue-600">Most Popular</span>` — "Most Popular" label।
+- **লাইন 60–62** `<h2 class="text-2xl font-bold">Pro</h2>` … — Pro-র নাম, দাম, বর্ণনা।
+- **লাইন 63–66** `<ul class="space-y-2 text-sm mb-8">` … — Pro-র feature তালিকা।
+- **লাইন 68** `<a href="login.html" class="block text-center py-2.5 rounded-lg bg-blue-600 text-white font-semibold hover:...` — Filled (প্রধান) button।
+- **লাইন 71–74** `<article class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:-translate-y-1 transition">` … — Business card-এর শুরু, নাম, দাম, বর্ণনা।
+- **লাইন 75–78** `<ul class="space-y-2 text-sm mb-8">` … — Business-এর feature তালিকা।
+- **লাইন 80** `<a href="login.html" class="block text-center py-2.5 rounded-lg border border-blue-600 text-blue-600 font-s...` — Business button।
+- **লাইন 85** `</html>` — পেজ শেষ।
 
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
@@ -248,21 +301,117 @@ module.exports = {
 ```bash
 npx tailwindcss -i ./src/input.css -o ./public/assets/css/output.css --watch
 ```
-তারপর CDN `<script>` সরিয়ে `<link rel="stylesheet" href="assets/css/output.css">` দাও।
+তারপর CDN `<script>` সরিয়ে `<link rel="stylesheet" href="assets/css/output.css">` দিন।
 
-> ⚠️ Nav-এ `#features` লিংক আছে কিন্তু এই ভার্সনে features section নেই। ক্লাস ৪-এ grid দিয়ে সেটা যোগ করাবো। `login.html` এখনো unstyled।
+> ℹ️ `login.html` এখনো unstyled; সেটা অ্যাসাইনমেন্ট।
 
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 লাইন ১২ (`max-w-6xl mx-auto`), লাইন ৩০ (responsive grid), pricing card pattern — React ভার্সনেও একই।
+
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>public/index.html</code> (বদলেছে)</summary>
+
+````html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClientFlow Pro — AI-Powered Business & Client Management SaaS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-blue-600">ClientFlow Pro</a>
+      <div class="flex items-center gap-6">
+        <a href="#features" class="text-sm font-medium hover:text-blue-600">Features</a>
+        <a href="#pricing" class="text-sm font-medium hover:text-blue-600">Pricing</a>
+        <a href="login.html" class="px-4 py-2 rounded-lg bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition">Sign In</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-16">
+    <section class="text-center max-w-3xl mx-auto mb-20">
+      <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-semibold mb-4">AI-Powered Agency & Freelancer OS</span>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6">Close Leads Faster & Automate Client Operations</h1>
+      <p class="text-lg text-slate-600 mb-8">Manage leads, projects, invoices, webhooks, and AI follow-ups from one unified workspace.</p>
+      <a href="login.html" class="inline-block px-8 py-4 rounded-xl bg-blue-600 text-white font-semibold shadow-lg hover:bg-blue-700 transition">Launch Workspace</a>
+    </section>
+
+    <section id="features" class="grid md:grid-cols-3 gap-6 mb-20">
+      <article class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold mb-2">Multi-Tenant Client CRM</h3>
+        <p class="text-sm text-slate-600">Track leads, proposals, and active clients in isolated workspaces.</p>
+      </article>
+      <article class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold mb-2">Gemini AI Follow-Up Assistant</h3>
+        <p class="text-sm text-slate-600">Draft tailored B2B follow-up emails in one click.</p>
+      </article>
+      <article class="bg-white p-6 rounded-2xl border border-slate-200">
+        <h3 class="font-bold mb-2">Invoices & Outbound Webhooks</h3>
+        <p class="text-sm text-slate-600">Generate invoices and trigger Zapier, Make, or Slack events automatically.</p>
+      </article>
+    </section>
+
+    <section id="pricing" class="grid md:grid-cols-3 gap-6">
+      <article class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:-translate-y-1 transition">
+        <h2 class="text-2xl font-bold">Free</h2>
+        <p class="text-3xl font-extrabold text-blue-600 my-3">$0</p>
+        <p class="text-sm text-slate-500 mb-6">Up to 5 Clients • Basic CRM</p>
+        <ul class="space-y-2 text-sm mb-8">
+          <li>✓ Client Directory</li>
+          <li>✓ 1 Workspace</li>
+          <li>✓ Manual Follow-ups</li>
+        </ul>
+        <a href="login.html" class="block text-center py-2.5 rounded-lg border border-blue-600 text-blue-600 font-semibold hover:bg-blue-50">Choose Free</a>
+      </article>
+
+      <article class="bg-white p-8 rounded-2xl border-2 border-blue-600 shadow-md hover:-translate-y-1 transition">
+        <span class="text-xs font-bold uppercase text-blue-600">Most Popular</span>
+        <h2 class="text-2xl font-bold">Pro</h2>
+        <p class="text-3xl font-extrabold text-blue-600 my-3">$19/mo</p>
+        <p class="text-sm text-slate-500 mb-6">Unlimited Clients • AI Replies</p>
+        <ul class="space-y-2 text-sm mb-8">
+          <li>✓ Gemini AI Lead Replies</li>
+          <li>✓ Automated Invoices</li>
+          <li>✓ Webhook Triggers</li>
+        </ul>
+        <a href="login.html" class="block text-center py-2.5 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700">Choose Pro</a>
+      </article>
+
+      <article class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:-translate-y-1 transition">
+        <h2 class="text-2xl font-bold">Business</h2>
+        <p class="text-3xl font-extrabold text-blue-600 my-3">$49/mo</p>
+        <p class="text-sm text-slate-500 mb-6">Multi-User Team • Admin Controls</p>
+        <ul class="space-y-2 text-sm mb-8">
+          <li>✓ Unlimited Team Roles</li>
+          <li>✓ Custom Webhooks</li>
+          <li>✓ Priority Analytics</li>
+        </ul>
+        <a href="login.html" class="block text-center py-2.5 rounded-lg border border-blue-600 text-blue-600 font-semibold hover:bg-blue-50">Choose Business</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
+````
+
+</details>
 
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

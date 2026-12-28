@@ -1,24 +1,42 @@
 # Class 01: Semantic HTML5 & SaaS Landing Page Skeleton
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-00-starter/project` |
-| **End result** | `class-01-html5-semantics/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ এটাই প্রথম ক্লাস  
+➡️ পরের ক্লাস: [Class 02: Lead Capture Forms, Inputs & Native Validation](../class-02-forms-media/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Semantic HTML দিয়ে ClientFlow Pro-র landing page-এর কঙ্কাল (skeleton)। এখনো কোনো CSS নেই, শুধু structure।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. VS Code ইনস্টল করো, সাথে **Live Server** extension।
-2. Git ইনস্টল করো, `git --version` দিয়ে চেক করো।
-3. `class-00-starter/project` স্টুডেন্টদের দাও (logo, favicon, database schema)।
-4. Chrome-এ DevTools (F12) → Elements ট্যাব দেখানোর জন্য প্রস্তুত থাকো।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- কম্পিউটার (Windows/Mac/Linux) ও ইন্টারনেট
+- VS Code (code.visualstudio.com থেকে)
+- VS Code extension: Live Server
+- Google Chrome
+- Git (git-scm.com থেকে)
+
+### শূন্য থেকে ধাপে ধাপে
+1. VS Code, Chrome ও Git ইনস্টল করুন।
+2. VS Code-এর Extensions (Ctrl+Shift+X) থেকে Live Server ইনস্টল করুন।
+3. Terminal-এ `git --version` লিখে দেখুন version আসে কি না।
+4. প্রথমবার Git ব্যবহার করলে নিজের নাম ও email সেট করুন: `git config --global user.name "Your Name"` এবং `git config --global user.email "you@example.com"`।
+5. `clientflow-pro` নামে ফোল্ডার বানান, তার ভেতরে `public` ও `public/assets/images` ফোল্ডার বানান।
+6. `clientflow-pro` ফোল্ডারটা VS Code-এ খুলুন, তারপর `git init` চালান।
+7. নিচের "এই ক্লাসের সম্পূর্ণ ফাইল" অংশ থেকে `favicon.svg` ও `logo.svg` বানান।
+8. `public/index.html` ফাইল বানিয়ে কোড লেখা শুরু করুন।
+9. ফাইলে right click → Open with Live Server।
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- ফাইলের নাম `index.html.txt` হয়ে গেলে পেজ খুলবে না।
+- ছবি/favicon না দেখালে path মিলিয়ে দেখুন: `public/assets/images/`।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `public/index.html`
 
 ```html
@@ -94,10 +112,10 @@ Semantic HTML দিয়ে ClientFlow Pro-র landing page-এর কঙ্�
 - **লাইন 14** `<ul>` — `ul` — মেনুর তালিকা।
 - **লাইন 15** `<li><a href="#features">Features</a></li>` — `#features` anchor — একই পেজের `id="features"` সেকশনে স্ক্রল করে।
 - **লাইন 16** `<li><a href="#pricing">Pricing</a></li>` — `#pricing` সেকশনে যায়।
-- **লাইন 17** `<li><a href="login.html">Sign In</a></li>` — `login.html` পেজে যায় (ক্লাস ২-এ বানাবো; আজ ক্লিক করলে 404 আসবে)।
+- **লাইন 17** `<li><a href="login.html">Sign In</a></li>` — `login.html` পেজে যায় (আজ ছোট placeholder পেজ; আসল form ক্লাস ২-এ)।
 - **লাইন 21** `<main>` — `main` — পেজের মূল কনটেন্ট, একটা পেজে একটাই।
 - **লাইন 22** `<section id="hero">` — Hero section — প্রথম দেখায় যা বিক্রি করে।
-- **লাইন 23** `<h1>Close Leads Faster & Automate Client Operations</h1>` — `h1` — পেজের প্রধান শিরোনাম, একটাই রাখবে।
+- **লাইন 23** `<h1>Close Leads Faster & Automate Client Operations</h1>` — `h1` — পেজের প্রধান শিরোনাম, একটাই রাখবেন।
 - **লাইন 24** `<p>Manage leads, projects, invoices, webhooks, and AI follow-ups from one unified workspace.</p>` — প্রোডাক্ট কী করে তা এক লাইনে।
 - **লাইন 25** `<a href="login.html">Launch Workspace</a>` — CTA (Call To Action) লিংক।
 - **লাইন 27** `<section id="features">` — Features section; `id` দিয়ে nav লিংক একে খুঁজে পায়।
@@ -120,7 +138,7 @@ Semantic HTML দিয়ে ClientFlow Pro-র landing page-এর কঙ্�
 ## ⚙️ কিভাবে কাজ করে
 ব্রাউজার ওপর থেকে নিচে HTML পড়ে DOM tree বানায়। Semantic tag দেখতে `div`-এর মতোই, কিন্তু অর্থ বহন করে — SEO ও accessibility ভালো হয়।
 
-## ▶️ চালিয়ে দেখাও
+## ▶️ চালিয়ে দেখুন
 `public/index.html`-এ right click → **Open with Live Server**।
 
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
@@ -130,14 +148,56 @@ Semantic HTML দিয়ে ClientFlow Pro-র landing page-এর কঙ্�
 ## ⚠️ সাধারণ ভুল
 একাধিক `h1`, সব জায়গায় `div`, `href="#pricing"` দিয়ে `id="pricing"` না দেওয়া।
 
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>public/assets/images/favicon.svg</code> (নতুন)</summary>
+
+````xml
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1b5ef5"/><text x="32" y="43" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#fff">CF</text></svg>
+````
+
+</details>
+
+<details><summary><code>public/assets/images/logo.svg</code> (নতুন)</summary>
+
+````xml
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48"><rect width="44" height="44" x="2" y="2" rx="12" fill="#1b5ef5"/><text x="24" y="31" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">CF</text><text x="58" y="31" font-family="Poppins, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">ClientFlow Pro</text></svg>
+````
+
+</details>
+
+<details><summary><code>public/login.html</code> (নতুন)</summary>
+
+````html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — ClientFlow Pro</title>
+</head>
+<body>
+  <main>
+    <h1>Sign In</h1>
+    <p>The sign-in form is built in Class 02.</p>
+    <a href="index.html">Back to home</a>
+  </main>
+</body>
+</html>
+````
+
+</details>
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

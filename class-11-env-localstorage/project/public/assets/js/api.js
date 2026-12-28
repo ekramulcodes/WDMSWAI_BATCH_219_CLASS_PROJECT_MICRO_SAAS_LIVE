@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_GAS_WEB_APP_URL;
+const API_URL = import.meta.env?.VITE_GAS_WEB_APP_URL ?? globalThis.API_URL;
 
 export async function apiRequest(action, payload = {}, token = "") {
   const response = await fetch(API_URL, {

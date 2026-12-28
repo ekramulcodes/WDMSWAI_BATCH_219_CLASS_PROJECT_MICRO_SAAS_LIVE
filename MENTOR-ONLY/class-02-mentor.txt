@@ -1,0 +1,65 @@
+মেন্টর প্রস্তুতি — Class 02: Lead Capture Forms, Inputs & Native Validation
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- ৩ অক্ষরের password ও ভুল email দিয়ে validation বার্তা দেখান।
+- URL-এ password দেখিয়ে বোঝান কেন login-এ GET ব্যবহার করা যায় না।
+- স্টুডেন্টদের STUDENT-SETUP/class-02-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Form কী
+[ ] 2. GET বনাম POST
+[ ] 3. label ও input সংযোগ
+[ ] 4. Input type
+[ ] 5. name, value, id
+[ ] 6. Native validation
+[ ] 7. select ও button
+[ ] 8. Role ধারণা
+[ ] 9. Media (পরিচিতি)
+
+------------------------------------------------------------
+টপিক 1: Form কী
+
+User-এর কাছ থেকে তথ্য নেওয়ার ব্যবস্থা। action কোথায় যাবে, method কিভাবে যাবে।
+
+------------------------------------------------------------
+টপিক 2: GET বনাম POST
+
+GET ডাটা URL-এ যোগ করে; history ও server log-এ থেকে যায়, তাই search-এর জন্য ভালো, password-এর জন্য নয়। POST body-তে পাঠায়। POST নিজে encryption নয়; নিরাপত্তার জন্য HTTPS লাগে।
+
+------------------------------------------------------------
+টপিক 3: label ও input সংযোগ
+
+label for = input id। লাভ: label ক্লিকে focus, screen reader নাম পড়ে। placeholder label-এর বিকল্প নয়।
+
+------------------------------------------------------------
+টপিক 4: Input type
+
+email, password, number, url, date, checkbox। সঠিক type দিলে মোবাইলে উপযুক্ত keyboard ও validation পাওয়া যায়।
+
+------------------------------------------------------------
+টপিক 5: name, value, id
+
+id পেজে খোঁজার জন্য; name server-এ পাঠানোর key; value পাঠানো মান। name না থাকলে ডাটা যায় না।
+
+------------------------------------------------------------
+টপিক 6: Native validation
+
+required, minlength, maxlength, pattern, type। submit-এর সময় ব্রাউজার নিজে চেক করে। DevTools দিয়ে এটা সরানো যায়, তাই server-এও যাচাই দরকার।
+
+------------------------------------------------------------
+টপিক 7: select ও button
+
+select-option দিয়ে নির্দিষ্ট পছন্দ। form-এর ভেতরে button-এর default type submit; শুধু ক্লিকের জন্য হলে type="button"।
+
+------------------------------------------------------------
+টপিক 8: Role ধারণা
+
+agency_owner, team_member, admin — পরে কে কী দেখবে তা ঠিক করবে। মনে করিয়ে দিন: user নিজে role বেছে নেওয়া শুধু demo; আসল অ্যাপে এটা server ঠিক করে।
+
+------------------------------------------------------------
+টপিক 9: Media (পরিচিতি)
+
+img (src, alt), video, audio। alt ছবি না দেখলে বা screen reader-এর জন্য।

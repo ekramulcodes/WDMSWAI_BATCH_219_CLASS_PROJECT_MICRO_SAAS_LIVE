@@ -1,0 +1,61 @@
+মেন্টর প্রস্তুতি — Class 01: Semantic HTML5 & SaaS Landing Page Skeleton
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- স্টুডেন্টদের class-00-starter/project দিন (logo, favicon, database schema)।
+- DevTools → Elements ট্যাবে DOM দেখানোর প্রস্তুতি রাখুন।
+- স্টুডেন্টদের STUDENT-SETUP/class-01-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. HTML কী ও ডকুমেন্টের গঠন
+[ ] 2. Tag, element ও attribute
+[ ] 3. head-এর meta tag
+[ ] 4. Semantic element
+[ ] 5. Heading hierarchy
+[ ] 6. Link ও anchor
+[ ] 7. List, entity ও accessibility
+[ ] 8. Business প্রেক্ষাপট
+
+------------------------------------------------------------
+টপিক 1: HTML কী ও ডকুমেন্টের গঠন
+
+HTML হলো পেজের কাঠামো বলার ভাষা (markup), programming language নয়। গঠন: DOCTYPE → html → head (পেজ সম্পর্কে তথ্য) → body (যা দেখা যায়)। DOCTYPE না দিলে ব্রাউজার পুরোনো quirks mode-এ যেতে পারে।
+উদাহরণ: বাড়ির নকশা। HTML দেয়াল-দরজা, CSS রং, JavaScript সুইচ।
+
+------------------------------------------------------------
+টপিক 2: Tag, element ও attribute
+
+Tag হলো <p>, </p>; পুরো অংশটা element; attribute হলো বাড়তি তথ্য (href, id, lang)। কিছু element-এর closing tag নেই (meta, link, br, input)।
+
+------------------------------------------------------------
+টপিক 3: head-এর meta tag
+
+charset=UTF-8 বাংলা ও বিশেষ চিহ্ন ঠিক রাখে। viewport না থাকলে মোবাইল desktop প্রস্থ ধরে ছোট করে দেখায়। description সার্চ রেজাল্টে আসতে পারে। title ট্যাবে ও সার্চে দেখায়। favicon ট্যাবের আইকন।
+
+------------------------------------------------------------
+টপিক 4: Semantic element
+
+header, nav, main, section, article, footer — নাম থেকেই অর্থ বোঝা যায়। div-ও দেখতে একই, কিন্তু অর্থ নেই। লাভ: screen reader সরাসরি অংশে যেতে পারে, search engine গঠন বোঝে, কোড পড়া সহজ।
+প্রশ্ন: section আর article-এর পার্থক্য? → article আলাদা করে তুলে নিলেও অর্থ থাকে (একটা feature card, blog post); section হলো পেজের একটা বিষয়ভিত্তিক অংশ।
+
+------------------------------------------------------------
+টপিক 5: Heading hierarchy
+
+h1 পেজের প্রধান বিষয় (একটি), h2 অংশ, h3 উপ-অংশ। বড় দেখানোর জন্য heading বেছে নেওয়া ভুল; আকার CSS দিয়ে হয়।
+
+------------------------------------------------------------
+টপিক 6: Link ও anchor
+
+a href="page.html" অন্য পেজ; href="#id" একই পেজের অংশ; পূর্ণ URL বাইরের সাইট। relative path বর্তমান ফাইল থেকে গোনা হয়।
+
+------------------------------------------------------------
+টপিক 7: List, entity ও accessibility
+
+ul (bullet), ol (সংখ্যা), li item। &copy;, &lt; হলো entity। lang ও aria-label সহায়ক প্রযুক্তিকে সাহায্য করে।
+
+------------------------------------------------------------
+টপিক 8: Business প্রেক্ষাপট
+
+Landing page-এর ক্রম: সমস্যা ও সমাধান (hero) → feature → price → action। তিনটা প্ল্যান পুরো কোর্সে ব্যবহার হবে।

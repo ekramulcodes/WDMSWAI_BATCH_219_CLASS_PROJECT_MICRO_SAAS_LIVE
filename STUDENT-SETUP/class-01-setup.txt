@@ -1,0 +1,28 @@
+Title: Class 01: Semantic HTML5 & SaaS Landing Page Skeleton — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Semantic HTML দিয়ে ClientFlow Pro-র landing page-এর কঙ্কাল (skeleton)। এখনো কোনো CSS নেই, শুধু structure।
+
+আগে কোনো ক্লাস জানা দরকার নেই।
+
+শুরুতে যা লাগবে:
+- কম্পিউটার (Windows/Mac/Linux) ও ইন্টারনেট
+- VS Code (code.visualstudio.com থেকে)
+- VS Code extension: Live Server
+- Google Chrome
+- Git (git-scm.com থেকে)
+
+ধাপে ধাপে:
+1. VS Code, Chrome ও Git ইনস্টল করুন।
+2. VS Code-এর Extensions (Ctrl+Shift+X) থেকে Live Server ইনস্টল করুন।
+3. Terminal-এ git --version লিখে দেখুন version আসে কি না।
+4. প্রথমবার Git ব্যবহার করলে নিজের নাম ও email সেট করুন: git config --global user.name "Your Name" এবং git config --global user.email "you@example.com"।
+5. clientflow-pro নামে ফোল্ডার বানান, তার ভেতরে public ও public/assets/images ফোল্ডার বানান।
+6. clientflow-pro ফোল্ডারটা VS Code-এ খুলুন, তারপর git init চালান।
+7. নিচের "এই ক্লাসের সম্পূর্ণ ফাইল" অংশ থেকে favicon.svg ও logo.svg বানান।
+8. public/index.html ফাইল বানিয়ে কোড লেখা শুরু করুন।
+9. ফাইলে right click → Open with Live Server।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- ফাইলের নাম index.html.txt হয়ে গেলে পেজ খুলবে না।
+- ছবি/favicon না দেখালে path মিলিয়ে দেখুন: public/assets/images/।

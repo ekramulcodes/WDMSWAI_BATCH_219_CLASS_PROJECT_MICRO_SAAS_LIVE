@@ -3,12 +3,12 @@ Description: Apps Script থেকে Gemini API দিয়ে client follow-u
 
 1. AI Prompt উন্নতি
 Class: 21
-Description: prompt-এ tone (formal/friendly), ভাষা ও সর্বোচ্চ শব্দসংখ্যা যোগ করো; ২টি আলাদা output তুলনা করো। API key জমা দেবে না।
+Description: prompt-এ tone (formal/friendly), ভাষা ও সর্বোচ্চ শব্দসংখ্যা যোগ করুন; ২টি আলাদা output তুলনা করুন। API key জমা দেবেন না।
 Submit: Code.gs (key ছাড়া) + ২টি output
 Marks: 15
 
 Student Instructions:
-- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কাজটি নিজে করবেন; সাহায্য নিলে কী সাহায্য নিয়েছেন তা লিখে দিন।
 - কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
-- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
-- নির্ধারিত সময়ের মধ্যে জমা দাও।
+- API key, password বা আসল মানুষের তথ্য জমা দেবেন না।
+- নির্ধারিত সময়ের মধ্যে জমা দিন।

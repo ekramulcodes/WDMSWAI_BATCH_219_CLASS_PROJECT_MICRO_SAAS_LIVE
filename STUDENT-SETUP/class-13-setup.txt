@@ -1,0 +1,30 @@
+Title: Class 13: React + Vite + DaisyUI Setup & Reusable Component Architecture — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+React component, JSX, props/map, key, Vite + Tailwind v4 + DaisyUI।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 03, ক্লাস 04, ক্লাস 07
+
+শুরুতে যা লাগবে:
+- Node.js 20 বা নতুন
+- VS Code, Chrome, ইন্টারনেট (package ডাউনলোডের জন্য)
+- ঐচ্ছিক extension: ES7+ React snippets
+
+ধাপে ধাপে:
+1. node -v দিয়ে version দেখুন (20+)।
+2. নতুন প্রজেক্ট ফোল্ডারে frontend নামে ফোল্ডার বানান।
+3. frontend/package.json ও frontend/vite.config.js বানান।
+4. terminal-এ cd frontend করে npm install চালান।
+5. index.html, src/main.jsx, src/index.css, তারপর বাকি components, pages, context, services ফাইল বানান (সব কোড এই পেজে আছে)।
+6. public/assets/images/favicon.svg বানান।
+7. মূল ফোল্ডারে .gitignore বানান।
+8. npm run dev চালান ও terminal-এ দেখানো http://localhost:5173 খুলুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- পেজ চালু হওয়ার পরে: URL-এর শেষে /login, /dashboard, /clients লিখে অন্য পেজ দেখুন।
+- নতুন package লাগলে: dev server Ctrl+C দিয়ে বন্ধ করে npm install package-name, তারপর আবার npm run dev।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- npm install না করলে vite is not recognized error আসবে।
+- npm run dev অবশ্যই frontend ফোল্ডারের ভেতর থেকে চালাতে হবে।
+- ফাইলের নামে বড়/ছোট হাতের অক্ষর হুবহু হতে হবে (LandingPage.jsx)।

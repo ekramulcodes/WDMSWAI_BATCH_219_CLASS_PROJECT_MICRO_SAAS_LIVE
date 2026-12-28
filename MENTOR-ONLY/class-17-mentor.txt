@@ -1,0 +1,52 @@
+মেন্টর প্রস্তুতি — Class 17: Global Auth, Role & Plan State with React Context
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- আগের নকল AuthContext-এর সাথে তুলনা করে দেখান।
+- স্টুডেন্টদের STUDENT-SETUP/class-17-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Prop drilling সমস্যা
+[ ] 2. Context তিন ধাপ
+[ ] 3. Custom hook
+[ ] 4. Auth state
+[ ] 5. Persistence
+[ ] 6. Provider ক্রম
+[ ] 7. কখন global state
+
+------------------------------------------------------------
+টপিক 1: Prop drilling সমস্যা
+
+অনেক স্তর পেরিয়ে props পাঠানো ঝামেলা।
+
+------------------------------------------------------------
+টপিক 2: Context তিন ধাপ
+
+createContext → Provider value → useContext।
+
+------------------------------------------------------------
+টপিক 3: Custom hook
+
+use দিয়ে শুরু; useAuth ব্যবহার সহজ করে।
+
+------------------------------------------------------------
+টপিক 4: Auth state
+
+user, loading, login, logout, upgradePlan।
+
+------------------------------------------------------------
+টপিক 5: Persistence
+
+শুরুতে localStorage থেকে ফেরানো; loading না থাকলে refresh-এ ভুল redirect।
+
+------------------------------------------------------------
+টপিক 6: Provider ক্রম
+
+BrowserRouter > AuthProvider > App; Provider-এর বাইরে useAuth undefined।
+
+------------------------------------------------------------
+টপিক 7: কখন global state
+
+অনেক জায়গায় দরকার হলে; form input local থাকাই ভালো। value বদলালে সব consumer re-render হয়।

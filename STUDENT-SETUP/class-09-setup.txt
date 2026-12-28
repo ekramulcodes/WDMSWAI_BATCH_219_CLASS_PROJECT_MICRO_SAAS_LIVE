@@ -1,0 +1,17 @@
+Title: Class 09: Dynamic Financial Calculations & KPI Aggregations — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Dashboard-এর KPI: Total Clients, Open Leads, Paid Revenue।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 07, ক্লাস 08
+
+শুরুতে যা লাগবে:
+- ক্লাস ৮-এর প্রজেক্ট, Chrome Console
+
+ধাপে ধাপে:
+1. Live Server চালিয়ে Console খুলুন।
+2. sample clients ও invoices array লিখুন।
+3. filter ও reduce দিয়ে হিসাবগুলো করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- amount string হলে Number() না দিলে যোগের বদলে জোড়া লাগবে।

@@ -1,29 +1,44 @@
 # Class 19: Google Apps Script REST Action Dispatcher (`doPost`)
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-18-sheets-multitenant-db/project` |
-| **End result** | `class-19-apps-script-rest-api/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 18: Google Sheets as a Multi-Tenant Relational Database](../class-18-sheets-multitenant-db/LESSON.md)  
+➡️ পরের ক্লাস: [Class 20: Authentication & Role-Based Access Control (`ProtectedRoute.jsx`)](../class-20-auth-rbac-security/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 10](../class-10-fetch-api-wrapper/LESSON.md) · [ক্লাস 18](../class-18-sheets-multitenant-db/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 `doPost` দিয়ে REST-এর মতো action router, deploy, frontend সংযোগ।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. পুরো `backend/Code.gs` editor-এ paste করো ও Save।
-2. **Deploy → New deployment → Web app**: Execute as **Me**, Who has access **Anyone**।
-3. `/exec` URL কপি → `frontend/.env`:
-```bash
-VITE_GAS_WEB_APP_URL=https://script.google.com/macros/s/XXXX/exec
-```
-4. `npm run dev` আবার চালু করো (env বদলালে restart লাগে)।
-5. `services/api.js`-এর stub মুছে ক্লাস ১০-এর আসল কোড বসাও।
-6. ⚠️ Code বদলালে **Manage deployments → Edit → New version**, না হলে পুরোনো কোড চলবে।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ১৮-এর Sheet ও Apps Script
+- ক্লাস ১৮-এর frontend, Node.js
+
+### শূন্য থেকে ধাপে ধাপে
+1. `src/services/api.js`-এর সাময়িক কোড মুছে আসল `fetch` কোড বসান।
+2. Apps Script-এ `doPost` সহ পুরো কোড Save করা আছে কি না দেখুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| backend কোড শেষ হলে | Deploy → New deployment → Web app; Execute as: Me, Who has access: Anyone; Deploy করে `/exec` URL কপি করুন। |
+| URL পাওয়ার পরে | `frontend/.env` ফাইলে `VITE_GAS_WEB_APP_URL=আপনার URL` লিখুন। |
+| `.env` সেভ করার পরে | dev server বন্ধ করে আবার `npm run dev`। |
+| পরে backend কোড বদলালে | Deploy → Manage deployments → Edit → Version: New version → Deploy। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `.env` না থাকলে বা restart না করলে login কাজ করবে না।
+- access "Anyone" না হলে request আটকে যাবে।
+- এই URL কাউকে দেবেন না; এই অ্যাপে token যাচাই নেই।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `backend/Code.gs` (ফাইলের লাইন 4–36)
 
 ```js
@@ -120,14 +135,37 @@ React → `fetch POST` → `doPost` → `switch` → Sheet → JSON → React।
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 Action-এর নাম frontend ও backend-এ অক্ষরে অক্ষরে মিলতে হবে।
 
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>frontend/src/services/api.js</code> (বদলেছে)</summary>
+
+````js
+const API_URL = import.meta.env.VITE_GAS_WEB_APP_URL;
+
+export async function apiRequest(action, payload = {}, token = "") {
+  const response = await fetch(API_URL, {
+    method: "POST",
+    headers: { "Content-Type": "text/plain;charset=utf-8" },
+    body: JSON.stringify({ action, token, payload }),
+  });
+  const data = await response.json();
+  if (!data.success) throw new Error(data.message || "API Request Failed");
+  return data;
+}
+````
+
+</details>
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

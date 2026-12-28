@@ -1,0 +1,18 @@
+Title: Class 05: AI-Assisted UI Generation & Refactoring to Clean Tailwind — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+AI-generated কোড অন্ধভাবে না নিয়ে audit ও refactor করা।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 04
+
+শুরুতে যা লাগবে:
+- ক্লাস ৪-এর প্রজেক্ট, ইন্টারনেট
+- যেকোনো একটা AI chat tool-এর account
+
+ধাপে ধাপে:
+1. ai-raw-output.html নামে ফাইল বানিয়ে নিচের "আগে" কোডটা রাখুন।
+2. AI tool-এ prompt দিন: "Create a responsive SaaS hero section using semantic HTML and Tailwind. No inline styles, buttons must be real links or buttons."
+3. AI-এর কোড checklist দিয়ে যাচাই করে index.html-এর hero refactor করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- AI tool-এ কখনো password, API key বা আসল মানুষের তথ্য দেবেন না।

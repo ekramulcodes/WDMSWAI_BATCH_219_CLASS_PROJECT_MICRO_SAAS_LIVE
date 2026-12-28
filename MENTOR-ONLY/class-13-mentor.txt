@@ -1,0 +1,59 @@
+মেন্টর প্রস্তুতি — Class 13: React + Vite + DaisyUI Setup & Reusable Component Architecture
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- context/AuthContext.jsx ও services/api.js সাময়িক ভার্সন (নকল user ও memory ডাটা) — স্টুডেন্টদের আগে জানিয়ে দিন।
+- আগে থেকে npm install করে রাখুন যাতে ক্লাসে সময় না যায়।
+- স্টুডেন্টদের STUDENT-SETUP/class-13-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. React কেন
+[ ] 2. Component ও JSX
+[ ] 3. Props ও children
+[ ] 4. List ও key
+[ ] 5. Vite ও প্রজেক্ট গঠন
+[ ] 6. Tailwind v4 ও DaisyUI
+[ ] 7. Package ব্যবস্থাপনা
+[ ] 8. সাময়িক ফাইল
+
+------------------------------------------------------------
+টপিক 1: React কেন
+
+Data বদলালে UI নিজে আপডেট; বারবার ব্যবহারযোগ্য component। হাতে DOM বদলানো (ক্লাস ৮) থেকে পার্থক্য দেখান।
+
+------------------------------------------------------------
+টপিক 2: Component ও JSX
+
+UI ফেরত দেওয়া function, নাম বড় হাতের। JSX: className, {} এ JavaScript, একটি root (বা fragment), সব tag বন্ধ।
+
+------------------------------------------------------------
+টপিক 3: Props ও children
+
+Parent থেকে child-এ মান পাঠানো; child বদলায় না। children ভেতরের অংশ।
+
+------------------------------------------------------------
+টপিক 4: List ও key
+
+map দিয়ে আঁকা; key স্থির ও অনন্য (id); index key সমস্যা করতে পারে।
+
+------------------------------------------------------------
+টপিক 5: Vite ও প্রজেক্ট গঠন
+
+dev server, দ্রুত reload, build। index.html → main.jsx → App → pages/components।
+
+------------------------------------------------------------
+টপিক 6: Tailwind v4 ও DaisyUI
+
+v4-এ config CSS-এ: @import "tailwindcss", @plugin "daisyui"। DaisyUI: btn, card, navbar, badge, table, data-theme।
+
+------------------------------------------------------------
+টপিক 7: Package ব্যবস্থাপনা
+
+dependencies বনাম devDependencies, ^ version, package-lock একই version নিশ্চিত করে।
+
+------------------------------------------------------------
+টপিক 8: সাময়িক ফাইল
+
+AuthContext ও api.js নকল: UI আগে বানিয়ে পরে আসল সংযোগ — বাস্তব কাজেও প্রচলিত।

@@ -3,12 +3,12 @@ Description: Production deploy, documentation, সম্পূর্ণ প্�
 
 1. Final Capstone Defense
 Class: 25
-Description: নিজের niche অনুযায়ী ClientFlow Pro deploy করো, README লেখো, ৫ মিনিটের demo video বানাও এবং viva-র জন্য প্রস্তুত হও।
+Description: নিজের niche অনুযায়ী ClientFlow Pro deploy করুন, README লিখুন, ৫ মিনিটের demo video বানান এবং viva-র জন্য প্রস্তুত হন।
 Submit: Live URL + GitHub repo + video
 Marks: 100
 
 Student Instructions:
-- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কাজটি নিজে করবেন; সাহায্য নিলে কী সাহায্য নিয়েছেন তা লিখে দিন।
 - কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
-- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
-- নির্ধারিত সময়ের মধ্যে জমা দাও।
+- API key, password বা আসল মানুষের তথ্য জমা দেবেন না।
+- নির্ধারিত সময়ের মধ্যে জমা দিন।

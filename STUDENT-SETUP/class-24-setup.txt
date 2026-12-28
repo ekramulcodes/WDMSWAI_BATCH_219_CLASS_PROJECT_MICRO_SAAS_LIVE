@@ -1,0 +1,20 @@
+Title: Class 24: SaaS Pricing Model & Live Plan Upgrade Flow — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Pricing model ও live plan upgrade flow (payment ছাড়া demo)।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 17, ক্লাস 23
+
+শুরুতে যা লাগবে:
+- ক্লাস ২৩-এর প্রজেক্ট ও backend
+- নতুন কোনো install নেই
+
+ধাপে ধাপে:
+1. SettingsBilling.jsx-এর handlePlanChange ও Code.gs-এর updatePlan মিলিয়ে পড়ুন।
+2. অ্যাপ চালিয়ে প্ল্যান বদলান।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- প্ল্যান বদলানোর পরে: Sheet-এর plan cell ও Navbar-এর badge মিলিয়ে দেখুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- এটা demo upgrade; কোনো payment নেওয়া হয় না।

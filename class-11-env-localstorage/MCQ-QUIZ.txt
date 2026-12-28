@@ -86,7 +86,7 @@ C) না, user বদলাতে পারে
 D) HTTPS হলে
 Answer: C
 
-13. `.env` বদলানোর পর Vite dev server-এ কী করবে?
+13. `.env` বদলানোর পর Vite dev server-এ কী করবেন?
 A) কিছুই না
 B) browser uninstall
 C) restart
@@ -100,7 +100,7 @@ C) CSS দিতে
 D) logout করতে
 Answer: B
 
-15. GEMINI_API_KEY কোথায় রাখবে না?
+15. GEMINI_API_KEY কোথায় রাখবেন না?
 A) React-এর VITE_ variable-এ
 B) Script Properties-এ
 C) server-side secret store-এ
@@ -109,8 +109,8 @@ Answer: A
 
 Student Instructions:
 - সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
-- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নিন।
 - কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
-- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
-- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
-- Submit করার আগে সব উত্তর একবার দেখে নাও।
+- কারও সাথে আলোচনা করবেন না এবং প্রশ্নের screenshot শেয়ার করবেন না।
+- পেজ refresh বা back করবেন না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানান।
+- Submit করার আগে সব উত্তর একবার দেখে নিন।

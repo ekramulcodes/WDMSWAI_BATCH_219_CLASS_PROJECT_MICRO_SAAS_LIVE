@@ -1,0 +1,20 @@
+Title: Class 23: Multi-User SaaS Quotas & Subscription Feature Gating — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Subscription অনুযায়ী feature gating ও Settings পেজ।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 20, ক্লাস 22
+
+শুরুতে যা লাগবে:
+- ক্লাস ২২-এর প্রজেক্ট ও backend
+
+ধাপে ধাপে:
+1. pages/SettingsBilling.jsx বানান।
+2. src/App.jsx-এ import ও /billing route যোগ করুন।
+3. npm run dev চালান।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- পেজ তৈরি হওয়ার পরে: free user দিয়ে ৫টা client যোগ করে ৬ষ্ঠটা চেষ্টা করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- agency_owner বা admin না হলে /billing খুলবে না।

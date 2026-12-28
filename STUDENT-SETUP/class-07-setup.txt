@@ -1,0 +1,21 @@
+Title: Class 07: ES6 Data Structures & Dynamic Pricing/CRM Rendering — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Array, object, function, filter, reduce, ES module।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 06
+
+শুরুতে যা লাগবে:
+- ক্লাস ৬-এর প্রজেক্ট, VS Code, Live Server, Chrome
+
+ধাপে ধাপে:
+1. public/assets/js ফোল্ডার বানান।
+2. crm-logic.js ও api.js ফাইল বানান।
+3. VS Code-এ public ফোল্ডারটাই খুলুন (File → Open Folder), তারপর index.html Live Server-এ চালান।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- crm-logic.js লেখা শেষ হলে: DevTools Console-এ চালান const m = await import('/assets/js/crm-logic.js'), তারপর নিজের sample array দিয়ে function পরীক্ষা করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- ফাইলে double click করে (file://) খুললে module import কাজ করবে না; Live Server লাগবে।
+- Live Server public থেকে না চালালে /assets/... path পাবে না।

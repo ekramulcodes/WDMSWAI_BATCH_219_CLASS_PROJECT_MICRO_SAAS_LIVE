@@ -1,0 +1,59 @@
+মেন্টর প্রস্তুতি — Class 03: Tailwind CSS Setup, Design Tokens & Typography
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- ব্যাখ্যা করুন: CDN থাকায় tailwind.config.js-এর brand color পেজে লাগে না।
+- এই অংশে Tailwind v3, React অংশে v4 — পার্থক্য আগে বলে দিন।
+- স্টুডেন্টদের STUDENT-SETUP/class-03-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Utility-first CSS
+[ ] 2. Spacing ও sizing scale
+[ ] 3. রং ও typography
+[ ] 4. Border, radius, shadow, state
+[ ] 5. Responsive prefix
+[ ] 6. CDN বনাম build
+[ ] 7. Config, design token, @layer, @apply
+[ ] 8. Node, npm, package.json
+
+------------------------------------------------------------
+টপিক 1: Utility-first CSS
+
+আলাদা CSS ফাইলে class না বানিয়ে ছোট ছোট তৈরি class (p-4, text-lg) HTML-এ বসানো। লাভ: দ্রুত, নাম ভাবতে হয় না; অসুবিধা: class লম্বা হয়।
+
+------------------------------------------------------------
+টপিক 2: Spacing ও sizing scale
+
+1 = 0.25rem (৪px)। p padding (ভেতরে), m margin (বাইরে), px/py দিক, w/h আকার, max-w সর্বোচ্চ প্রস্থ, mx-auto মাঝখানে।
+
+------------------------------------------------------------
+টপিক 3: রং ও typography
+
+রং-ঘনত্ব: slate-50 হালকা, 900 গাঢ়। text-* রং ও আকার, font-semibold ওজন।
+
+------------------------------------------------------------
+টপিক 4: Border, radius, shadow, state
+
+border, rounded-xl, shadow-lg; hover:, focus: prefix দিয়ে অবস্থা অনুযায়ী style; transition মসৃণ করে।
+
+------------------------------------------------------------
+টপিক 5: Responsive prefix
+
+sm 640, md 768, lg 1024, xl 1280px। prefix ছাড়া class সব আকারে, prefix সহ ঐ প্রস্থ থেকে ওপরে (mobile-first)।
+
+------------------------------------------------------------
+টপিক 6: CDN বনাম build
+
+CDN: এক script, শেখার জন্য; production-এ নয়। Build: শুধু ব্যবহৃত class দিয়ে ছোট CSS ফাইল। এই ক্লাসে CDN ব্যবহার হওয়ায় tailwind.config.js-এর brand রং পেজে লাগে না।
+
+------------------------------------------------------------
+টপিক 7: Config, design token, @layer, @apply
+
+theme.extend-এ নিজের রং ও font — এক জায়গায় বদলালে সবখানে বদলায়। @tailwind তিন লাইন base/components/utilities আনে। @apply দিয়ে বারবার ব্যবহৃত class এক নামে (.btn-primary)।
+
+------------------------------------------------------------
+টপিক 8: Node, npm, package.json
+
+Node JavaScript চালানোর পরিবেশ; npm package আনে; package.json তালিকা; node_modules আনা কোড, Git-এ যায় না। devDependencies শুধু বানানোর সময় লাগে।

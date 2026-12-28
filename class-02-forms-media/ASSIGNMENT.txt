@@ -3,12 +3,12 @@ Description: Login form বানানো হয়েছে: label, email ও 
 
 1. Lead Capture Form
 Class: 2
-Description: নাম, email, phone, service (select), message (textarea) সহ contact form বানাও। সব input-এ label ও উপযুক্ত validation দাও।
+Description: নাম, email, phone, service (select), message (textarea) সহ contact form বানান। সব input-এ label ও উপযুক্ত validation দিন।
 Submit: contact.html
 Marks: 10
 
 Student Instructions:
-- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কাজটি নিজে করবেন; সাহায্য নিলে কী সাহায্য নিয়েছেন তা লিখে দিন।
 - কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
-- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
-- নির্ধারিত সময়ের মধ্যে জমা দাও।
+- API key, password বা আসল মানুষের তথ্য জমা দেবেন না।
+- নির্ধারিত সময়ের মধ্যে জমা দিন।

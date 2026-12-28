@@ -1,0 +1,53 @@
+মেন্টর প্রস্তুতি — Class 07: ES6 Data Structures & Dynamic Pricing/CRM Rendering
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- উদাহরণ: [{name:"Rahim Traders",status:"Lead"}] ও [{amount:500,status:"Paid"}] আগে তৈরি রাখুন।
+- স্টুডেন্টদের STUDENT-SETUP/class-07-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Variable ও data type
+[ ] 2. Array ও object
+[ ] 3. Function ও arrow function
+[ ] 4. filter, map, reduce, includes
+[ ] 5. String method
+[ ] 6. Truthy/falsy ও তুলনা
+[ ] 7. ES module
+
+------------------------------------------------------------
+টপিক 1: Variable ও data type
+
+const বদলানো যায় না (reference), let বদলানো যায়। string, number, boolean, array, object, null, undefined।
+
+------------------------------------------------------------
+টপিক 2: Array ও object
+
+Array ক্রমিক তালিকা (index 0 থেকে); object key-value। array of objects হলো database সারির মতো।
+
+------------------------------------------------------------
+টপিক 3: Function ও arrow function
+
+Input নিয়ে output ফেরত। (a) => a * 2। default parameter।
+
+------------------------------------------------------------
+টপিক 4: filter, map, reduce, includes
+
+filter বাছাই, map রূপান্তর, reduce একটা মানে গুটানো, includes আছে কি না। মূল array বদলায় না।
+উদাহরণ: বাজারের ঝুড়ি থেকে শুধু ফল (filter), মোট দাম (reduce)।
+
+------------------------------------------------------------
+টপিক 5: String method
+
+trim, toLowerCase, includes, template literal ${}।
+
+------------------------------------------------------------
+টপিক 6: Truthy/falsy ও তুলনা
+
+0, "", null, undefined, NaN falsy; তাই amount || 0। === type সহ তুলনা করে।
+
+------------------------------------------------------------
+টপিক 7: ES module
+
+export করা জিনিস import করা যায়; ব্রাউজারে type="module" ও server (Live Server) লাগে।

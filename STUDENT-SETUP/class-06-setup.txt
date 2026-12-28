@@ -1,0 +1,19 @@
+Title: Class 06: Interactive SaaS Components, Modals & Micro-Animations — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+FAQ accordion, hover transition ও ছোট animation।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 03, ক্লাস 04
+
+শুরুতে যা লাগবে:
+- ক্লাস ৫-এর প্রজেক্ট, ইন্টারনেট
+- কোনো library ইনস্টল লাগবে না
+
+ধাপে ধাপে:
+1. public/index.html খুলুন।
+2. নিচের FAQ অংশ pricing section-এর পরে, </main>-এর আগে বসান।
+3. card-গুলোতে hover animation class যোগ করুন।
+4. Live Server-এ প্রশ্নে ক্লিক করে পরীক্ষা করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- <summary> অবশ্যই <details>-এর প্রথম child হবে।

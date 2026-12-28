@@ -1,0 +1,22 @@
+Title: Class 02: Lead Capture Forms, Inputs & Native Validation — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Login form: label, input type, required, minlength, select।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 01
+
+শুরুতে যা লাগবে:
+- ক্লাস ১-এর প্রজেক্ট, VS Code, Live Server, Chrome
+
+ধাপে ধাপে:
+1. ক্লাস ১-এর clientflow-pro ফোল্ডার VS Code-এ খুলুন।
+2. public/login.html ফাইল বানান।
+3. public/dashboard.html placeholder ফাইল বানান (নিচের সম্পূর্ণ ফাইল অংশে আছে)।
+4. Live Server চালিয়ে login.html খুলুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- form লেখা শেষ হলে: DevTools (F12) → Network ট্যাব খুলে Submit করুন, URL-এ কী যায় দেখুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- input-এ name না দিলে URL-এ মান যাবে না।
+- label for আর input id হুবহু একই হতে হবে।

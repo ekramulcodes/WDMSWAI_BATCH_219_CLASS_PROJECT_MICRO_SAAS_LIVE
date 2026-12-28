@@ -1,22 +1,40 @@
 # Class 22: Outbound Webhooks & Zapier / Make / Slack Integrations
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-21-gemini-ai-automation/project` |
-| **End result** | `class-22-outbound-webhooks/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 21: AI-Powered B2B Lead Follow-Up Generator (Gemini 2.5 Flash)](../class-21-gemini-ai-automation/LESSON.md)  
+➡️ পরের ক্লাস: [Class 23: Multi-User SaaS Quotas & Subscription Feature Gating](../class-23-subscription-feature-gating/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 18](../class-18-sheets-multitenant-db/LESSON.md) · [ক্লাস 21](../class-21-gemini-ai-automation/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Outbound webhook: ঘটনা ঘটলে অন্য সার্ভিসকে জানানো।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. [webhook.site](https://webhook.site)-এর URL (public — শুধু নকল ডাটা)।
-2. `Webhooks` tab-এ নিজের demo `workspaceId` আর URL হাতে একটা সারিতে লেখো (Settings UI ক্লাস ২৩-এ)।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ২১-এর প্রজেক্ট ও backend
+- webhook.site URL
+
+### শূন্য থেকে ধাপে ধাপে
+1. `Code.gs`-এর `saveWebhook` ও `triggerWebhook` অংশ পড়ুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| URL পাওয়ার পরে | Sheet-এর `Webhooks` tab-এ একটি সারি লিখুন: নিজের `workspaceId` (`Users` tab থেকে), URL, তারিখ। |
+| সারি লেখার পরে | অ্যাপে client যোগ করুন ও invoice Paid করুন, webhook.site-এ JSON দেখুন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `workspaceId` না মিললে কোনো event যাবে না।
+- শুধু নকল ডাটা ব্যবহার করবেন।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `backend/Code.gs` (ফাইলের লাইন 114–133)
 
 ```js
@@ -62,22 +80,24 @@ Trigger হয় দুই জায়গা থেকে: `addClient` (লা
 ## ⚙️ কিভাবে কাজ করে
 API = আমি জিজ্ঞেস করি। Webhook = ঘটনা ঘটলে সে আমাকে জানায়।
 
-## ▶️ চালিয়ে দেখাও
-Client যোগ করো → webhook.site-এ JSON। Invoice Paid করো → দ্বিতীয় JSON।
+## ▶️ চালিয়ে দেখুন
+Client যোগ করুন → webhook.site-এ JSON। Invoice Paid করুন → দ্বিতীয় JSON।
 
 > ⚠️ URL-এর domain ভুল হলে `muteHttpExceptions` সত্ত্বেও error আসবে, যদিও সারি আগেই Sheet-এ যোগ হয়ে গেছে।
 
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 লাইন ১২৪ (tenant filter) ও ১২৯ (payload আকার)।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

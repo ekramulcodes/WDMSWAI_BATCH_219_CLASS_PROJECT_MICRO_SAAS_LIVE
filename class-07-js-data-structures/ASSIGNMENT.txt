@@ -3,12 +3,12 @@ Description: JavaScript array, object ও function দিয়ে প্ল্�
 
 1. Invoice Helper Functions
 Class: 7
-Description: getUnpaidTotal(invoices) ও getClientsByStatus(clients, status) function লেখো এবং Console-এ পরীক্ষা করো।
+Description: getUnpaidTotal(invoices) ও getClientsByStatus(clients, status) function লিখুন এবং Console-এ পরীক্ষা করুন।
 Submit: JS ফাইল + Console screenshot
 Marks: 10
 
 Student Instructions:
-- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কাজটি নিজে করবেন; সাহায্য নিলে কী সাহায্য নিয়েছেন তা লিখে দিন।
 - কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
-- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
-- নির্ধারিত সময়ের মধ্যে জমা দাও।
+- API key, password বা আসল মানুষের তথ্য জমা দেবেন না।
+- নির্ধারিত সময়ের মধ্যে জমা দিন।

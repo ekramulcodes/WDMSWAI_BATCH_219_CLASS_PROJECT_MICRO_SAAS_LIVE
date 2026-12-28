@@ -3,12 +3,12 @@ Description: React ও Vite শুরু: component, JSX, map ও key, Tailwind 
 
 1. Testimonial Component
 Class: 13
-Description: data array ও map ব্যবহার করে Testimonials component বানিয়ে LandingPage-এ বসাও।
+Description: data array ও map ব্যবহার করে Testimonials component বানিয়ে LandingPage-এ বসান।
 Submit: Testimonials.jsx
 Marks: 10
 
 Student Instructions:
-- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কাজটি নিজে করবেন; সাহায্য নিলে কী সাহায্য নিয়েছেন তা লিখে দিন।
 - কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
-- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
-- নির্ধারিত সময়ের মধ্যে জমা দাও।
+- API key, password বা আসল মানুষের তথ্য জমা দেবেন না।
+- নির্ধারিত সময়ের মধ্যে জমা দিন।

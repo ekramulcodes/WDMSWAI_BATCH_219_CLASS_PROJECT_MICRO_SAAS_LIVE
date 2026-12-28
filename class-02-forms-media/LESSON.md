@@ -1,22 +1,41 @@
 # Class 02: Lead Capture Forms, Inputs & Native Validation
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-01-html5-semantics/project` |
-| **End result** | `class-02-forms-media/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 01: Semantic HTML5 & SaaS Landing Page Skeleton](../class-01-html5-semantics/LESSON.md)  
+➡️ পরের ক্লাস: [Class 03: Tailwind CSS Setup, Design Tokens & Typography](../class-03-tailwind-intro/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 01](../class-01-html5-semantics/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Login form: `label`, `input type`, `required`, `minlength`, `select`।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. ক্লাস ১-এর প্রজেক্ট Live Server-এ চালু রাখো।
-2. DevTools → Network ট্যাব খোলা রাখো; submit করলে URL কী হয় দেখাবে।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ১-এর প্রজেক্ট, VS Code, Live Server, Chrome
+
+### শূন্য থেকে ধাপে ধাপে
+1. ক্লাস ১-এর `clientflow-pro` ফোল্ডার VS Code-এ খুলুন।
+2. `public/login.html` ফাইল বানান।
+3. `public/dashboard.html` placeholder ফাইল বানান (নিচের সম্পূর্ণ ফাইল অংশে আছে)।
+4. Live Server চালিয়ে `login.html` খুলুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| form লেখা শেষ হলে | DevTools (F12) → Network ট্যাব খুলে Submit করুন, URL-এ কী যায় দেখুন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- input-এ `name` না দিলে URL-এ মান যাবে না।
+- `label for` আর `input id` হুবহু একই হতে হবে।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 `index.html` ক্লাস ১-এর মতোই। নতুন ফাইল `login.html`:
 
 #### 📄 `public/login.html`
@@ -78,22 +97,48 @@ Login form: `label`, `input type`, `required`, `minlength`, `select`।
 ## ⚙️ কিভাবে কাজ করে
 Submit ক্লিক → ব্রাউজার নিজেই validation চালায় → ঠিক থাকলে `dashboard.html?email=...&password=...&role=...` এ যায়।
 
-> ⚠️ `dashboard.html` ফাইল নেই, তাই 404 আসবে — এটা প্রত্যাশিত। আর এই 404 URL-এ password দেখিয়ে বোঝাও কেন আসল login-এ `GET` ব্যবহার করা যায় না।
+> ℹ️ `dashboard.html` এখন শুধু একটা placeholder পেজ। ওখানে গিয়ে URL-এ password দেখে বুঝুন কেন আসল login-এ `GET` ব্যবহার করা যায় না।
 
-## ▶️ চালিয়ে দেখাও
-ভুল email, ৩ অক্ষরের password দিয়ে submit করো; ব্রাউজারের বার্তা দেখাও।
+## ▶️ চালিয়ে দেখুন
+ভুল email, ৩ অক্ষরের password দিয়ে submit করুন; ব্রাউজারের বার্তা দেখুন।
 
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 লাইন ২০–২২-এর role value (`agency_owner`, `team_member`, `admin`) হুবহু ক্লাস ২০-এর RBAC-এ লাগবে।
+
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>public/dashboard.html</code> (নতুন)</summary>
+
+````html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — ClientFlow Pro</title>
+</head>
+<body>
+  <main>
+    <h1>Dashboard</h1>
+    <p>The real dashboard is built in the React classes.</p>
+    <a href="index.html">Back to home</a>
+  </main>
+</body>
+</html>
+````
+
+</details>
 
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

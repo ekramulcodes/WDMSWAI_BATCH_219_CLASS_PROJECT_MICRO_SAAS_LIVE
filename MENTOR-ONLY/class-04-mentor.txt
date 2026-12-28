@@ -1,0 +1,48 @@
+মেন্টর প্রস্তুতি — Class 04: Flexbox Navigation & Responsive Grid Layouts
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- প্রথমে flex অংশ ভেঙে বোঝান, তারপর features grid লাইভ লিখুন।
+- স্টুডেন্টদের STUDENT-SETUP/class-04-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Flexbox
+[ ] 2. Grid
+[ ] 3. কখন কোনটা
+[ ] 4. Mobile-first responsive
+[ ] 5. Sticky ও z-index
+[ ] 6. Card pattern
+
+------------------------------------------------------------
+টপিক 1: Flexbox
+
+এক দিকে (row বা column) সাজানো। flex, flex-col, justify-* (main axis), items-* (cross axis), gap, flex-wrap, flex-1।
+উদাহরণ: navbar — বামে brand, ডানে menu।
+প্রশ্ন: justify আর items গুলিয়ে যায় কেন? → flex-col করলে axis উল্টে যায়।
+
+------------------------------------------------------------
+টপিক 2: Grid
+
+সারি ও কলাম একসাথে। grid-cols-3, col-span-2, gap। সমান card তালিকায় সেরা।
+
+------------------------------------------------------------
+টপিক 3: কখন কোনটা
+
+Content অনুযায়ী আকার হলে flex; নির্দিষ্ট কলাম কাঠামো হলে grid। দুটো একসাথে ব্যবহার স্বাভাবিক।
+
+------------------------------------------------------------
+টপিক 4: Mobile-first responsive
+
+আগে ছোট স্ক্রিনের style, তারপর md:, lg:। DevTools device toolbar-এ 375, 768, 1280 পরীক্ষা।
+
+------------------------------------------------------------
+টপিক 5: Sticky ও z-index
+
+sticky top-0 স্ক্রলে আটকে থাকে; z-50 অন্য জিনিসের ওপরে রাখে।
+
+------------------------------------------------------------
+টপিক 6: Card pattern
+
+background, padding, radius, border। features ও pricing একই pattern — পরে React component হবে।

@@ -1,21 +1,38 @@
 # Class 12: Async Error Handling, Loading Spinners & Toast Feedback
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-11-env-localstorage/project` |
-| **End result** | `class-12-error-loading-states/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 11: Environment Variables & LocalStorage Session Persistence](../class-11-env-localstorage/LESSON.md)  
+➡️ পরের ক্লাস: [Class 13: React + Vite + DaisyUI Setup & Reusable Component Architecture](../class-13-react-vite-components/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 10](../class-10-fetch-api-wrapper/LESSON.md) · [ক্লাস 11](../class-11-env-localstorage/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 `try / catch / finally`, loading state, toast notification।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-DevTools → Network → **Offline** / **Slow 4G** দিয়ে error ও loading দেখানোর প্রস্তুতি।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ১১-এর প্রজেক্ট, Chrome DevTools
+
+### শূন্য থেকে ধাপে ধাপে
+1. নিচের `try / catch / finally` কোডটা পড়ুন (এটি React অ্যাপের অংশ, ক্লাস ১৩ থেকে চলবে)।
+2. একই গঠনে Console-এ `apiRequest` call-এ error handling লিখুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| কোড লেখার পরে | DevTools → Network → Offline চালু করে error দেখুন, তারপর বন্ধ করুন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- Offline চালু রেখে ভুলে গেলে কোনো পেজ লোড হবে না।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `frontend/src/pages/ClientsCRM.jsx` (ফাইলের লাইন 38–52)
 
 ```jsx
@@ -61,14 +78,16 @@ DevTools → Network → **Offline** / **Slow 4G** দিয়ে error ও loa
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 `finally` (লাইন ৪৯–৫০) আর `toast.error(err.message)`।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

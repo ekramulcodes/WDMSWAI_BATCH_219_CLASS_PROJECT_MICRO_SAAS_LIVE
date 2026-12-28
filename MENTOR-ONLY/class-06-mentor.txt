@@ -1,0 +1,46 @@
+মেন্টর প্রস্তুতি — Class 06: Interactive SaaS Components, Modals & Micro-Animations
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- details/summary দিয়ে JavaScript ছাড়া accordion — লাইভ দেখান।
+- স্টুডেন্টদের STUDENT-SETUP/class-06-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Component ভাবনা
+[ ] 2. details ও summary
+[ ] 3. group ও state variant
+[ ] 4. Transition ও transform
+[ ] 5. Modal (ধারণা)
+[ ] 6. Animation-এর পরিমিতি ও DaisyUI
+
+------------------------------------------------------------
+টপিক 1: Component ভাবনা
+
+বারবার ব্যবহারযোগ্য অংশ: button, card, accordion, modal।
+
+------------------------------------------------------------
+টপিক 2: details ও summary
+
+JavaScript ছাড়া খোলা-বন্ধ; keyboard-ও কাজ করে। open attribute থাকলে খোলা থাকে।
+
+------------------------------------------------------------
+টপিক 3: group ও state variant
+
+parent-এ group, child-এ group-hover: বা group-open:।
+
+------------------------------------------------------------
+টপিক 4: Transition ও transform
+
+transition কোন পরিবর্তন মসৃণ হবে, duration-300 সময়, -translate-y-1 সরানো, rotate ঘোরানো, shadow গভীরতা।
+
+------------------------------------------------------------
+টপিক 5: Modal (ধারণা)
+
+পেজের ওপরে dialog; HTML-এ dialog element আছে। বন্ধ করার উপায় ও focus ব্যবস্থাপনা দরকার।
+
+------------------------------------------------------------
+টপিক 6: Animation-এর পরিমিতি ও DaisyUI
+
+বেশি animation বিরক্তিকর ও ধীর; prefers-reduced-motion (motion-reduce:)-এর কথা বলুন। DaisyUI তৈরি component class দেয়, ক্লাস ১৩ থেকে।

@@ -1,0 +1,21 @@
+Title: Class 22: Outbound Webhooks & Zapier / Make / Slack Integrations — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Outbound webhook: ঘটনা ঘটলে অন্য সার্ভিসকে জানানো।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 18, ক্লাস 21
+
+শুরুতে যা লাগবে:
+- ক্লাস ২১-এর প্রজেক্ট ও backend
+- webhook.site URL
+
+ধাপে ধাপে:
+1. Code.gs-এর saveWebhook ও triggerWebhook অংশ পড়ুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- URL পাওয়ার পরে: Sheet-এর Webhooks tab-এ একটি সারি লিখুন: নিজের workspaceId (Users tab থেকে), URL, তারিখ।
+- সারি লেখার পরে: অ্যাপে client যোগ করুন ও invoice Paid করুন, webhook.site-এ JSON দেখুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- workspaceId না মিললে কোনো event যাবে না।
+- শুধু নকল ডাটা ব্যবহার করবেন।

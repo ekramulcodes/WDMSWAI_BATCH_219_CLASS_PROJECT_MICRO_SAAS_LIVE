@@ -1,21 +1,35 @@
 # Class 06: Interactive SaaS Components, Modals & Micro-Animations
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-05-ai-ui-to-tailwind/project` |
-| **End result** | `class-06-components-animations/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 05: AI-Assisted UI Generation & Refactoring to Clean Tailwind](../class-05-ai-ui-to-tailwind/LESSON.md)  
+➡️ পরের ক্লাস: [Class 07: ES6 Data Structures & Dynamic Pricing/CRM Rendering](../class-07-js-data-structures/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 03](../class-03-tailwind-intro/LESSON.md) · [ক্লাস 04](../class-04-flexbox-grid/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 FAQ accordion, hover transition ও ছোট animation।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-ক্লাস ৪-এর features grid সহ `index.html` প্রস্তুত রাখো। আলাদা library লাগবে না।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ৫-এর প্রজেক্ট, ইন্টারনেট
+- কোনো library ইনস্টল লাগবে না
+
+### শূন্য থেকে ধাপে ধাপে
+1. `public/index.html` খুলুন।
+2. নিচের FAQ অংশ pricing section-এর পরে, `</main>`-এর আগে বসান।
+3. card-গুলোতে hover animation class যোগ করুন।
+4. Live Server-এ প্রশ্নে ক্লিক করে পরীক্ষা করুন।
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `<summary>` অবশ্যই `<details>`-এর প্রথম child হবে।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### ✍️ index.html — FAQ accordion (pricing-এর নিচে)
 
 ```html
@@ -60,16 +74,18 @@ FAQ accordion, hover transition ও ছোট animation।
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 `hover:` + `transition` pattern, আর React-এ DaisyUI component (`btn`, `card`, `badge`, `alert`)।
 
-> ℹ️ `class-06` ফোল্ডারের কোড ক্লাস ৩-এর মতোই; ওপরের অংশগুলো লাইভ যোগ করবে।
+> ℹ️ `class-06` ফোল্ডারের কোড ক্লাস ৩-এর মতোই; ওপরের অংশগুলো আপনি যোগ করবেন।
+
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
 
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - এই ক্লাসে আলাদা অ্যাসাইনমেন্ট নেই।
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

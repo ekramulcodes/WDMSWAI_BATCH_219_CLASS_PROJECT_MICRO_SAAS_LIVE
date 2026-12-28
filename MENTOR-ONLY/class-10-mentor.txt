@@ -1,0 +1,53 @@
+মেন্টর প্রস্তুতি — Class 10: Asynchronous Fetch & Centralized API Wrapper (api.js)
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- Network ট্যাবে request দেখিয়ে CORS preflight বোঝান।
+- স্টুডেন্টদের STUDENT-SETUP/class-10-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Synchronous বনাম asynchronous
+[ ] 2. HTTP
+[ ] 3. JSON
+[ ] 4. API ও endpoint
+[ ] 5. Wrapper pattern
+[ ] 6. CORS
+[ ] 7. Error throw
+
+------------------------------------------------------------
+টপিক 1: Synchronous বনাম asynchronous
+
+Network সময় নেয়; পেজ আটকে না রেখে অপেক্ষা করতে Promise ও async/await।
+উদাহরণ: রেস্টুরেন্টে order দিয়ে token নেওয়া।
+
+------------------------------------------------------------
+টপিক 2: HTTP
+
+method (GET, POST), URL, header, body, status code (200, 404, 500)। fetch 404/500-এ reject করে না, শুধু network সমস্যায় করে।
+
+------------------------------------------------------------
+টপিক 3: JSON
+
+ডাটা আদান-প্রদানের লেখা ফরম্যাট; stringify ও parse।
+
+------------------------------------------------------------
+টপিক 4: API ও endpoint
+
+অন্য প্রোগ্রামের সাথে কথা বলার নিয়ম; আমাদের চুক্তি { action, token, payload } → { success, message, ... }।
+
+------------------------------------------------------------
+টপিক 5: Wrapper pattern
+
+সব request এক function-এ: header, error, URL এক জায়গায়।
+
+------------------------------------------------------------
+টপিক 6: CORS
+
+অন্য origin-এ request-এ ব্রাউজারের নিয়ম। application/json দিলে আগে OPTIONS preflight যায়, Apps Script তা handle করে না; text/plain "simple request"। এটা CORS বন্ধ করা নয়।
+
+------------------------------------------------------------
+টপিক 7: Error throw
+
+success false হলে throw; যে ডাকে সে catch করবে।

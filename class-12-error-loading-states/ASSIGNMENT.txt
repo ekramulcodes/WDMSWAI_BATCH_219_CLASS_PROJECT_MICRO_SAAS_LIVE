@@ -1,14 +1,14 @@
 Title: Class 12: Async Error Handling, Loading Spinners & Toast Feedback — Assignment
 Description: try, catch, finally দিয়ে error handling, loading state ও toast notification।
 
-1. Error Handling যোগ করো
+1. Error Handling যোগ করুন
 Class: 12
-Description: loadClients, fetchInvoices, createInvoice, markPaid ও handlePlanChange-এ try/catch, loading state ও toast যোগ করো।
+Description: loadClients, fetchInvoices, createInvoice, markPaid ও handlePlanChange-এ try/catch, loading state ও toast যোগ করুন।
 Submit: পরিবর্তিত ফাইল + offline অবস্থার screenshot
 Marks: 20
 
 Student Instructions:
-- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কাজটি নিজে করবেন; সাহায্য নিলে কী সাহায্য নিয়েছেন তা লিখে দিন।
 - কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
-- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
-- নির্ধারিত সময়ের মধ্যে জমা দাও।
+- API key, password বা আসল মানুষের তথ্য জমা দেবেন না।
+- নির্ধারিত সময়ের মধ্যে জমা দিন।

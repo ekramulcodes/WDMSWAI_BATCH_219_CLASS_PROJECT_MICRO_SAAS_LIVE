@@ -1,22 +1,34 @@
 # Class 11: Environment Variables & LocalStorage Session Persistence
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-10-fetch-api-wrapper/project` |
-| **End result** | `class-11-env-localstorage/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 10: Asynchronous Fetch & Centralized API Wrapper (`api.js`)](../class-10-fetch-api-wrapper/LESSON.md)  
+➡️ পরের ক্লাস: [Class 12: Async Error Handling, Loading Spinners & Toast Feedback](../class-12-error-loading-states/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 10](../class-10-fetch-api-wrapper/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Environment variable ও `localStorage` দিয়ে session মনে রাখা।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. DevTools → Application → Local Storage খোলা রাখো।
-2. `.env` আর `.env.example`-এর পার্থক্য বোঝানোর জন্য দুটো ফাইল বানিয়ে দেখাও।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ১০-এর প্রজেক্ট, Chrome DevTools
+- আজ কোনো install লাগবে না
+
+### শূন্য থেকে ধাপে ধাপে
+1. প্রজেক্টে `.env.example` ফাইল বানিয়ে দেখুন (Vite-এ ক্লাস ১৯ থেকে ব্যবহার হবে)।
+2. DevTools → Application → Local Storage খুলুন।
+3. Console-এ `localStorage.setItem`, `getItem`, `removeItem` ও `JSON.stringify/parse` পরীক্ষা করুন।
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `.env` ফাইল কখনো GitHub-এ push করবেন না।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `frontend/.env.example`
 
 ```bash
@@ -29,9 +41,9 @@ VITE_GAS_WEB_APP_URL=https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec
 
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
-> ⚠️ `VITE_` variable ব্রাউজারে সবাই দেখতে পারে। এখানে শুধু public URL রাখো; `GEMINI_API_KEY` কখনো নয়।
+> ⚠️ `VITE_` variable ব্রাউজারে সবাই দেখতে পারে। এখানে শুধু public URL রাখুন; `GEMINI_API_KEY` কখনো নয়।
 
-ফাইনাল `AuthContext`-এর storage অংশ (আজ Console-এ প্রতিটা লাইন চালিয়ে দেখাও):
+ফাইনাল `AuthContext`-এর storage অংশ (আজ Console-এ প্রতিটা লাইন চালিয়ে দেখুন):
 
 #### 📄 `frontend/src/context/AuthContext.jsx` (ফাইলের লাইন 9–23)
 
@@ -77,14 +89,16 @@ Login → storage-এ লেখা → refresh করলেও পড়ে ফ�
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 Key-র নাম `cf_user` সব জায়গায় একই।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - এই ক্লাসে আলাদা অ্যাসাইনমেন্ট নেই।
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

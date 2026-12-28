@@ -1,0 +1,6 @@
+স্টুডেন্টদের সাথে কোর্স ফোল্ডার শেয়ার করার আগে এগুলো সরিয়ে ফেলুন:
+
+- MENTOR-ONLY/ (এই ফোল্ডার)
+- প্রতিটি ক্লাস ফোল্ডারের MCQ-QUIZ.txt (উত্তর আছে)
+- class-25-production-defense/final-exam/ (answer key আছে)
+- _backup-original-lessons/ ও _backup-original-code/

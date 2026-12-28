@@ -1,0 +1,24 @@
+Title: Class 21: AI-Powered B2B Lead Follow-Up Generator (Gemini 2.5 Flash) — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Server-side থেকে Gemini API দিয়ে follow-up email draft।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 19, ক্লাস 20
+
+শুরুতে যা লাগবে:
+- ক্লাস ২০-এর প্রজেক্ট ও backend
+- Gemini API key (aistudio.google.com)
+
+ধাপে ধাপে:
+1. aistudio.google.com-এ গিয়ে নিজের API key বানান।
+2. Apps Script → Project Settings → Script Properties-এ নাম GEMINI_API_KEY, মান আপনার key।
+3. Code.gs-এর generateAiFollowup অংশ মিলিয়ে দেখুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- key বসানোর পরে: editor-এ function testAi() { Logger.log(generateAiFollowup({ name: "Test", email: "t@example.com", status: "Lead", notes: "demo" }).reply) } Run করে permission দিন।
+- test সফল হলে: New version deploy করুন।
+- UI-তে পরীক্ষার আগে: Sheet-এর Users tab-এ নিজের plan pro করে আবার login করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- key কখনো React কোড, .env বা GitHub-এ রাখবেন না।
+- model 404 বা "no longer available" দিলে ai.google.dev/gemini-api/docs/deprecations দেখে বর্তমান model নাম বসান।

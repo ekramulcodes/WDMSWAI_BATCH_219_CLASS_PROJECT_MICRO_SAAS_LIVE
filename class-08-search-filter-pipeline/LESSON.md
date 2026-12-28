@@ -1,22 +1,34 @@
 # Class 08: Real-Time Search & Multi-Field Pipeline Filtering
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-07-js-data-structures/project` |
-| **End result** | `class-08-search-filter-pipeline/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 07: ES6 Data Structures & Dynamic Pricing/CRM Rendering](../class-07-js-data-structures/LESSON.md)  
+➡️ পরের ক্লাস: [Class 09: Dynamic Financial Calculations & KPI Aggregations](../class-09-financial-calculations/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 07](../class-07-js-data-structures/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Real-time, case-insensitive search ও status filter।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-ক্লাস ৭-এর Live Server ও Console। ৫–৬টা sample client তৈরি রাখো।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
-`public/search.html` নামে ছোট demo পেজ লাইভ বানাও:
+### শুরুতে যা লাগবে
+- ক্লাস ৭-এর প্রজেক্ট (`crm-logic.js` থাকতে হবে), Live Server
+
+### শূন্য থেকে ধাপে ধাপে
+1. `public` ফোল্ডার VS Code-এ খুলুন।
+2. `public/search.html` ফাইল বানিয়ে নিচের কোড লিখুন।
+3. Live Server-এ `search.html` চালান ও টাইপ করে পরীক্ষা করুন।
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- script tag-এ `type="module"` না দিলে `import` error দেবে।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
+`public/search.html` নামে ছোট demo পেজ বানান:
 
 #### ✍️ public/search.html
 
@@ -108,14 +120,16 @@ Input event → filter → পুনরায় render। React-এ এই শ�
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 Status-এর তিনটা মান হুবহু এক রাখতে হবে: `Lead`, `Proposal Sent`, `Active Client`।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - এই ক্লাসে আলাদা অ্যাসাইনমেন্ট নেই।
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

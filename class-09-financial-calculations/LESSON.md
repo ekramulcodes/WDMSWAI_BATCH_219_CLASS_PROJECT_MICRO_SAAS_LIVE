@@ -1,22 +1,34 @@
 # Class 09: Dynamic Financial Calculations & KPI Aggregations
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-08-search-filter-pipeline/project` |
-| **End result** | `class-09-financial-calculations/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 08: Real-Time Search & Multi-Field Pipeline Filtering](../class-08-search-filter-pipeline/LESSON.md)  
+➡️ পরের ক্লাস: [Class 10: Asynchronous Fetch & Centralized API Wrapper (`api.js`)](../class-10-fetch-api-wrapper/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 07](../class-07-js-data-structures/LESSON.md) · [ক্লাস 08](../class-08-search-filter-pipeline/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Dashboard-এর KPI: Total Clients, Open Leads, Paid Revenue।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-Console-এ sample `clients` ও `invoices` array তৈরি রাখো; হাতে হিসাব করে উত্তর আগে জেনে রাখো।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
-ফাইনাল backend-এর হিসাব অংশ (ক্লাস ১৯-এ Apps Script-এ বসবে, আজ Console-এ একই logic চালাও):
+### শুরুতে যা লাগবে
+- ক্লাস ৮-এর প্রজেক্ট, Chrome Console
+
+### শূন্য থেকে ধাপে ধাপে
+1. Live Server চালিয়ে Console খুলুন।
+2. sample `clients` ও `invoices` array লিখুন।
+3. filter ও reduce দিয়ে হিসাবগুলো করুন।
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `amount` string হলে `Number()` না দিলে যোগের বদলে জোড়া লাগবে।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
+ফাইনাল backend-এর হিসাব অংশ (ক্লাস ১৯-এ Apps Script-এ বসবে, আজ Console-এ একই logic চালাবেন):
 
 #### 📄 `backend/Code.gs` (ফাইলের লাইন 147–155)
 
@@ -65,14 +77,16 @@ const rate = clients.length ? Math.round((active / clients.length) * 100) : 0;
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 `getStats`-এর key (`totalClients`, `activeLeads`, `revenue`) আর `Dashboard.jsx`-এর state-এর key হুবহু মিলতে হবে।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

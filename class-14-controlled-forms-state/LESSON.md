@@ -1,58 +1,39 @@
 # Class 14: Controlled Forms & Immutable State Updates
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-13-react-vite-components/project` |
-| **End result** | `class-14-controlled-forms-state/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 13: React + Vite + DaisyUI Setup & Reusable Component Architecture](../class-13-react-vite-components/LESSON.md)  
+➡️ পরের ক্লাস: [Class 15: Side Effects & Workspace Data Synchronization (`useEffect`)](../class-15-useeffect-lifecycle/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 13](../class-13-react-vite-components/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 `useState`, controlled input, immutable update (`...form`)।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. React DevTools extension।
-2. `Login.jsx` ও `ClientsCRM.jsx` এমন দুটো ফাইল import করে যা এখনো পড়ানো হয়নি। তাই এই **সাময়িক stub** দুটো রাখো (ক্লাস ১৭ ও ১৯-এ আসলটা বসবে):
+## 🧰 এই প্রজেক্টের সেটআপ
 
-#### ✍️ সাময়িক src/context/AuthContext.jsx
+### শুরুতে যা লাগবে
+- ক্লাস ১৩-এর প্রজেক্ট, Node.js
+- ঐচ্ছিক: React Developer Tools (Chrome extension)
 
-```jsx
-export const useAuth = () => ({
-  user: { name: "Demo", plan: "free", role: "agency_owner", workspaceId: "WS-1", token: "" },
-  login: (u) => console.log("login", u),
-  logout: () => {},
-});
-```
+### শূন্য থেকে ধাপে ধাপে
+1. `frontend` ফোল্ডারে `npm install` (আগে না করে থাকলে), তারপর `npm run dev`।
+2. `/login` ও `/clients` খুলে form-এর কোড পড়ুন ও লিখুন।
 
-**লাইন বাই লাইন ব্যাখ্যা:**
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
 
-- **লাইন 1** `export const useAuth = () => ({` — নকল hook
-- **লাইন 2** `user: { name: "Demo", plan: "free", role: "agency_owner", workspaceId: "WS-1", token: "" },` — নকল user
-- **লাইন 3** `login: (u) => console.log("login", u),` — শুধু দেখায়
-- **লাইন 4** `logout: () => {},` — খালি
+| কখন | কী করবেন |
+|---|---|
+| form লেখা শেষ হলে | React DevTools-এ component বেছে টাইপ করার সাথে state বদলাতে দেখুন। |
 
-#### ✍️ সাময়িক src/services/api.js
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- এই ক্লাসে ডাটা memory-তে থাকে, refresh করলে নতুন client মুছে যায় — এটা স্বাভাবিক।
 
-```js
-export async function apiRequest(action, payload = {}) {
-  console.log(action, payload);
-  const user = { name: "Demo", role: payload.role };
-  return { success: true, user, clients: [], invoices: [], stats: { totalClients: 0, activeLeads: 0, revenue: 0 }, reply: "Demo reply" };
-}
-```
+---
 
-**লাইন বাই লাইন ব্যাখ্যা:**
+## 💻 কোড ও ব্যাখ্যা
 
-- **লাইন 1** `export async function apiRequest(action, payload = {}) {` — নকল API
-- **লাইন 2** `console.log(action, payload);` — কী পাঠানো হচ্ছে দেখা
-- **লাইন 3** `const user = { name: "Demo", role: payload.role };` — নকল login উত্তর
-- **লাইন 4** `return { success: true, user, clients: [], invoices: [], stats: { totalClients: 0, activeLeads: 0, revenue:...` — সব action-এর নকল উত্তর
 
-`main.jsx`-এ `LandingPage`-এর জায়গায় `<Login />` বা `<ClientsCRM />` বসিয়ে দেখাও।
-
-## 💻 কোড
 #### 📄 `frontend/src/pages/Login.jsx`
 
 ```jsx
@@ -224,14 +205,16 @@ export default function ClientsCRM() {
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 `setForm({ ...form, field: value })` — `form.name = x` লিখলে UI আপডেট হবে না।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

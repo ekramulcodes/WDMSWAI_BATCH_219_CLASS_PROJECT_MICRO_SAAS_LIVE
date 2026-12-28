@@ -1,23 +1,41 @@
 # Class 20: Authentication & Role-Based Access Control (`ProtectedRoute.jsx`)
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-19-apps-script-rest-api/project` |
-| **End result** | `class-20-auth-rbac-security/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 19: Google Apps Script REST Action Dispatcher (`doPost`)](../class-19-apps-script-rest-api/LESSON.md)  
+➡️ পরের ক্লাস: [Class 21: AI-Powered B2B Lead Follow-Up Generator (Gemini 2.5 Flash)](../class-21-gemini-ai-automation/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 17](../class-17-context-global-state/LESSON.md) · [ক্লাস 19](../class-19-apps-script-rest-api/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Authentication বনাম Authorization, protected route, role-based access, Invoice পেজ।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. তিনটা আলাদা email দিয়ে তিন role-এর user বানাও।
-2. ⚠️ পুরোনো email-এর role **Sheet থেকে** আসে, dropdown থেকে নয়। Role বদলাতে `Users` tab-এ বদলাও, তারপর logout-login।
-3. `App.jsx`-এ `SettingsBilling` import ও `/billing` route আজ comment করে রাখো (ক্লাস ২৩)।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ১৯-এর প্রজেক্ট, deploy করা backend ও `.env`
+- তিনটা আলাদা test email
+
+### শূন্য থেকে ধাপে ধাপে
+1. `components/ProtectedRoute.jsx` ও `pages/Invoices.jsx` বানান।
+2. `src/App.jsx` আপডেট করুন।
+3. `npm run dev` চালান।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| পেজ তৈরি হওয়ার পরে | তিনটা email দিয়ে তিন role-এ login করে কে কোন পেজ পায় পরীক্ষা করুন। |
+| পুরোনো user-এর role বদলাতে | Sheet-এর `Users` tab-এ বদলে logout করে আবার login করুন (dropdown-এ বদলালে হবে না)। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `.env` না থাকলে invoice সেভ হবে না।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `frontend/src/components/ProtectedRoute.jsx`
 
 ```jsx
@@ -45,8 +63,8 @@ export default function ProtectedRoute({ children, allowedRoles = [] }) {
 - **লাইন 7** `if (loading) return <div className="p-10 text-center">Loading workspace...</div>;` — Storage পড়া শেষ না হলে অপেক্ষা।
 - **লাইন 8** `if (!user) return <Navigate to="/login" replace />;` — Login নেই → `/login` (`replace` — back চাপলে ফিরবে না)।
 - **লাইন 9** `if (allowedRoles.length > 0 && !allowedRoles.includes(user.role)) {` — Role তালিকায় না থাকলে
-- **লাইন 10** `return <Navigate to="/dashboard" replace />;` — Dashboard-এ পাঠাও।
-- **লাইন 13** `return children;` — সব ঠিক থাকলে পেজ দেখাও।
+- **লাইন 10** `return <Navigate to="/dashboard" replace />;` — Dashboard-এ পাঠান।
+- **লাইন 13** `return children;` — সব ঠিক থাকলে পেজ দেখায়।
 
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
@@ -61,7 +79,6 @@ import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import ClientsCRM from "./pages/ClientsCRM";
 import Invoices from "./pages/Invoices";
-import SettingsBilling from "./pages/SettingsBilling";
 
 export default function App() {
   return (
@@ -94,14 +111,7 @@ export default function App() {
             </ProtectedRoute>
           }
         />
-        <Route
-          path="/billing"
-          element={
-            <ProtectedRoute allowedRoles={["admin", "agency_owner"]}>
-              <SettingsBilling />
-            </ProtectedRoute>
-          }
-        />
+        <Route path="*" element={<p className="p-10 text-center">This page arrives in a later class.</p>} />
       </Routes>
     </div>
   );
@@ -110,14 +120,14 @@ export default function App() {
 
 **লাইন বাই লাইন ব্যাখ্যা:**
 
-- **লাইন 1–9** `import { Routes, Route } from "react-router-dom";` … — Router, Navbar, guard ও সব পেজ import।
-- **লাইন 11–13** `export default function App() {` … — App ও wrapper।
-- **লাইন 14–15** `<Navbar />` … — Navbar ও Routes।
-- **লাইন 16–17** `<Route path="/" element={<LandingPage />} />` … — Public route।
-- **লাইন 18–25** `<Route` … — Login লাগবে (`/dashboard`)।
-- **লাইন 26–33** `<Route` … — `/clients` — সব role।
-- **লাইন 34–41** `<Route` … — `/invoices` — শুধু `admin`, `agency_owner`।
-- **লাইন 42–49** `<Route` … — `/billing` — একই সীমা।
+- **লাইন 1–8** `import { Routes, Route } from "react-router-dom";` … — Router, Navbar, guard ও পেজ import।
+- **লাইন 10–12** `export default function App() {` … — App ও wrapper।
+- **লাইন 13–14** `<Navbar />` … — Navbar ও Routes।
+- **লাইন 15–16** `<Route path="/" element={<LandingPage />} />` … — Public route।
+- **লাইন 17–24** `<Route` … — Login লাগবে (`/dashboard`)।
+- **লাইন 25–32** `<Route` … — `/clients` — সব role।
+- **লাইন 33–40** `<Route` … — `/invoices` — শুধু `admin`, `agency_owner`।
+- **লাইন 41** `<Route path="*" element={<p className="p-10 text-center">This page arrives in a later class.</p>} />` — অচেনা URL (আপাতত `/billing`-ও)।
 
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
@@ -247,7 +257,7 @@ export default function Invoices() {
 ## ⚙️ কিভাবে কাজ করে
 URL → `ProtectedRoute` → loading? → user? → role? → পেজ।
 
-## 🔒 সৎভাবে স্টুডেন্টকে বলো (খুব জরুরি)
+## 🔒 নিরাপত্তা (খুব জরুরি)
 এই নিরাপত্তা **শুধু ব্রাউজারে**। বর্তমান `Code.gs`:
 - password যাচাই করে না (যে কেউ যে কোনো email দিয়ে ঢুকতে পারে),
 - `token` যাচাই করে না,
@@ -262,10 +272,10 @@ URL → `ProtectedRoute` → loading? → user? → role? → পেজ।
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

@@ -1,0 +1,24 @@
+Title: Class 18: Google Sheets as a Multi-Tenant Relational Database — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Google Sheet-কে multi-tenant database বানানো; workspaceId।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 17
+
+শুরুতে যা লাগবে:
+- Google account (অনুশীলনের জন্য আলাদা হলে ভালো)
+- Chrome, ক্লাস ১৭-এর প্রজেক্ট
+
+ধাপে ধাপে:
+1. sheets.google.com-এ নতুন Sheet বানান।
+2. ৪টি tab বানান ও প্রথম সারিতে header আলাদা আলাদা cell-এ লিখুন: Users (id, email, name, role, plan, workspaceId), Clients (id, workspaceId, name, email, status, notes, createdAt), Invoices (id, workspaceId, clientName, amount, status, createdAt), Webhooks (workspaceId, webhookUrl, createdAt)।
+3. Sheet-এর Extensions → Apps Script খুলুন।
+4. backend/Code.gs-এর সম্পূর্ণ কোড editor-এ বসিয়ে Save করুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- কোড Save করার পরে: editor-এ function test() { Logger.log(handleLogin({ email: "demo@example.com" })) } লিখে Run করুন।
+- প্রথমবার Run করলে: Google permission চাইবে; নিজের account বেছে Allow করুন (নিজের script বলে "unverified" সতর্কতা আসতে পারে)।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- tab বা header-এর বানান ভিন্ন হলে কোড কাজ করবে না।
+- Apps Script অবশ্যই Sheet-এর ভেতর থেকে খুলতে হবে।

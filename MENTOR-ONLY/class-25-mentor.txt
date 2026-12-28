@@ -1,0 +1,59 @@
+মেন্টর প্রস্তুতি — Class 25: Production Build, Deployment & Micro-SaaS Capstone Defense
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- docs/defense/ এর rubric ও viva প্রশ্ন প্রিন্ট করে রাখুন।
+- final-exam/ স্টুডেন্টদের সাথে শেয়ার করবেন না।
+- স্টুডেন্টদের STUDENT-SETUP/class-25-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Build
+[ ] 2. Deploy
+[ ] 3. Environment variable
+[ ] 4. SPA rewrite
+[ ] 5. Documentation
+[ ] 6. Testing checklist
+[ ] 7. Defense
+[ ] 8. পুরো request lifecycle
+
+------------------------------------------------------------
+টপিক 1: Build
+
+npm run build → dist: ছোট ও optimized ফাইল।
+
+------------------------------------------------------------
+টপিক 2: Deploy
+
+Git → GitHub → Vercel/Netlify; push করলেই নতুন deploy।
+
+------------------------------------------------------------
+টপিক 3: Environment variable
+
+hosting-এ সেট; বদলালে redeploy।
+
+------------------------------------------------------------
+টপিক 4: SPA rewrite
+
+সব path → index.html।
+
+------------------------------------------------------------
+টপিক 5: Documentation
+
+README, user guide, checklist: অন্য কেউ যাতে চালাতে পারে।
+
+------------------------------------------------------------
+টপিক 6: Testing checklist
+
+তিন role, ৫ client সীমা, AI, invoice, webhook, মোবাইল, refresh।
+
+------------------------------------------------------------
+টপিক 7: Defense
+
+সমস্যা → সমাধান → architecture → demo → security সীমা → ভবিষ্যৎ। docs/defense-এর viva প্রশ্ন অনুশীলন করান।
+
+------------------------------------------------------------
+টপিক 8: পুরো request lifecycle
+
+ক্লিক → React state → api.js → doPost → Sheet/Gemini/Webhook → JSON → state → UI — একটা ছবি এঁকে পুরো কোর্স জোড়া দিন।

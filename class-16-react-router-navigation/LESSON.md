@@ -1,23 +1,35 @@
 # Class 16: Client-Side Routing & Programmatic Navigation
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-15-useeffect-lifecycle/project` |
-| **End result** | `class-16-react-router-navigation/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 15: Side Effects & Workspace Data Synchronization (`useEffect`)](../class-15-useeffect-lifecycle/LESSON.md)  
+➡️ পরের ক্লাস: [Class 17: Global Auth, Role & Plan State with React Context](../class-17-context-global-state/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 13](../class-13-react-vite-components/LESSON.md) · [ক্লাস 14](../class-14-controlled-forms-state/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 React Router: `Routes`, `Route`, `Link`, `useNavigate`।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. ক্লাস ১৪-এর stub রাখো।
-2. ফাইনাল `App.jsx` `ProtectedRoute`, `Invoices`, `SettingsBilling` import করে — এগুলো ক্লাস ২০ ও ২৩-এ আসবে। তাই আজ নিচের ছোট ভার্সন ব্যবহার করো।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
-#### ✍️ সাময়িক src/App.jsx
+### শুরুতে যা লাগবে
+- ক্লাস ১৫-এর প্রজেক্ট, Node.js
+- `react-router-dom` আগেই `package.json`-এ আছে, আলাদা ইনস্টল লাগবে না
+
+### শূন্য থেকে ধাপে ধাপে
+1. `npm run dev` চালান।
+2. `src/App.jsx` আপডেট করুন ও `components/Navbar.jsx` পড়ুন।
+3. Navbar-এর লিংকে ক্লিক করে পরীক্ষা করুন।
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `main.jsx`-এ `BrowserRouter` না থাকলে সাদা পেজ ও router error আসবে।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
+#### 📄 `frontend/src/App.jsx`
 
 ```jsx
 import { Routes, Route } from "react-router-dom";
@@ -26,15 +38,17 @@ import LandingPage from "./pages/LandingPage";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import ClientsCRM from "./pages/ClientsCRM";
+
 export default function App() {
   return (
-    <div className="min-h-screen bg-base-200">
+    <div className="min-h-screen bg-base-200 text-base-content">
       <Navbar />
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/clients" element={<ClientsCRM />} />
+        <Route path="*" element={<p className="p-10 text-center">This page arrives in a later class.</p>} />
       </Routes>
     </div>
   );
@@ -43,22 +57,18 @@ export default function App() {
 
 **লাইন বাই লাইন ব্যাখ্যা:**
 
-- **লাইন 1** `import { Routes, Route } from "react-router-dom";` — Router component
-- **লাইন 2** `import Navbar from "./components/Navbar";` — সব পেজে থাকবে
-- **লাইন 3** `import LandingPage from "./pages/LandingPage";` — `/`
-- **লাইন 4** `import Login from "./pages/Login";` — `/login`
-- **লাইন 5** `import Dashboard from "./pages/Dashboard";` — `/dashboard`
-- **লাইন 6** `import ClientsCRM from "./pages/ClientsCRM";` — `/clients`
-- **লাইন 7** `export default function App() {` — মূল component
-- **লাইন 9** `<div className="min-h-screen bg-base-200">` — পুরো স্ক্রিন ব্যাকগ্রাউন্ড
-- **লাইন 10** `<Navbar />` — `Routes`-এর বাইরে, তাই সবসময় দেখা যায়
-- **লাইন 11** `<Routes>` — URL মিলিয়ে একটা Route দেখায়
-- **লাইন 12** `<Route path="/" element={<LandingPage />} />` — হোম
-- **লাইন 13** `<Route path="/login" element={<Login />} />` — Login
-- **লাইন 14** `<Route path="/dashboard" element={<Dashboard />} />` — Dashboard
-- **লাইন 15** `<Route path="/clients" element={<ClientsCRM />} />` — CRM
+- **লাইন 1–6** `import { Routes, Route } from "react-router-dom";` … — Router, Navbar ও চারটা পেজ import। (`Invoices`, `Billing` পরের ক্লাসে।)
+- **লাইন 8** `export default function App() {` — মূল component।
+- **লাইন 10** `<div className="min-h-screen bg-base-200 text-base-content">` — পুরো স্ক্রিন ব্যাকগ্রাউন্ড।
+- **লাইন 11** `<Navbar />` — `Navbar` `Routes`-এর বাইরে, তাই সবসময় দেখা যায়।
+- **লাইন 12** `<Routes>` — URL মিলিয়ে একটা Route দেখায়।
+- **লাইন 13** `<Route path="/" element={<LandingPage />} />` — হোম।
+- **লাইন 14** `<Route path="/login" element={<Login />} />` — Login।
+- **লাইন 15** `<Route path="/dashboard" element={<Dashboard />} />` — Dashboard।
+- **লাইন 16** `<Route path="/clients" element={<ClientsCRM />} />` — CRM।
+- **লাইন 17** `<Route path="*" element={<p className="p-10 text-center">This page arrives in a later class.</p>} />` — `*` মানে অন্য যেকোনো URL — "পরের ক্লাসে আসছে" বার্তা।
 
-`main.jsx`-এ `<LandingPage />`-এর জায়গায় `<App />` বসাও।
+*(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
 #### 📄 `frontend/src/components/Navbar.jsx`
 
@@ -129,10 +139,10 @@ URL বদলায়, পেজ reload হয় না; React শুধু co
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

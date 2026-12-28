@@ -1,22 +1,58 @@
 # Class 23: Multi-User SaaS Quotas & Subscription Feature Gating
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-22-outbound-webhooks/project` |
-| **End result** | `class-23-subscription-feature-gating/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 22: Outbound Webhooks & Zapier / Make / Slack Integrations](../class-22-outbound-webhooks/LESSON.md)  
+➡️ পরের ক্লাস: [Class 24: SaaS Pricing Model & Live Plan Upgrade Flow](../class-24-saas-pricing-monetization/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 20](../class-20-auth-rbac-security/LESSON.md) · [ক্লাস 22](../class-22-outbound-webhooks/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Subscription অনুযায়ী feature gating ও Settings পেজ।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. একটা `free` user, ৪টা client আগে থেকে যোগ করা।
-2. `App.jsx`-এ `/billing` route ও import uncomment করো।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ২২-এর প্রজেক্ট ও backend
+
+### শূন্য থেকে ধাপে ধাপে
+1. `pages/SettingsBilling.jsx` বানান।
+2. `src/App.jsx`-এ import ও `/billing` route যোগ করুন।
+3. `npm run dev` চালান।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| পেজ তৈরি হওয়ার পরে | free user দিয়ে ৫টা client যোগ করে ৬ষ্ঠটা চেষ্টা করুন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `agency_owner` বা `admin` না হলে `/billing` খুলবে না।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
+#### 📄 `frontend/src/App.jsx` (ফাইলের লাইন 42–49)
+
+```jsx
+        <Route
+          path="/billing"
+          element={
+            <ProtectedRoute allowedRoles={["admin", "agency_owner"]}>
+              <SettingsBilling />
+            </ProtectedRoute>
+          }
+        />
+```
+
+**লাইন বাই লাইন ব্যাখ্যা:**
+
+- **লাইন 42–49** `<Route` … — `/billing` route: শুধু `admin` ও `agency_owner`। আগের `*` route-এর জায়গায় বসে; ওপরে `SettingsBilling` import করতে ভুলবেন না।
+
+*(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
+
 #### 📄 `frontend/src/pages/ClientsCRM.jsx` (ফাইলের লাইন 23–36)
 
 ```jsx
@@ -41,7 +77,7 @@ Subscription অনুযায়ী feature gating ও Settings পেজ।
 - **লাইন 23** `const handleAddClient = async (e) => {` — Form submit handler।
 - **লাইন 24** `e.preventDefault();` — Reload বন্ধ।
 - **লাইন 25** `if (user.plan === "free" && clients.length >= 5) {` — **Gate ১:** free ও ইতিমধ্যে ৫ client।
-- **লাইন 26** `return toast.error("Free plan limit reached (5 clients). Upgrade to Pro!");` — আটকাও ও upgrade বলো।
+- **লাইন 26** `return toast.error("Free plan limit reached (5 clients). Upgrade to Pro!");` — আটকে দেয় ও upgrade করতে বলে।
 - **লাইন 28–29** `try {` … — `{ ...form, workspaceId }` পাঠানো।
 - **লাইন 30** `toast.success("Client added & webhook triggered!");` — বার্তা (webhook না থাকলেও "triggered" বলে)।
 - **লাইন 31** `setForm({ name: "", email: "", status: "Lead", notes: "" });` — Form reset।
@@ -139,14 +175,78 @@ export default function SettingsBilling() {
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 `user.plan === "free" && clients.length >= 5` — exam-এ আসে।
 
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>frontend/src/App.jsx</code> (বদলেছে)</summary>
+
+````jsx
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import ProtectedRoute from "./components/ProtectedRoute";
+import LandingPage from "./pages/LandingPage";
+import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard";
+import ClientsCRM from "./pages/ClientsCRM";
+import Invoices from "./pages/Invoices";
+import SettingsBilling from "./pages/SettingsBilling";
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-base-200 text-base-content">
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/login" element={<Login />} />
+        <Route
+          path="/dashboard"
+          element={
+            <ProtectedRoute>
+              <Dashboard />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/clients"
+          element={
+            <ProtectedRoute>
+              <ClientsCRM />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/invoices"
+          element={
+            <ProtectedRoute allowedRoles={["admin", "agency_owner"]}>
+              <Invoices />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/billing"
+          element={
+            <ProtectedRoute allowedRoles={["admin", "agency_owner"]}>
+              <SettingsBilling />
+            </ProtectedRoute>
+          }
+        />
+      </Routes>
+    </div>
+  );
+}
+````
+
+</details>
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

@@ -6,7 +6,6 @@ import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import ClientsCRM from "./pages/ClientsCRM";
 import Invoices from "./pages/Invoices";
-import SettingsBilling from "./pages/SettingsBilling";
 
 export default function App() {
   return (
@@ -39,14 +38,7 @@ export default function App() {
             </ProtectedRoute>
           }
         />
-        <Route
-          path="/billing"
-          element={
-            <ProtectedRoute allowedRoles={["admin", "agency_owner"]}>
-              <SettingsBilling />
-            </ProtectedRoute>
-          }
-        />
+        <Route path="*" element={<p className="p-10 text-center">This page arrives in a later class.</p>} />
       </Routes>
     </div>
   );

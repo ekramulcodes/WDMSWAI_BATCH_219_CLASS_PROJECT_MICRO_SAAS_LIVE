@@ -1,21 +1,38 @@
 # Class 15: Side Effects & Workspace Data Synchronization (`useEffect`)
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-14-controlled-forms-state/project` |
-| **End result** | `class-15-useeffect-lifecycle/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 14: Controlled Forms & Immutable State Updates](../class-14-controlled-forms-state/LESSON.md)  
+➡️ পরের ক্লাস: [Class 16: Client-Side Routing & Programmatic Navigation](../class-16-react-router-navigation/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 13](../class-13-react-vite-components/LESSON.md) · [ক্লাস 14](../class-14-controlled-forms-state/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 `useEffect` দিয়ে পেজ খোলার সময় ডাটা আনা; dependency array।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-ক্লাস ১৪-এর stub চালু রাখো। Console খোলা রাখো যাতে effect কতবার চলে দেখা যায় (`StrictMode` থাকলে dev-এ দুবার; আমাদের কোডে নেই)।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ১৪-এর প্রজেক্ট, Node.js
+
+### শূন্য থেকে ধাপে ধাপে
+1. `npm run dev` চালান।
+2. `/dashboard` ও `/clients` খুলে `useEffect` অংশ লিখুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| কোড লেখার পরে | Console-এ `services/api.js`-এর log বসিয়ে দেখুন effect কতবার চলে, পরে log মুছে দিন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- dependency array বাদ দিলে অসীম loop হতে পারে।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `frontend/src/pages/Dashboard.jsx`
 
 ```jsx
@@ -111,14 +128,16 @@ Render (খালি) → effect → fetch → `setState` → আবার rende
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 Dependency array ভুল দিলে অসীম loop হয়ে Apps Script-এর quota শেষ হতে পারে।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - এই ক্লাসে আলাদা অ্যাসাইনমেন্ট নেই।
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

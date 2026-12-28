@@ -3,12 +3,12 @@ Description: filter ও reduce দিয়ে Total Clients, Open Leads, Paid R
 
 1. Dashboard হিসাব
 Class: 9
-Description: ১০টি sample client ও invoice নিয়ে total clients, open leads, paid revenue, unpaid amount ও conversion rate বের করো।
+Description: ১০টি sample client ও invoice নিয়ে total clients, open leads, paid revenue, unpaid amount ও conversion rate বের করুন।
 Submit: JS কোড ও output
 Marks: 10
 
 Student Instructions:
-- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কাজটি নিজে করবেন; সাহায্য নিলে কী সাহায্য নিয়েছেন তা লিখে দিন।
 - কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
-- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
-- নির্ধারিত সময়ের মধ্যে জমা দাও।
+- API key, password বা আসল মানুষের তথ্য জমা দেবেন না।
+- নির্ধারিত সময়ের মধ্যে জমা দিন।

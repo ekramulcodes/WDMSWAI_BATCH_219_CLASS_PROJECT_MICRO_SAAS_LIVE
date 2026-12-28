@@ -1,30 +1,44 @@
 # Class 25: Production Build, Deployment & Micro-SaaS Capstone Defense
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-24-saas-pricing-monetization/project` |
-| **End result** | `class-25-production-defense/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 24: SaaS Pricing Model & Live Plan Upgrade Flow](../class-24-saas-pricing-monetization/LESSON.md)  
+🏁 এটাই শেষ ক্লাস
+
+**আগে জানা দরকার:** [ক্লাস 19](../class-19-apps-script-rest-api/LESSON.md) · [ক্লাস 23](../class-23-subscription-feature-gating/LESSON.md) · [ক্লাস 24](../class-24-saas-pricing-monetization/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Deploy, documentation, final defense।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. GitHub, Vercel বা Netlify account।
-2. 🔴 Local-এ একবার:
-```bash
-cd frontend
-npm install -D @vitejs/plugin-react@^4
-npm run build
-```
-এটা না করলে deploy-ও fail করবে। আপডেট হওয়া `package.json` ও `package-lock.json` commit করো।
-3. Hosting dashboard-এ Environment Variable `VITE_GAS_WEB_APP_URL` দাও।
-4. `.env` GitHub-এ যাবে না (`.gitignore`-এ আছে)।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- সম্পূর্ণ প্রজেক্ট, deploy করা backend
+- GitHub account ও Vercel অথবা Netlify account
+
+### শূন্য থেকে ধাপে ধাপে
+1. `cd frontend` করে `npm install` ও `npm run build` চালান; error না থাকলে `dist` ফোল্ডার হবে।
+2. মূল ফোল্ডারে `vercel.json` বা `netlify.toml`, `README.md` ও `docs` ফাইল বানান।
+3. `.gitignore`-এ `.env` আছে কি না দেখুন।
+4. `git add .` ও `git commit`, তারপর GitHub-এ নতুন repository বানিয়ে push করুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| push করার পরে | Vercel/Netlify-তে repository import করুন (GitHub-এর অনুমতি দিতে হবে)। |
+| import করার সময়, Deploy-এর আগে | Environment Variable `VITE_GAS_WEB_APP_URL` যোগ করুন। |
+| deploy হওয়ার পরে | live URL-এ সব flow পরীক্ষা করুন ও `README.md`-তে URL বসান। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- env variable না দিলে live সাইটে login কাজ করবে না; দেওয়ার পর redeploy করতে হয়।
+- `.env` বা API key GitHub-এ গেলে সাথে সাথে key বাতিল করুন।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `vercel.json`
 
 ```json
@@ -110,19 +124,88 @@ dist
 ## ▶️ Defense demo ক্রম
 Login → Dashboard → client যোগ → ৬ষ্ঠ client আটকানো → upgrade → AI draft → invoice → Paid → webhook.site → `team_member` দিয়ে `/billing` আটকানো।
 
-`docs/defense/` এ checklist, rubric ও viva প্রশ্ন আছে; `final-exam/` শুধু instructor-এর জন্য। `README.md`-এর Live Demo URL নিজের আসল URL দিয়ে বদলাও।
+`docs/defense/` এ checklist, rubric ও viva প্রশ্ন আছে; `final-exam/` শুধু instructor-এর জন্য। `README.md`-এর Live Demo URL নিজের আসল URL দিয়ে বদলান।
 
 ## ⭐ Production-এর আগে যা বাকি
 Server-side auth ও plan যাচাই, আসল payment, error handling।
+
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>docs/defense/checklist.md</code> (নতুন)</summary>
+
+````markdown
+# Final Handover Checklist
+- [ ] Live deployed URL in README.md
+- [ ] Google Sheet with `Users`, `Clients`, `Invoices`, `Webhooks` tabs
+- [ ] `GEMINI_API_KEY` stored in Apps Script Properties (never hardcoded in frontend)
+- [ ] Tested `agency_owner` vs `team_member` access control
+- [ ] Tested Free tier 5-client cap and Pro tier AI unlock
+- [ ] Tested outbound webhook delivery to webhook.site or Zapier
+````
+
+</details>
+
+<details><summary><code>docs/defense/rubric.md</code> (নতুন)</summary>
+
+````markdown
+# Final Micro-SaaS Defense Rubric (100 Marks)
+| Area | Marks | Criteria |
+|---|---:|---|
+| Live Deployment & Architecture | 15 | Frontend live on Vercel/Netlify + GAS backend connected |
+| Multi-Tenant Database & CRUD | 20 | `workspaceId` isolation across Users, Clients, Invoices, Webhooks |
+| Auth & Role-Based Access Control | 15 | Protected routes enforcing `agency_owner`, `team_member`, `admin` |
+| Gemini AI Automation | 15 | Working server-side AI lead follow-up draft generation |
+| Outbound Webhook Integration | 15 | Live JSON event trigger on `client.created` and `invoice.paid` |
+| Subscription & Pricing Gating | 10 | Enforced Free plan quota + Pro/Business upgrade unlock |
+| Code Defense & Viva | 10 | Student explains architecture, security, and business model |
+````
+
+</details>
+
+<details><summary><code>docs/defense/viva-questions.md</code> (নতুন)</summary>
+
+````markdown
+# Viva Defense Questions
+1. How does `workspaceId` prevent one agency from reading another agency's clients?
+2. Why do we send `Content-Type: text/plain;charset=utf-8` when calling Google Apps Script from `fetch`?
+3. Why is `GEMINI_API_KEY` stored in `PropertiesService` instead of `.env` in React?
+4. How does `ProtectedRoute.jsx` restrict `team_member` users from viewing `/invoices` and `/billing`?
+5. Walk through what happens step-by-step when a user clicks **Mark Paid** on an invoice.
+````
+
+</details>
+
+<details><summary><code>docs/USER_GUIDE.md</code> (নতুন)</summary>
+
+````markdown
+# ClientFlow Pro User Guide
+1. **Sign In**: Choose `Agency Owner`, `Team Member`, or `Platform Super Admin`.
+2. **CRM & AI**: Add leads in `ClientsCRM`. Free tier allows up to 5 clients. Upgrade to `Pro` to unlock Gemini AI follow-up drafts.
+3. **Invoices & Webhooks**: Create invoices, mark them `Paid`, and fire JSON payloads to Zapier/Make/Slack.
+````
+
+</details>
+
+<details><summary><code>README.md</code> (নতুন)</summary>
+
+````markdown
+# ClientFlow Pro — Final Micro-SaaS Capstone
+Live Demo: https://clientflow-pro.vercel.app
+Backend: Google Apps Script Web App + Google Sheets + Gemini 2.5 Flash API
+````
+
+</details>
 
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

@@ -23,7 +23,7 @@ C) API key বানাতে
 D) সব route-এ index.html দিতে
 Answer: D
 
-4. env variable production-এ কোথায় দেবে?
+4. env variable production-এ কোথায় দেবেন?
 A) README-তে secret
 B) index.html-এ
 C) hosting dashboard-এ
@@ -37,7 +37,7 @@ C) node_modules, dist, .env
 D) README
 Answer: C
 
-6. এই প্রজেক্ট build-এর আগে কোন missing package যোগ করবে?
+6. এই প্রজেক্ট build-এর আগে কোন missing package যোগ করবেন?
 A) lodash
 B) @vitejs/plugin-react
 C) jquery
@@ -109,8 +109,8 @@ Answer: C
 
 Student Instructions:
 - সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
-- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নিন।
 - কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
-- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
-- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
-- Submit করার আগে সব উত্তর একবার দেখে নাও।
+- কারও সাথে আলোচনা করবেন না এবং প্রশ্নের screenshot শেয়ার করবেন না।
+- পেজ refresh বা back করবেন না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানান।
+- Submit করার আগে সব উত্তর একবার দেখে নিন।

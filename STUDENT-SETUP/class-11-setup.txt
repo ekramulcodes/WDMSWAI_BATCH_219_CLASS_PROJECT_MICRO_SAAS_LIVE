@@ -1,0 +1,18 @@
+Title: Class 11: Environment Variables & LocalStorage Session Persistence — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Environment variable ও localStorage দিয়ে session মনে রাখা।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 10
+
+শুরুতে যা লাগবে:
+- ক্লাস ১০-এর প্রজেক্ট, Chrome DevTools
+- আজ কোনো install লাগবে না
+
+ধাপে ধাপে:
+1. প্রজেক্টে .env.example ফাইল বানিয়ে দেখুন (Vite-এ ক্লাস ১৯ থেকে ব্যবহার হবে)।
+2. DevTools → Application → Local Storage খুলুন।
+3. Console-এ localStorage.setItem, getItem, removeItem ও JSON.stringify/parse পরীক্ষা করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- .env ফাইল কখনো GitHub-এ push করবেন না।

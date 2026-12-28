@@ -1,0 +1,25 @@
+Title: Class 25: Production Build, Deployment & Micro-SaaS Capstone Defense — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Deploy, documentation, final defense।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 19, ক্লাস 23, ক্লাস 24
+
+শুরুতে যা লাগবে:
+- সম্পূর্ণ প্রজেক্ট, deploy করা backend
+- GitHub account ও Vercel অথবা Netlify account
+
+ধাপে ধাপে:
+1. cd frontend করে npm install ও npm run build চালান; error না থাকলে dist ফোল্ডার হবে।
+2. মূল ফোল্ডারে vercel.json বা netlify.toml, README.md ও docs ফাইল বানান।
+3. .gitignore-এ .env আছে কি না দেখুন।
+4. git add . ও git commit, তারপর GitHub-এ নতুন repository বানিয়ে push করুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- push করার পরে: Vercel/Netlify-তে repository import করুন (GitHub-এর অনুমতি দিতে হবে)।
+- import করার সময়, Deploy-এর আগে: Environment Variable VITE_GAS_WEB_APP_URL যোগ করুন।
+- deploy হওয়ার পরে: live URL-এ সব flow পরীক্ষা করুন ও README.md-তে URL বসান।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- env variable না দিলে live সাইটে login কাজ করবে না; দেওয়ার পর redeploy করতে হয়।
+- .env বা API key GitHub-এ গেলে সাথে সাথে key বাতিল করুন।

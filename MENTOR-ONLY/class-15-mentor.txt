@@ -1,0 +1,52 @@
+মেন্টর প্রস্তুতি — Class 15: Side Effects & Workspace Data Synchronization (useEffect)
+সময় পরিকল্পনা: ২০ মিনিট concept, ৬৫ মিনিট live coding, ১৫ মিনিট প্রশ্নোত্তর ও Git commit
+
+ক্লাসের আগে:
+- dependency array বদলে পার্থক্য দেখানোর প্রস্তুতি রাখুন।
+- স্টুডেন্টদের STUDENT-SETUP/class-15-setup.txt পাঠান।
+
+==================== টপিক অনুযায়ী ব্যাখ্যা ====================
+
+আজকের টপিক তালিকা (পড়ানো হলে টিক দিন):
+[ ] 1. Side effect
+[ ] 2. useEffect ও dependency
+[ ] 3. Lifecycle
+[ ] 4. অসীম loop
+[ ] 5. Data fetching ধাপ
+[ ] 6. Promise-এর দুই ধরন
+[ ] 7. Derived data
+
+------------------------------------------------------------
+টপিক 1: Side effect
+
+render-এর বাইরের কাজ: data আনা, storage, timer।
+
+------------------------------------------------------------
+টপিক 2: useEffect ও dependency
+
+না দিলে প্রতি render; [] শুধু mount; [x] x বদলালে।
+
+------------------------------------------------------------
+টপিক 3: Lifecycle
+
+mount → update → unmount; cleanup function return করা যায় (timer, listener)।
+
+------------------------------------------------------------
+টপিক 4: অসীম loop
+
+effect-এ setState আর dependency ভুল হলে; quota শেষ হতে পারে।
+
+------------------------------------------------------------
+টপিক 5: Data fetching ধাপ
+
+খালি state → fetch → set → re-render। ভালো অ্যাপে loading, error ও empty অবস্থা থাকে; আমাদের Dashboard error গিলে ফেলে, উন্নতির জায়গা হিসেবে বলুন।
+
+------------------------------------------------------------
+টপিক 6: Promise-এর দুই ধরন
+
+.then/.catch আর async/await একই জিনিস। effect function নিজে async হয় না, ভেতরে function ডাকে।
+
+------------------------------------------------------------
+টপিক 7: Derived data
+
+filtered তালিকা আলাদা state নয়, প্রতি render-এ হিসাব।

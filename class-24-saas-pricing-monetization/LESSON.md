@@ -1,21 +1,39 @@
 # Class 24: SaaS Pricing Model & Live Plan Upgrade Flow
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-23-subscription-feature-gating/project` |
-| **End result** | `class-24-saas-pricing-monetization/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 23: Multi-User SaaS Quotas & Subscription Feature Gating](../class-23-subscription-feature-gating/LESSON.md)  
+➡️ পরের ক্লাস: [Class 25: Production Build, Deployment & Micro-SaaS Capstone Defense](../class-25-production-defense/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 17](../class-17-context-global-state/LESSON.md) · [ক্লাস 23](../class-23-subscription-feature-gating/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Pricing model ও live plan upgrade flow (payment ছাড়া demo)।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-`Users` tab পাশে খোলা রাখো, `plan` cell বদলানো দেখাবে।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ২৩-এর প্রজেক্ট ও backend
+- নতুন কোনো install নেই
+
+### শূন্য থেকে ধাপে ধাপে
+1. `SettingsBilling.jsx`-এর `handlePlanChange` ও `Code.gs`-এর `updatePlan` মিলিয়ে পড়ুন।
+2. অ্যাপ চালিয়ে প্ল্যান বদলান।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| প্ল্যান বদলানোর পরে | Sheet-এর `plan` cell ও Navbar-এর badge মিলিয়ে দেখুন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- এটা demo upgrade; কোনো payment নেওয়া হয় না।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `frontend/src/pages/SettingsBilling.jsx` (ফাইলের লাইন 10–14)
 
 ```jsx
@@ -75,14 +93,16 @@ Frontend-এর `upgradePlan` ক্লাস ১৭-এ, pricing card ক্ল
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 Server ও client state দুটোই আপডেট।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - এই ক্লাসে আলাদা অ্যাসাইনমেন্ট নেই।
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

@@ -1,29 +1,49 @@
 # Class 13: React + Vite + DaisyUI Setup & Reusable Component Architecture
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-12-error-loading-states/project` |
-| **End result** | `class-13-react-vite-components/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 12: Async Error Handling, Loading Spinners & Toast Feedback](../class-12-error-loading-states/LESSON.md)  
+➡️ পরের ক্লাস: [Class 14: Controlled Forms & Immutable State Updates](../class-14-controlled-forms-state/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 03](../class-03-tailwind-intro/LESSON.md) · [ক্লাস 04](../class-04-flexbox-grid/LESSON.md) · [ক্লাস 07](../class-07-js-data-structures/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 React component, JSX, props/`map`, `key`, Vite + Tailwind v4 + DaisyUI।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. Node.js 20+ (`node -v`)।
-2. `frontend` ফোল্ডারে:
-```bash
-npm install
-npm install -D @vitejs/plugin-react@^4
-```
-> 🔴 **দ্বিতীয় কমান্ডটা বাধ্যতামূলক।** `vite.config.js` এই package import করে কিন্তু `package.json`-এ নেই; না দিলে `npm run dev` error দেবে।
-3. VS Code extension: ES7+ React snippets (ঐচ্ছিক)।
-4. ক্লাস ফোল্ডারের কোড পুরো অ্যাপের ফাইল ধরে রেখেছে (যেগুলো ক্লাস ১৬–২০-এ আসে), তাই আজ নিচের **সাময়িক `main.jsx`** দিয়ে চালাবে।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- Node.js 20 বা নতুন
+- VS Code, Chrome, ইন্টারনেট (package ডাউনলোডের জন্য)
+- ঐচ্ছিক extension: ES7+ React snippets
+
+### শূন্য থেকে ধাপে ধাপে
+1. `node -v` দিয়ে version দেখুন (20+)।
+2. নতুন প্রজেক্ট ফোল্ডারে `frontend` নামে ফোল্ডার বানান।
+3. `frontend/package.json` ও `frontend/vite.config.js` বানান।
+4. terminal-এ `cd frontend` করে `npm install` চালান।
+5. `index.html`, `src/main.jsx`, `src/index.css`, তারপর বাকি `components`, `pages`, `context`, `services` ফাইল বানান (সব কোড এই পেজে আছে)।
+6. `public/assets/images/favicon.svg` বানান।
+7. মূল ফোল্ডারে `.gitignore` বানান।
+8. `npm run dev` চালান ও terminal-এ দেখানো `http://localhost:5173` খুলুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| পেজ চালু হওয়ার পরে | URL-এর শেষে `/login`, `/dashboard`, `/clients` লিখে অন্য পেজ দেখুন। |
+| নতুন package লাগলে | dev server Ctrl+C দিয়ে বন্ধ করে `npm install package-name`, তারপর আবার `npm run dev`। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- `npm install` না করলে `vite is not recognized` error আসবে।
+- `npm run dev` অবশ্যই `frontend` ফোল্ডারের ভেতর থেকে চালাতে হবে।
+- ফাইলের নামে বড়/ছোট হাতের অক্ষর হুবহু হতে হবে (`LandingPage.jsx`)।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `frontend/package.json`
 
 ```json
@@ -45,6 +65,7 @@ npm install -D @vitejs/plugin-react@^4
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
     "daisyui": "^5.0.0",
     "tailwindcss": "^4.0.0",
     "vite": "^6.0.0"
@@ -64,8 +85,10 @@ npm install -D @vitejs/plugin-react@^4
 - **লাইন 14** `"react-hot-toast": "^2.4.1",` — Toast notification।
 - **লাইন 15** `"react-router-dom": "^7.0.0"` — Routing।
 - **লাইন 17** `"devDependencies": {` — শুধু development-এ লাগে।
-- **লাইন 18–20** `"@tailwindcss/vite": "^4.0.0",` … — Tailwind v4 ও DaisyUI।
-- **লাইন 21** `"vite": "^6.0.0"` — Vite build tool।
+- **লাইন 18** `"@tailwindcss/vite": "^4.0.0",` — Tailwind v4-এর Vite plugin।
+- **লাইন 19** `"@vitejs/plugin-react": "^4.3.4",` — React plugin (`vite.config.js` এটা import করে)।
+- **লাইন 20–21** `"daisyui": "^5.0.0",` … — DaisyUI ও Tailwind v4।
+- **লাইন 22** `"vite": "^6.0.0"` — Vite build tool।
 
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
@@ -134,30 +157,6 @@ export default defineConfig({
 
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
-#### ✍️ সাময়িক src/main.jsx (ক্লাস ১৭ পর্যন্ত)
-
-```jsx
-import ReactDOM from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
-import LandingPage from "./pages/LandingPage";
-import "./index.css";
-ReactDOM.createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
-    <LandingPage />
-  </BrowserRouter>
-);
-```
-
-**লাইন বাই লাইন ব্যাখ্যা:**
-
-- **লাইন 1** `import ReactDOM from "react-dom/client";` — React 19 root API
-- **লাইন 2** `import { BrowserRouter } from "react-router-dom";` — `Link` কাজ করতে router লাগে
-- **লাইন 3** `import LandingPage from "./pages/LandingPage";` — আজকের পেজ
-- **লাইন 4** `import "./index.css";` — Style
-- **লাইন 5** `ReactDOM.createRoot(document.getElementById("root")).render(` — `#root`-এ render
-- **লাইন 6** `<BrowserRouter>` — Router মোড়ানো
-- **লাইন 7** `<LandingPage />` — Component ব্যবহার
-
 #### 📄 `frontend/src/pages/LandingPage.jsx`
 
 ```jsx
@@ -220,23 +219,471 @@ export default function LandingPage() {
 *(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
 
 ## ⚙️ কিভাবে কাজ করে
-`index.html` → `main.jsx` → `LandingPage` → JSX → DOM।
-
-```bash
-npm run dev
-```
+`index.html` → `main.jsx` → `App` → `LandingPage` → JSX → DOM।
 
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 Data + `map` + `key` pattern — client ও invoice table-এও একই।
+
+## 📦 এই ক্লাসের সম্পূর্ণ ফাইল
+
+নিচের ফাইলগুলো আজ নতুন বা বদলানো। ওপরে পুরোটা দেখানো হয়নি, তাই এখান থেকে সম্পূর্ণ কোড নিন।
+
+<details><summary><code>.gitignore</code> (নতুন)</summary>
+
+````
+node_modules
+dist
+.env
+.DS_Store
+.vercel
+````
+
+</details>
+
+<details><summary><code>frontend/.env.example</code> (নতুন)</summary>
+
+````bash
+VITE_GAS_WEB_APP_URL=https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec
+````
+
+</details>
+
+<details><summary><code>frontend/public/assets/images/favicon.svg</code> (নতুন)</summary>
+
+````xml
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1b5ef5"/><text x="32" y="43" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#fff">CF</text></svg>
+````
+
+</details>
+
+<details><summary><code>frontend/src/App.jsx</code> (নতুন)</summary>
+
+````jsx
+// Starter routes so every page can be opened. Routing is explained in Class 16.
+import { Routes, Route } from "react-router-dom";
+import LandingPage from "./pages/LandingPage";
+import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard";
+import ClientsCRM from "./pages/ClientsCRM";
+
+export default function App() {
+  return (
+    <div className="min-h-screen bg-base-200 text-base-content">
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/clients" element={<ClientsCRM />} />
+      </Routes>
+    </div>
+  );
+}
+````
+
+</details>
+
+<details><summary><code>frontend/src/components/Navbar.jsx</code> (নতুন)</summary>
+
+````jsx
+import { Link } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
+
+export default function Navbar() {
+  const { user, logout } = useAuth();
+
+  return (
+    <nav className="navbar bg-base-100 shadow-sm px-6">
+      <div className="flex-1">
+        <Link to="/" className="text-xl font-bold text-primary">
+          ClientFlow Pro
+        </Link>
+      </div>
+      <div className="flex gap-4 items-center">
+        {user ? (
+          <>
+            <Link to="/dashboard" className="btn btn-ghost btn-sm">Dashboard</Link>
+            <Link to="/clients" className="btn btn-ghost btn-sm">CRM & AI</Link>
+            {(user.role === "admin" || user.role === "agency_owner") && (
+              <>
+                <Link to="/invoices" className="btn btn-ghost btn-sm">Invoices</Link>
+                <Link to="/billing" className="btn btn-ghost btn-sm">
+                  Plan: <span className="badge badge-primary uppercase">{user.plan}</span>
+                </Link>
+              </>
+            )}
+            <button onClick={logout} className="btn btn-outline btn-error btn-sm">Logout</button>
+          </>
+        ) : (
+          <Link to="/login" className="btn btn-primary btn-sm">Sign In</Link>
+        )}
+      </div>
+    </nav>
+  );
+}
+````
+
+</details>
+
+<details><summary><code>frontend/src/context/AuthContext.jsx</code> (নতুন)</summary>
+
+````jsx
+// Temporary demo auth. The real AuthContext is written in Class 17.
+const demoUser = {
+  name: "Demo Founder",
+  email: "founder@agency.com",
+  role: "agency_owner",
+  plan: "free",
+  workspaceId: "WS-DEMO",
+  token: "demo",
+};
+
+export const AuthProvider = ({ children }) => children;
+
+export const useAuth = () => ({
+  user: demoUser,
+  loading: false,
+  login: () => {},
+  logout: () => {},
+  upgradePlan: () => {},
+});
+````
+
+</details>
+
+<details><summary><code>frontend/src/main.jsx</code> (নতুন)</summary>
+
+````jsx
+import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import { Toaster } from "react-hot-toast";
+import App from "./App";
+import { AuthProvider } from "./context/AuthContext";
+import "./index.css";
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <BrowserRouter>
+    <AuthProvider>
+      <Toaster position="top-right" />
+      <App />
+    </AuthProvider>
+  </BrowserRouter>
+);
+````
+
+</details>
+
+<details><summary><code>frontend/src/pages/ClientsCRM.jsx</code> (নতুন)</summary>
+
+````jsx
+import { useEffect, useState } from "react";
+import toast from "react-hot-toast";
+import { useAuth } from "../context/AuthContext";
+import { apiRequest } from "../services/api";
+
+export default function ClientsCRM() {
+  const { user } = useAuth();
+  const [clients, setClients] = useState([]);
+  const [search, setSearch] = useState("");
+  const [form, setForm] = useState({ name: "", email: "", status: "Lead", notes: "" });
+  const [aiDraft, setAiDraft] = useState("");
+  const [generating, setGenerating] = useState(false);
+
+  const loadClients = async () => {
+    const res = await apiRequest("GET_CLIENTS", { workspaceId: user.workspaceId }, user.token);
+    setClients(res.clients);
+  };
+
+  useEffect(() => {
+    loadClients();
+  }, []);
+
+  const handleAddClient = async (e) => {
+    e.preventDefault();
+    if (user.plan === "free" && clients.length >= 5) {
+      return toast.error("Free plan limit reached (5 clients). Upgrade to Pro!");
+    }
+    try {
+      await apiRequest("ADD_CLIENT", { ...form, workspaceId: user.workspaceId }, user.token);
+      toast.success("Client added & webhook triggered!");
+      setForm({ name: "", email: "", status: "Lead", notes: "" });
+      loadClients();
+    } catch (err) {
+      toast.error(err.message);
+    }
+  };
+
+  const handleGenerateAI = async (client) => {
+    if (user.plan === "free") {
+      return toast.error("AI Assistant requires Pro or Business plan.");
+    }
+    setGenerating(true);
+    try {
+      const res = await apiRequest("AI_FOLLOWUP", { client }, user.token);
+      setAiDraft(res.reply);
+      toast.success("AI reply drafted!");
+    } catch (err) {
+      toast.error(err.message);
+    } finally {
+      setGenerating(false);
+    }
+  };
+
+  const filtered = clients.filter((c) =>
+    c.name.toLowerCase().includes(search.toLowerCase()) ||
+    c.status.toLowerCase().includes(search.toLowerCase())
+  );
+
+  return (
+    <div className="max-w-6xl mx-auto p-6 grid lg:grid-cols-3 gap-6">
+      <div className="card bg-base-100 shadow p-6 h-fit">
+        <h2 className="text-xl font-bold mb-4">Add New Lead / Client</h2>
+        <form onSubmit={handleAddClient} className="space-y-3">
+          <input
+            className="input input-bordered w-full"
+            placeholder="Client / Company Name"
+            value={form.name}
+            onChange={(e) => setForm({ ...form, name: e.target.value })}
+            required
+          />
+          <input
+            className="input input-bordered w-full"
+            placeholder="Email Address"
+            value={form.email}
+            onChange={(e) => setForm({ ...form, email: e.target.value })}
+            required
+          />
+          <select
+            className="select select-bordered w-full"
+            value={form.status}
+            onChange={(e) => setForm({ ...form, status: e.target.value })}
+          >
+            <option value="Lead">Lead</option>
+            <option value="Proposal Sent">Proposal Sent</option>
+            <option value="Active Client">Active Client</option>
+          </select>
+          <textarea
+            className="textarea textarea-bordered w-full"
+            placeholder="Project requirements or inquiry notes..."
+            value={form.notes}
+            onChange={(e) => setForm({ ...form, notes: e.target.value })}
+          />
+          <button className="btn btn-primary w-full">Save Client</button>
+        </form>
+      </div>
+
+      <div className="lg:col-span-2 space-y-6">
+        <input
+          className="input input-bordered w-full bg-base-100"
+          placeholder="Search clients by name or pipeline status..."
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+        />
+
+        {aiDraft && (
+          <div className="alert bg-base-100 border-primary shadow">
+            <div className="w-full">
+              <div className="flex justify-between items-center mb-2">
+                <span className="font-bold text-primary">AI Suggested Follow-Up</span>
+                <button className="btn btn-xs" onClick={() => navigator.clipboard.writeText(aiDraft)}>
+                  Copy
+                </button>
+              </div>
+              <p className="whitespace-pre-line text-sm">{aiDraft}</p>
+            </div>
+          </div>
+        )}
+
+        <div className="overflow-x-auto bg-base-100 rounded-box shadow">
+          <table className="table">
+            <thead>
+              <tr>
+                <th>Client</th>
+                <th>Status</th>
+                <th>Notes</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              {filtered.map((client) => (
+                <tr key={client.id}>
+                  <td>
+                    <div className="font-bold">{client.name}</div>
+                    <div className="text-xs opacity-60">{client.email}</div>
+                  </td>
+                  <td><span className="badge badge-outline">{client.status}</span></td>
+                  <td className="max-w-xs truncate">{client.notes}</td>
+                  <td>
+                    <button
+                      disabled={generating}
+                      onClick={() => handleGenerateAI(client)}
+                      className="btn btn-xs btn-secondary"
+                    >
+                      {generating ? "Thinking..." : "AI Draft"}
+                    </button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  );
+}
+````
+
+</details>
+
+<details><summary><code>frontend/src/pages/Dashboard.jsx</code> (নতুন)</summary>
+
+````jsx
+import { useEffect, useState } from "react";
+import { useAuth } from "../context/AuthContext";
+import { apiRequest } from "../services/api";
+
+export default function Dashboard() {
+  const { user } = useAuth();
+  const [stats, setStats] = useState({ totalClients: 0, activeLeads: 0, revenue: 0 });
+
+  useEffect(() => {
+    apiRequest("GET_STATS", { workspaceId: user.workspaceId }, user.token)
+      .then((res) => setStats(res.stats))
+      .catch(() => {});
+  }, [user]);
+
+  return (
+    <div className="max-w-6xl mx-auto p-6">
+      <div className="flex justify-between items-center mb-8">
+        <div>
+          <h1 className="text-3xl font-bold">Welcome, {user.name}</h1>
+          <p className="opacity-70">Role: {user.role} | Workspace: {user.workspaceId}</p>
+        </div>
+      </div>
+
+      <div className="grid md:grid-cols-3 gap-6">
+        <div className="stat bg-base-100 rounded-box shadow">
+          <div className="stat-title">Total Clients</div>
+          <div className="stat-value text-primary">{stats.totalClients}</div>
+        </div>
+        <div className="stat bg-base-100 rounded-box shadow">
+          <div className="stat-title">Open Leads</div>
+          <div className="stat-value text-secondary">{stats.activeLeads}</div>
+        </div>
+        <div className="stat bg-base-100 rounded-box shadow">
+          <div className="stat-title">Paid Revenue</div>
+          <div className="stat-value text-success">${stats.revenue}</div>
+        </div>
+      </div>
+    </div>
+  );
+}
+````
+
+</details>
+
+<details><summary><code>frontend/src/pages/Login.jsx</code> (নতুন)</summary>
+
+````jsx
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import toast from "react-hot-toast";
+import { useAuth } from "../context/AuthContext";
+import { apiRequest } from "../services/api";
+
+export default function Login() {
+  const [email, setEmail] = useState("founder@agency.com");
+  const [password, setPassword] = useState("123456");
+  const [role, setRole] = useState("agency_owner");
+  const { login } = useAuth();
+  const navigate = useNavigate();
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    try {
+      const res = await apiRequest("LOGIN", { email, password, role });
+      login(res.user);
+      toast.success(`Logged in as ${res.user.role}`);
+      navigate("/dashboard");
+    } catch (err) {
+      toast.error(err.message);
+    }
+  };
+
+  return (
+    <div className="max-w-md mx-auto mt-16 card bg-base-100 shadow-lg p-8">
+      <h2 className="text-2xl font-bold mb-6">Workspace Sign In</h2>
+      <form onSubmit={handleSubmit} className="space-y-4">
+        <input
+          type="email"
+          className="input input-bordered w-full"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          placeholder="Work Email"
+          required
+        />
+        <input
+          type="password"
+          className="input input-bordered w-full"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          placeholder="Password"
+          required
+        />
+        <select
+          className="select select-bordered w-full"
+          value={role}
+          onChange={(e) => setRole(e.target.value)}
+        >
+          <option value="agency_owner">Agency Owner (Full Access)</option>
+          <option value="team_member">Team Member (CRM & Tasks Only)</option>
+          <option value="admin">Platform Super Admin</option>
+        </select>
+        <button type="submit" className="btn btn-primary w-full">Access SaaS</button>
+      </form>
+    </div>
+  );
+}
+````
+
+</details>
+
+<details><summary><code>frontend/src/services/api.js</code> (নতুন)</summary>
+
+````js
+// Temporary in-memory API. The real fetch() version is connected in Class 19.
+const clients = [
+  { id: "CL-1", name: "Rahim Traders", email: "rahim@example.com", status: "Lead", notes: "Needs a website" },
+];
+
+export async function apiRequest(action, payload = {}, token = "") {
+  if (action === "LOGIN") {
+    const user = {
+      name: payload.email.split("@")[0],
+      email: payload.email,
+      role: payload.role,
+      plan: "free",
+      workspaceId: "WS-DEMO",
+      token: "demo",
+    };
+    return { success: true, user };
+  }
+  if (action === "ADD_CLIENT") clients.push({ ...payload, id: "CL-" + Date.now() });
+  if (action === "AI_FOLLOWUP") return { success: true, reply: "Demo draft for " + payload.client.name };
+  const activeLeads = clients.filter((c) => c.status === "Lead").length;
+  return { success: true, clients: [...clients], stats: { totalClients: clients.length, activeLeads, revenue: 0 } };
+}
+````
+
+</details>
 
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .

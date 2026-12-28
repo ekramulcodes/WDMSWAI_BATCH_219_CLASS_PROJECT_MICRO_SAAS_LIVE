@@ -23,7 +23,7 @@
 6. [ক্লাস অনুযায়ী যাত্রা](#-ক্লাস-অনুযায়ী-যাত্রা)
 7. [ফোল্ডার গঠন](#-ফোল্ডার-গঠন)
 8. [চালু করার নিয়ম](#-চালু-করার-নিয়ম)
-9. [স্টুডেন্ট কী শিখবে ও কিভাবে উপকৃত হবে](#-স্টুডেন্ট-কী-শিখবে-ও-কিভাবে-উপকৃত-হবে)
+9. [স্টুডেন্টরা কী শিখবেন ও কিভাবে উপকৃত হবেন](#-স্টুডেন্টরা-কী-শিখবেন-ও-কিভাবে-উপকৃত-হবেন)
 10. [মূল্যায়ন](#-মূল্যায়ন)
 11. [সীমাবদ্ধতা ও পরবর্তী ধাপ](#️-সীমাবদ্ধতা-ও-পরবর্তী-ধাপ)
 
@@ -123,31 +123,31 @@ flowchart LR
 
 **প্রতিটি ক্লাসের ধরন:** ২০ মিনিট concept → ৬৫ মিনিট live coding → ১৫ মিনিট প্রশ্নোত্তর ও Git commit। এরপর ১৫টি MCQ, আর প্রয়োজন হলে অ্যাসাইনমেন্ট।
 
-📘 = lesson · ❓ = কুইজ · 📝 = অ্যাসাইনমেন্ট
+📘 = lesson · 📝 = অ্যাসাইনমেন্ট
 
 ### ধাপ ১ — Website-এর ভিত্তি (ক্লাস ১–৬)
 
 | ক্লাস | কী করানো হয় | প্রজেক্ট ফোল্ডারে কী আছে | রিসোর্স |
 |---|---|---|---|
-| 01 | Semantic HTML5 landing page | `index.html`, logo ও favicon | [📘](class-01-html5-semantics/LESSON.md) [❓](class-01-html5-semantics/MCQ-QUIZ.txt) [📝](class-01-html5-semantics/ASSIGNMENT.txt) |
-| 02 | Login form ও validation | + `login.html` | [📘](class-02-forms-media/LESSON.md) [❓](class-02-forms-media/MCQ-QUIZ.txt) [📝](class-02-forms-media/ASSIGNMENT.txt) |
-| 03 | Tailwind, brand token | Tailwind দিয়ে সাজানো `index.html`, `tailwind.config.js`, `input.css`, `package.json` | [📘](class-03-tailwind-intro/LESSON.md) [❓](class-03-tailwind-intro/MCQ-QUIZ.txt) [📝](class-03-tailwind-intro/ASSIGNMENT.txt) |
-| 04 | Flexbox ও Grid | ক্লাস ৩-এর পেজ; features grid lesson থেকে লাইভ যোগ হয় | [📘](class-04-flexbox-grid/LESSON.md) [❓](class-04-flexbox-grid/MCQ-QUIZ.txt) [📝](class-04-flexbox-grid/ASSIGNMENT.txt) |
-| 05 | AI-র কোড audit ও refactor | + `ai-raw-output.html` (অনুশীলনের কাঁচা কোড) | [📘](class-05-ai-ui-to-tailwind/LESSON.md) [❓](class-05-ai-ui-to-tailwind/MCQ-QUIZ.txt) [📝](class-05-ai-ui-to-tailwind/ASSIGNMENT.txt) |
-| 06 | FAQ accordion ও animation | আগের পেজ; নতুন অংশ lesson থেকে লাইভ যোগ হয় | [📘](class-06-components-animations/LESSON.md) [❓](class-06-components-animations/MCQ-QUIZ.txt) |
+| 01 | Semantic HTML5 landing page | `index.html`, logo ও favicon | [📘](class-01-html5-semantics/LESSON.md) [📝](class-01-html5-semantics/ASSIGNMENT.txt) |
+| 02 | Login form ও validation | + `login.html` | [📘](class-02-forms-media/LESSON.md) [📝](class-02-forms-media/ASSIGNMENT.txt) |
+| 03 | Tailwind, brand token | Tailwind দিয়ে সাজানো `index.html`, `tailwind.config.js`, `input.css`, `package.json` | [📘](class-03-tailwind-intro/LESSON.md) [📝](class-03-tailwind-intro/ASSIGNMENT.txt) |
+| 04 | Flexbox ও Grid | ক্লাস ৩-এর পেজ; features grid lesson থেকে লাইভ যোগ হয় | [📘](class-04-flexbox-grid/LESSON.md) [📝](class-04-flexbox-grid/ASSIGNMENT.txt) |
+| 05 | AI-র কোড audit ও refactor | + `ai-raw-output.html` (অনুশীলনের কাঁচা কোড) | [📘](class-05-ai-ui-to-tailwind/LESSON.md) [📝](class-05-ai-ui-to-tailwind/ASSIGNMENT.txt) |
+| 06 | FAQ accordion ও animation | আগের পেজ; নতুন অংশ lesson থেকে লাইভ যোগ হয় | [📘](class-06-components-animations/LESSON.md) |
 
 ### ধাপ ২ — JavaScript ও Data Logic (ক্লাস ৭–১২)
 
-এই ধাপের প্রজেক্ট ফোল্ডারগুলোতে একই ভিত্তি: `index.html`, `crm-logic.js`, `api.js`। প্রতিটি ক্লাস ঐ logic-এর আলাদা দিক নিয়ে কাজ করে। Login পেজ এই ফোল্ডারগুলোতে নেই।
+এই ধাপের প্রজেক্ট ফোল্ডারগুলোতে একই ভিত্তি: `index.html`, `crm-logic.js`, `api.js`। প্রতিটি ক্লাস ঐ logic-এর আলাদা দিক নিয়ে কাজ করে। `login.html` ক্লাস ৬-এর মতোই থাকে।
 
 | ক্লাস | কী করানো হয় | মূল অনুশীলন | রিসোর্স |
 |---|---|---|---|
-| 07 | Array, object, function | `PLANS`, `filterClients`, `calculatePaidRevenue` | [📘](class-07-js-data-structures/LESSON.md) [❓](class-07-js-data-structures/MCQ-QUIZ.txt) [📝](class-07-js-data-structures/ASSIGNMENT.txt) |
-| 08 | Search ও filter | Live search demo পেজ | [📘](class-08-search-filter-pipeline/LESSON.md) [❓](class-08-search-filter-pipeline/MCQ-QUIZ.txt) |
-| 09 | KPI হিসাব | `filter` ও `reduce` | [📘](class-09-financial-calculations/LESSON.md) [❓](class-09-financial-calculations/MCQ-QUIZ.txt) [📝](class-09-financial-calculations/ASSIGNMENT.txt) |
-| 10 | Fetch ও API wrapper | `apiRequest()` | [📘](class-10-fetch-api-wrapper/LESSON.md) [❓](class-10-fetch-api-wrapper/MCQ-QUIZ.txt) |
-| 11 | Env ও localStorage | Session মনে রাখা | [📘](class-11-env-localstorage/LESSON.md) [❓](class-11-env-localstorage/MCQ-QUIZ.txt) |
-| 12 | Error ও loading state | `try / catch / finally`, toast | [📘](class-12-error-loading-states/LESSON.md) [❓](class-12-error-loading-states/MCQ-QUIZ.txt) [📝](class-12-error-loading-states/ASSIGNMENT.txt) |
+| 07 | Array, object, function | `PLANS`, `filterClients`, `calculatePaidRevenue` | [📘](class-07-js-data-structures/LESSON.md) [📝](class-07-js-data-structures/ASSIGNMENT.txt) |
+| 08 | Search ও filter | Live search demo পেজ | [📘](class-08-search-filter-pipeline/LESSON.md) |
+| 09 | KPI হিসাব | `filter` ও `reduce` | [📘](class-09-financial-calculations/LESSON.md) [📝](class-09-financial-calculations/ASSIGNMENT.txt) |
+| 10 | Fetch ও API wrapper | `apiRequest()` | [📘](class-10-fetch-api-wrapper/LESSON.md) |
+| 11 | Env ও localStorage | Session মনে রাখা | [📘](class-11-env-localstorage/LESSON.md) |
+| 12 | Error ও loading state | `try / catch / finally`, toast | [📘](class-12-error-loading-states/LESSON.md) [📝](class-12-error-loading-states/ASSIGNMENT.txt) |
 
 ### ধাপ ৩ — React Application (ক্লাস ১৩–১৭)
 
@@ -155,26 +155,26 @@ flowchart LR
 
 | ক্লাস | কী করানো হয় | প্রজেক্টের অংশ | রিসোর্স |
 |---|---|---|---|
-| 13 | React, Vite, component | `LandingPage`, `Login`, `Dashboard`, `ClientsCRM`, `Navbar`, config ফাইল | [📘](class-13-react-vite-components/LESSON.md) [❓](class-13-react-vite-components/MCQ-QUIZ.txt) [📝](class-13-react-vite-components/ASSIGNMENT.txt) |
-| 14 | State ও controlled form | Login ও client form | [📘](class-14-controlled-forms-state/LESSON.md) [❓](class-14-controlled-forms-state/MCQ-QUIZ.txt) [📝](class-14-controlled-forms-state/ASSIGNMENT.txt) |
-| 15 | `useEffect` | Dashboard ও CRM ডাটা লোড | [📘](class-15-useeffect-lifecycle/LESSON.md) [❓](class-15-useeffect-lifecycle/MCQ-QUIZ.txt) |
-| 16 | Routing | + `App.jsx` | [📘](class-16-react-router-navigation/LESSON.md) [❓](class-16-react-router-navigation/MCQ-QUIZ.txt) [📝](class-16-react-router-navigation/ASSIGNMENT.txt) |
-| 17 | Global auth state | + `AuthContext.jsx`, `services/api.js` | [📘](class-17-context-global-state/LESSON.md) [❓](class-17-context-global-state/MCQ-QUIZ.txt) |
+| 13 | React, Vite, component | `LandingPage`, `Login`, `Dashboard`, `ClientsCRM`, `Navbar`, config ফাইল | [📘](class-13-react-vite-components/LESSON.md) [📝](class-13-react-vite-components/ASSIGNMENT.txt) |
+| 14 | State ও controlled form | Login ও client form | [📘](class-14-controlled-forms-state/LESSON.md) [📝](class-14-controlled-forms-state/ASSIGNMENT.txt) |
+| 15 | `useEffect` | Dashboard ও CRM ডাটা লোড | [📘](class-15-useeffect-lifecycle/LESSON.md) |
+| 16 | Routing | + `App.jsx` | [📘](class-16-react-router-navigation/LESSON.md) [📝](class-16-react-router-navigation/ASSIGNMENT.txt) |
+| 17 | Global auth state | + `AuthContext.jsx`, `services/api.js` | [📘](class-17-context-global-state/LESSON.md) |
 
 ### ধাপ ৪ — Full-Stack SaaS ও Launch (ক্লাস ১৮–২৫)
 
 | ক্লাস | কী করানো হয় | প্রজেক্টের অংশ | রিসোর্স |
 |---|---|---|---|
-| 18 | Sheets multi-tenant database | + `backend/Code.gs` | [📘](class-18-sheets-multitenant-db/LESSON.md) [❓](class-18-sheets-multitenant-db/MCQ-QUIZ.txt) [📝](class-18-sheets-multitenant-db/ASSIGNMENT.txt) |
-| 19 | REST-ধাঁচের API ও deploy | `doPost` router, frontend সংযোগ | [📘](class-19-apps-script-rest-api/LESSON.md) [❓](class-19-apps-script-rest-api/MCQ-QUIZ.txt) [📝](class-19-apps-script-rest-api/ASSIGNMENT.txt) |
-| 20 | Role-based access | + `ProtectedRoute.jsx`, `Invoices.jsx` | [📘](class-20-auth-rbac-security/LESSON.md) [❓](class-20-auth-rbac-security/MCQ-QUIZ.txt) [📝](class-20-auth-rbac-security/ASSIGNMENT.txt) |
-| 21 | Gemini AI automation | AI follow-up draft | [📘](class-21-gemini-ai-automation/LESSON.md) [❓](class-21-gemini-ai-automation/MCQ-QUIZ.txt) [📝](class-21-gemini-ai-automation/ASSIGNMENT.txt) |
-| 22 | Outbound webhook | `client.created`, `invoice.paid` | [📘](class-22-outbound-webhooks/LESSON.md) [❓](class-22-outbound-webhooks/MCQ-QUIZ.txt) [📝](class-22-outbound-webhooks/ASSIGNMENT.txt) |
-| 23 | Feature gating | + `SettingsBilling.jsx` | [📘](class-23-subscription-feature-gating/LESSON.md) [❓](class-23-subscription-feature-gating/MCQ-QUIZ.txt) [📝](class-23-subscription-feature-gating/ASSIGNMENT.txt) |
-| 24 | Pricing ও upgrade flow | `UPDATE_PLAN` | [📘](class-24-saas-pricing-monetization/LESSON.md) [❓](class-24-saas-pricing-monetization/MCQ-QUIZ.txt) |
-| 25 | Deploy ও final defense | + deploy config, user guide, viva ও rubric | [📘](class-25-production-defense/LESSON.md) [❓](class-25-production-defense/MCQ-QUIZ.txt) [📝](class-25-production-defense/ASSIGNMENT.txt) |
+| 18 | Sheets multi-tenant database | + `backend/Code.gs` | [📘](class-18-sheets-multitenant-db/LESSON.md) [📝](class-18-sheets-multitenant-db/ASSIGNMENT.txt) |
+| 19 | REST-ধাঁচের API ও deploy | `doPost` router, frontend সংযোগ | [📘](class-19-apps-script-rest-api/LESSON.md) [📝](class-19-apps-script-rest-api/ASSIGNMENT.txt) |
+| 20 | Role-based access | + `ProtectedRoute.jsx`, `Invoices.jsx` | [📘](class-20-auth-rbac-security/LESSON.md) [📝](class-20-auth-rbac-security/ASSIGNMENT.txt) |
+| 21 | Gemini AI automation | AI follow-up draft | [📘](class-21-gemini-ai-automation/LESSON.md) [📝](class-21-gemini-ai-automation/ASSIGNMENT.txt) |
+| 22 | Outbound webhook | `client.created`, `invoice.paid` | [📘](class-22-outbound-webhooks/LESSON.md) [📝](class-22-outbound-webhooks/ASSIGNMENT.txt) |
+| 23 | Feature gating | + `SettingsBilling.jsx` | [📘](class-23-subscription-feature-gating/LESSON.md) [📝](class-23-subscription-feature-gating/ASSIGNMENT.txt) |
+| 24 | Pricing ও upgrade flow | `UPDATE_PLAN` | [📘](class-24-saas-pricing-monetization/LESSON.md) |
+| 25 | Deploy ও final defense | + deploy config, user guide, viva ও rubric | [📘](class-25-production-defense/LESSON.md) [📝](class-25-production-defense/ASSIGNMENT.txt) |
 
-> **Instructor নোট:** কিছু ক্লাসের `project/` ফোল্ডারের কোড আগের ক্লাসের মতোই থাকে, আর ক্লাস ১৩–১৬-এর ফোল্ডারে পরের ক্লাসের ফাইল import করা আছে। তাই ক্লাস নেওয়ার আগে ঐ ক্লাসের `LESSON.md`-এর সেটআপ অংশ পড়ুন।
+> **নোট:** প্রতিটি ক্লাসের সেটআপ ঐ ক্লাসের `LESSON.md`-এর শুরুতে এবং [STUDENT-SETUP](STUDENT-SETUP/) ফোল্ডারে আছে। ক্লাস ১৩–১৮-তে `services/api.js` সাময়িক (ডাটা memory-তে থাকে), ক্লাস ১৩–১৬-তে login user নকল।
 
 ## 📂 ফোল্ডার গঠন
 
@@ -183,6 +183,8 @@ micro-saas-live/
 ├── README.md                     ← এই ফাইল
 ├── FULL-PROJECT-GUIDE.md         ← ফাইনাল আর্কিটেকচারের সারসংক্ষেপ
 ├── LESSON-LINE-BY-LINE.md        ← গুরুত্বপূর্ণ লাইনগুলোর দ্রুত ব্যাখ্যা
+├── STUDENT-SETUP/                ← প্রতি ক্লাসের সেটআপ গাইড (txt)
+├── MENTOR-ONLY/                  ← 🔒 শেয়ার করার আগে সরাতে হবে
 ├── class-00-starter/             ← brand asset ও database schema
 ├── class-01-.../                 ← প্রতিটি ক্লাস ফোল্ডারে:
 │   ├── LESSON.md                 ←   সেটআপ, কোড, লাইন বাই লাইন ব্যাখ্যা
@@ -226,16 +228,14 @@ Google Sheet বানিয়ে ৪টি tab দিন (প্রথম স�
 ```bash
 cd class-25-production-defense/project/frontend
 npm install
-npm install -D @vitejs/plugin-react@^4
 cp .env.example .env      # .env-এ নিজের /exec URL বসান
 npm run dev
 ```
-> `@vitejs/plugin-react` আলাদাভাবে ইনস্টল করতে হয়, কারণ এটি এখনো `package.json`-এ যোগ করা নেই।
 
 ### ৪. Deploy
 GitHub-এ push করে Vercel বা Netlify-তে import করুন, আর `VITE_GAS_WEB_APP_URL` environment variable দিন।
 
-## 🎓 স্টুডেন্ট কী শিখবে ও কিভাবে উপকৃত হবে
+## 🎓 স্টুডেন্টরা কী শিখবেন ও কিভাবে উপকৃত হবেন
 
 **দক্ষতা**
 - Responsive website (HTML, Tailwind)

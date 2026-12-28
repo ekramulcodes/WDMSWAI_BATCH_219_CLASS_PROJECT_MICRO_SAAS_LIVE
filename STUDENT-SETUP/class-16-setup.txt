@@ -1,0 +1,18 @@
+Title: Class 16: Client-Side Routing & Programmatic Navigation — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+React Router: Routes, Route, Link, useNavigate।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 13, ক্লাস 14
+
+শুরুতে যা লাগবে:
+- ক্লাস ১৫-এর প্রজেক্ট, Node.js
+- react-router-dom আগেই package.json-এ আছে, আলাদা ইনস্টল লাগবে না
+
+ধাপে ধাপে:
+1. npm run dev চালান।
+2. src/App.jsx আপডেট করুন ও components/Navbar.jsx পড়ুন।
+3. Navbar-এর লিংকে ক্লিক করে পরীক্ষা করুন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- main.jsx-এ BrowserRouter না থাকলে সাদা পেজ ও router error আসবে।

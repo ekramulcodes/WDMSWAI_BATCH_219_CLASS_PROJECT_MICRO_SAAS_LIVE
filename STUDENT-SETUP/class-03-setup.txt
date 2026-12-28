@@ -1,0 +1,27 @@
+Title: Class 03: Tailwind CSS Setup, Design Tokens & Typography — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+Tailwind CSS utility class, design token (brand color, font), @apply।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 01, ক্লাস 02
+
+শুরুতে যা লাগবে:
+- ক্লাস ২-এর প্রজেক্ট
+- ইন্টারনেট (Tailwind CDN লোড হবে)
+- Node.js LTS (20 বা নতুন) — nodejs.org থেকে
+- VS Code extension: Tailwind CSS IntelliSense
+
+ধাপে ধাপে:
+1. Node.js ইনস্টল করে নতুন terminal-এ node -v ও npm -v চালান।
+2. প্রজেক্টের মূল ফোল্ডারে package.json বানান।
+3. npm install চালান (node_modules তৈরি হবে)।
+4. .gitignore ফাইল বানিয়ে তাতে node_modules লিখুন।
+5. tailwind.config.js ও src/input.css বানান।
+6. public/index.html আপডেট করুন ও Live Server-এ দেখুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- CDN দিয়ে পেজ তৈরি হয়ে যাওয়ার পরে (ঐচ্ছিক, আসল build শিখতে): npx tailwindcss -i ./src/input.css -o ./public/assets/css/output.css --watch চালান, তারপর index.html থেকে CDN script সরিয়ে <link rel="stylesheet" href="assets/css/output.css"> দিন।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- ইন্টারনেট না থাকলে CDN লোড হবে না, পেজ style ছাড়া দেখাবে।
+- npm চেনে না বললে Node ইনস্টলের পর terminal বন্ধ করে আবার খুলুন।

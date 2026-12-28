@@ -1,0 +1,22 @@
+Title: Class 10: Asynchronous Fetch & Centralized API Wrapper (api.js) — সেটআপ গাইড
+
+এই ক্লাসে কী শিখবেন:
+async/await, fetch, POST request আর এক জায়গায় API wrapper।
+
+আগে যে ক্লাসগুলো জানা দরকার: ক্লাস 07, ক্লাস 09
+
+শুরুতে যা লাগবে:
+- ক্লাস ৯-এর প্রজেক্ট, ইন্টারনেট, Live Server
+- webhook.site (account লাগে না)
+
+ধাপে ধাপে:
+1. public ফোল্ডার খুলে Live Server চালান।
+2. public/assets/js/api.js-এর কোড পড়ুন ও লিখুন।
+
+কাজের মাঝখানে যে সেটআপ লাগবে:
+- api.js লেখা শেষ হলে: webhook.site খুলে নিজের unique URL কপি করুন; Edit থেকে response body {"success":true} সেট করুন ও CORS headers চালু করুন।
+- তার পরে: Console-এ window.API_URL = "আপনার URL" চালান, তারপর const { apiRequest } = await import('/assets/js/api.js') ও await apiRequest("PING", { hello: "class" })।
+
+এগুলো না করলে প্রজেক্ট চলবে না:
+- window.API_URL import-এর আগে সেট করতে হবে; ভুল হলে পেজ refresh করে আবার করুন।
+- webhook.site public — শুধু নকল ডাটা পাঠাবেন।

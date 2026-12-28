@@ -1,25 +1,43 @@
 # Class 21: AI-Powered B2B Lead Follow-Up Generator (Gemini 2.5 Flash)
 
-| | |
-|---|---|
-| **Module** | ClientFlow Pro Micro-SaaS Capstone |
-| **Start from** | `class-20-auth-rbac-security/project` |
-| **End result** | `class-21-gemini-ai-automation/project` |
-| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+⬅️ আগের ক্লাস: [Class 20: Authentication & Role-Based Access Control (`ProtectedRoute.jsx`)](../class-20-auth-rbac-security/LESSON.md)  
+➡️ পরের ক্লাস: [Class 22: Outbound Webhooks & Zapier / Make / Slack Integrations](../class-22-outbound-webhooks/LESSON.md)
+
+**আগে জানা দরকার:** [ক্লাস 19](../class-19-apps-script-rest-api/LESSON.md) · [ক্লাস 20](../class-20-auth-rbac-security/LESSON.md)
 
 ---
 
-## 🎯 এই ক্লাসে কী শিখবে
+## 🎯 এই ক্লাসে কী শিখবেন
 Server-side থেকে Gemini API দিয়ে follow-up email draft।
 
-## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
-1. [Google AI Studio](https://aistudio.google.com) থেকে নিজে API key বানাও (স্ক্রিন শেয়ারে key দেখাবে না)।
-2. Apps Script → **Project Settings → Script Properties** → `GEMINI_API_KEY`।
-3. ⚠️ **ক্লাসের আগে model পরীক্ষা করো।** কোডে `gemini-2.5-flash`; 404 / "no longer available" এলে [deprecations পেজ](https://ai.google.dev/gemini-api/docs/deprecations) দেখে নতুন model নাম বসাও (যেমন `gemini-3.5-flash`)।
-4. Editor থেকে একবার function চালিয়ে external request permission দাও, তারপর New version deploy।
-5. Demo user-এর `plan` `pro` করো (Sheet-এ বদলে logout-login)।
+## 🧰 এই প্রজেক্টের সেটআপ
 
-## 💻 কোড
+### শুরুতে যা লাগবে
+- ক্লাস ২০-এর প্রজেক্ট ও backend
+- Gemini API key (aistudio.google.com)
+
+### শূন্য থেকে ধাপে ধাপে
+1. aistudio.google.com-এ গিয়ে নিজের API key বানান।
+2. Apps Script → Project Settings → Script Properties-এ নাম `GEMINI_API_KEY`, মান আপনার key।
+3. `Code.gs`-এর `generateAiFollowup` অংশ মিলিয়ে দেখুন।
+
+### ⏳ কাজের মাঝখানে যে সেটআপ লাগবে (শুরুতে নয়)
+
+| কখন | কী করবেন |
+|---|---|
+| key বসানোর পরে | editor-এ `function testAi() { Logger.log(generateAiFollowup({ name: "Test", email: "t@example.com", status: "Lead", notes: "demo" }).reply) }` Run করে permission দিন। |
+| test সফল হলে | New version deploy করুন। |
+| UI-তে পরীক্ষার আগে | Sheet-এর `Users` tab-এ নিজের `plan` `pro` করে আবার login করুন। |
+
+### ⚠️ এগুলো না করলে প্রজেক্ট চলবে না
+- key কখনো React কোড, `.env` বা GitHub-এ রাখবেন না।
+- model `404` বা "no longer available" দিলে ai.google.dev/gemini-api/docs/deprecations দেখে বর্তমান model নাম বসান।
+
+---
+
+## 💻 কোড ও ব্যাখ্যা
+
+
 #### 📄 `backend/Code.gs` (ফাইলের লাইন 101–112)
 
 ```js
@@ -108,14 +126,16 @@ AI Draft → `AI_FOLLOWUP` → `generateAiFollowup` → Gemini → `reply` → `
 ## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
 Key কখনো React-এ নয়। AI draft পাঠানোর আগে মানুষ পড়বে।
 
+> ℹ️ আজ প্রজেক্ট ফোল্ডারে কোনো ফাইল বদলায়নি; আগের ক্লাসের ফাইল দিয়েই অনুশীলন করবেন।
+
 ---
 
 ## 📝 কুইজ ও অ্যাসাইনমেন্ট
 
-- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- কুইজ ক্লাস শেষে দেওয়া হবে।
 - অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
 
-## ✅ ক্লাস শেষে Git commit
+## ✅ কাজ শেষে Git commit
 
 ```bash
 git add .
