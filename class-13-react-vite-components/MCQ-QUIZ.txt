@@ -1,0 +1,116 @@
+Title: Class 13: React + Vite + DaisyUI Setup & Reusable Component Architecture — MCQ Quiz
+Description: React ও Vite শুরু: component, JSX, map ও key, Tailwind v4 ও DaisyUI দিয়ে Landing Page।
+Total Questions: 15
+
+1. React component কী?
+A) CSS ফাইল
+B) UI ফেরত দেয় এমন function
+C) database table
+D) npm script
+Answer: B
+
+2. Component-এর নাম কী দিয়ে শুরু হয়?
+A) বড় হাতের অক্ষর
+B) সংখ্যা
+C) underscore বাধ্যতামূলক
+D) ছোট হাতের অক্ষর
+Answer: A
+
+3. JSX-এ class লেখা হয় কী দিয়ে?
+A) class-name
+B) cssClass
+C) styleClass
+D) className
+Answer: D
+
+4. JSX-এ JavaScript expression কোথায়?
+A) () শুধু
+B) [[]]
+C) {}
+D) <%%>
+Answer: C
+
+5. List render করতে কী ব্যবহার হয়?
+A) reduce শুধু
+B) while tag
+C) map
+D) repeat attribute
+Answer: C
+
+6. `key` prop কেন?
+A) password রাখতে
+B) React item চিনতে পারে
+C) CSS দিতে
+D) URL বানাতে
+Answer: B
+
+7. Vite কী?
+A) dev server ও build tool
+B) database
+C) CSS framework
+D) hosting কোম্পানি
+Answer: A
+
+8. Dev server চালানোর কমান্ড?
+A) npm start-server
+B) vite install
+C) node index.html
+D) npm run dev
+Answer: D
+
+9. `main.jsx` কোন element-এ render করে?
+A) #app-shell
+B) body সরাসরি সবসময়
+C) head
+D) #root
+Answer: D
+
+10. Tailwind v4 চালু হয় CSS-এ কোন লাইনে?
+A) @tailwind v4;
+B) import tailwind from css
+C) @import "tailwindcss";
+D) <link tailwind>
+Answer: C
+
+11. DaisyUI যোগ হয় কোন লাইনে?
+A) @daisy on;
+B) @plugin "daisyui";
+C) require(daisy) in HTML
+D) @apply daisyui
+Answer: B
+
+12. `vite.config.js` চালাতে এই প্রজেক্টে কোন package আলাদা ইনস্টল করতে হবে?
+A) @vitejs/plugin-react
+B) jquery
+C) express
+D) mongoose
+Answer: A
+
+13. `npm install` কী করে?
+A) package.json-এর dependency ইনস্টল
+B) ফাইল মুছে
+C) deploy করে
+D) Git commit করে
+Answer: A
+
+14. `data-theme="corporate"` কী?
+A) database নাম
+B) React hook
+C) route
+D) DaisyUI theme
+Answer: D
+
+15. Fragment `<>...</>` কেন?
+A) comment লিখতে
+B) CSS লিখতে
+C) অতিরিক্ত div ছাড়া একাধিক element ফেরত
+D) loop চালাতে
+Answer: C
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

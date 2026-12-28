@@ -1,0 +1,116 @@
+Title: Class 20: Authentication & Role-Based Access Control (ProtectedRoute.jsx) — MCQ Quiz
+Description: Protected route, role-based access control এবং Invoice পেজ।
+Total Questions: 15
+
+1. Authentication মানে কী?
+A) তুমি কে তা যাচাই
+B) কী করতে পারবে
+C) ডাটা backup
+D) পেজ design
+Answer: A
+
+2. Authorization মানে কী?
+A) নাম কী
+B) password বদল
+C) লগ রাখা
+D) কী করার অনুমতি আছে
+Answer: D
+
+3. RBAC এর পূর্ণরূপ?
+A) React Based App Code
+B) Route Before API Call
+C) Role-Based Access Control
+D) Remote Backup And Copy
+Answer: C
+
+4. Login না থাকলে ProtectedRoute কোথায় পাঠায়?
+A) /dashboard
+B) /login
+C) /billing
+D) /
+Answer: B
+
+5. Role অনুমোদিত না হলে কোথায় পাঠায়?
+A) /login
+B) /dashboard
+C) /404
+D) /clients
+Answer: B
+
+6. `<Navigate replace />`-এ replace কেন?
+A) history-তে আগের entry বদলায়
+B) পেজ দুবার খোলে
+C) user মুছে
+D) CSS বদলায়
+Answer: A
+
+7. `allowedRoles = []` হলে?
+A) কেউ পারে না
+B) শুধু admin
+C) error
+D) login করা যে কেউ ঢুকতে পারে
+Answer: D
+
+8. কোন role `/invoices` দেখতে পারে না?
+A) admin
+B) agency_owner
+C) team_member
+D) কেউই না সবাই পারে
+Answer: C
+
+9. `loading` চেক না করলে refresh-এ কী হয়?
+A) কিছু না
+B) admin হয়ে যায়
+C) ভুল করে login-এ পাঠাতে পারে
+D) Sheet মুছে
+Answer: C
+
+10. `onClick={() => markPaid(inv.id)}` এ arrow function কেন?
+A) দ্রুত করতে
+B) ক্লিকে চালাতে, render-এ নয়
+C) id লুকাতে
+D) বাধ্যতামূলক সব event-এ নয়, সাজাতে
+Answer: B
+
+11. পুরোনো user-এর role কোথা থেকে আসে?
+A) Users sheet থেকে
+B) dropdown থেকে
+C) CSS থেকে
+D) URL থেকে
+Answer: A
+
+12. শুধু frontend route guard কি আসল নিরাপত্তা?
+A) হ্যাঁ
+B) HTTPS হলে হ্যাঁ
+C) React হলে হ্যাঁ
+D) না
+Answer: D
+
+13. আসল অ্যাপে workspaceId কোথা থেকে নেওয়া উচিত?
+A) client যা পাঠায়
+B) URL থেকে
+C) localStorage থেকে সরাসরি
+D) server-এ যাচাই করা token থেকে
+Answer: D
+
+14. বর্তমান LOGIN কি password যাচাই করে?
+A) হ্যাঁ
+B) শুধু admin-এর
+C) না
+D) শুধু নতুন user-এর
+Answer: C
+
+15. Invoice-এর শুরুর status?
+A) Paid
+B) Unpaid
+C) Draft
+D) Lead
+Answer: B
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

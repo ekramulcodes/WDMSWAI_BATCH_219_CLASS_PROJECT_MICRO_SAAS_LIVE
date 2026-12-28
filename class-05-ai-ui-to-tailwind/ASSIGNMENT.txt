@@ -1,0 +1,14 @@
+Title: Class 05: AI-Assisted UI Generation & Refactoring to Clean Tailwind — Assignment
+Description: AI-এর তৈরি কাঁচা কোড audit করে semantic ও responsive Tailwind কোডে refactor করা।
+
+1. AI Output Audit
+Class: 5
+Description: AI দিয়ে একটি testimonial section বানাও, অন্তত ৫টি সমস্যা লিখে refactor করো।
+Submit: prompt, আগের কোড, পরের কোড, সমস্যার তালিকা
+Marks: 15
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

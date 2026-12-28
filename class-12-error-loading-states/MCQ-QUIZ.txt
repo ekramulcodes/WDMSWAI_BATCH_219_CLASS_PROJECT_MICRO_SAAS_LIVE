@@ -1,0 +1,116 @@
+Title: Class 12: Async Error Handling, Loading Spinners & Toast Feedback — MCQ Quiz
+Description: try, catch, finally দিয়ে error handling, loading state ও toast notification।
+Total Questions: 15
+
+1. `try` block-এ কী থাকে?
+A) যে কোড error দিতে পারে
+B) শুধু CSS
+C) শুধু comment
+D) import
+Answer: A
+
+2. `catch` কখন চলে?
+A) সবসময়
+B) সফল হলে
+C) কখনো না
+D) try-এ error হলে
+Answer: D
+
+3. `finally` কখন চলে?
+A) শুধু সফল হলে
+B) শুধু ব্যর্থ হলে
+C) সফল বা ব্যর্থ দুই ক্ষেত্রেই
+D) পেজ বন্ধে
+Answer: C
+
+4. Loading state কেন দরকার?
+A) server দ্রুত করে
+B) user বোঝে কাজ চলছে, double click আটকায়
+C) ডাটা encrypt করে
+D) SEO বাড়ায়
+Answer: B
+
+5. Toast কী?
+A) database
+B) অল্প সময়ের ছোট notification
+C) loading spinner-only library
+D) router
+Answer: B
+
+6. Toast library-র নাম?
+A) react-hot-toast
+B) react-toast-db
+C) vite-toast
+D) daisy-router
+Answer: A
+
+7. `<Toaster />` কোথায় রাখা হয়েছে?
+A) Code.gs
+B) index.css
+C) package.json
+D) main.jsx
+Answer: D
+
+8. `disabled={generating}` কী করে?
+A) button মুছে
+B) সবসময় বন্ধ
+C) loading চলাকালে button বন্ধ
+D) রং লাল
+Answer: C
+
+9. `generating ? "Thinking..." : "AI Draft"` কী?
+A) for loop
+B) destructuring
+C) ternary operator
+D) import
+Answer: C
+
+10. `finally`-তে loading false না দিলে কী হতে পারে?
+A) অ্যাপ দ্রুত হবে
+B) button আটকে থাকবে
+C) কিছুই হবে না
+D) logout হবে
+Answer: B
+
+11. `return toast.error(...)` কেন return সহ?
+A) পরের কোড না চালাতে
+B) toast দুবার দেখাতে
+C) page reload করতে
+D) বাধ্যতামূলক syntax
+Answer: A
+
+12. `err.message` কী দেয়?
+A) line number সবসময়
+B) user name
+C) API key
+D) error-এর বর্ণনা
+Answer: D
+
+13. Network offline হলে fetch কী করে?
+A) success দেয়
+B) অপেক্ষা ছাড়া true দেয়
+C) পেজ মুছে
+D) reject করে, catch চলে
+Answer: D
+
+14. Error চুপচাপ গিলে ফেলা (`.catch(() => {})`) কেন খারাপ?
+A) কোড চলে না
+B) syntax error
+C) সমস্যা কেউ জানতে পারে না
+D) CSS ভাঙে
+Answer: C
+
+15. Network ধীর হলে পরীক্ষা করতে DevTools-এ কী?
+A) Elements
+B) Slow 4G throttling
+C) Lighthouse only
+D) Memory
+Answer: B
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

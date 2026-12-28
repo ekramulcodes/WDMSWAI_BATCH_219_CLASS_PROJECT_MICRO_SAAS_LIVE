@@ -1,0 +1,116 @@
+Title: Class 18: Google Sheets as a Multi-Tenant Relational Database — MCQ Quiz
+Description: Google Sheets-কে multi-tenant database বানানো এবং workspaceId দিয়ে ডাটা আলাদা রাখা।
+Total Questions: 15
+
+1. আমাদের database কী?
+A) MongoDB
+B) MySQL
+C) Google Sheets
+D) Redis
+Answer: C
+
+2. Multi-tenant মানে?
+A) অনেক server
+B) এক অ্যাপে অনেক প্রতিষ্ঠানের আলাদা ডাটা
+C) অনেক ভাষা
+D) এক user
+Answer: B
+
+3. Tenant আলাদা করা হয় কোন field দিয়ে?
+A) workspaceId
+B) notes
+C) createdAt
+D) status
+Answer: A
+
+4. কয়টি tab লাগে?
+A) ১টি
+B) ২টি
+C) ১০টি
+D) ৪টি
+Answer: D
+
+5. কোনটি সঠিক tab-এর তালিকা?
+A) Admin, Data, Log, Temp
+B) Users, Posts, Likes, Tags
+C) Plans, Cards, Fonts, Keys
+D) Users, Clients, Invoices, Webhooks
+Answer: D
+
+6. `getDataRange().getValues()` কী দেয়?
+A) একটি string
+B) JSON ফাইল
+C) 2D array
+D) HTML
+Answer: C
+
+7. Loop `i = 1` থেকে কেন?
+A) প্রথম user বাদ দিতে
+B) header সারি বাদ দিতে
+C) গতি বাড়াতে
+D) error এড়াতে syntax
+Answer: B
+
+8. `appendRow` কী করে?
+A) নিচে নতুন সারি যোগ
+B) সারি মুছে
+C) কলাম লুকায়
+D) sheet বানায়
+Answer: A
+
+9. array index 1 কোন কলাম?
+A) B
+B) A
+C) C
+D) Z
+Answer: A
+
+10. `const [headers, ...rows] = data` কী?
+A) loop
+B) API call
+C) import
+D) destructuring
+Answer: D
+
+11. `getActiveSpreadsheet()` ঠিক কাজ করতে script কোথা থেকে খুলবে?
+A) VS Code থেকে
+B) Netlify থেকে
+C) Sheet-এর Extensions থেকে
+D) Gmail থেকে
+Answer: C
+
+12. নতুন user-এর default plan?
+A) pro
+B) free
+C) business
+D) admin
+Answer: B
+
+13. `Utilities.base64Encode` কি encryption?
+A) হ্যাঁ, অভেদ্য
+B) না, শুধু encoding
+C) হ্যাঁ, password hash
+D) database index
+Answer: B
+
+14. `"CL-" + Date.now()` কী বানায়?
+A) unique ধরনের client id
+B) তারিখের কলাম নাম
+C) password
+D) URL
+Answer: A
+
+15. `ContentService` কী কাজে?
+A) email পাঠাতে
+B) CSS বানাতে
+C) file upload
+D) JSON response ফেরত দিতে
+Answer: D
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

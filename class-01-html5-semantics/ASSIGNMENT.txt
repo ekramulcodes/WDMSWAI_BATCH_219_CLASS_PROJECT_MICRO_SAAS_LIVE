@@ -1,0 +1,14 @@
+Title: Class 01: Semantic HTML5 & SaaS Landing Page Skeleton — Assignment
+Description: Semantic HTML5 দিয়ে ClientFlow Pro-র landing page-এর কাঠামো বানানো হয়েছে: header, nav, hero, features, pricing ও footer।
+
+1. নিজের niche-এর Landing Page কঙ্কাল
+Class: 1
+Description: Agency, Coaching অথবা Clinic বেছে নিয়ে semantic HTML দিয়ে header, hero, ৩টি feature, pricing ও footer বানাও। একটি মাত্র h1 থাকবে।
+Submit: index.html + GitHub link
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

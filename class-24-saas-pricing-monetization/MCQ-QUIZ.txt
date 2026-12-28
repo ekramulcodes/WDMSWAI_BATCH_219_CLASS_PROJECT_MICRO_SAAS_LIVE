@@ -1,0 +1,116 @@
+Title: Class 24: SaaS Pricing Model & Live Plan Upgrade Flow — MCQ Quiz
+Description: SaaS pricing model এবং live plan upgrade flow।
+Total Questions: 15
+
+1. Plan বদলাতে কোন action?
+A) UPDATE_PLAN
+B) ADD_PLAN_PAGE
+C) SAVE_WEBHOOK
+D) LOGIN
+Answer: A
+
+2. updatePlan user খোঁজে কী দিয়ে?
+A) name
+B) status
+C) amount
+D) email
+Answer: D
+
+3. plan কোন কলামে?
+A) ১ম
+B) ২য়
+C) ৫ম (E)
+D) ৭ম
+Answer: C
+
+4. server আপডেটের পর frontend-এ কী ডাকা হয়?
+A) logout
+B) upgradePlan
+C) loadClients
+D) createContext
+Answer: B
+
+5. SaaS মানে?
+A) System and a Server
+B) Software as a Service
+C) Sheet as a Script
+D) Secure App and Storage
+Answer: B
+
+6. MRR মানে?
+A) Monthly Recurring Revenue
+B) Maximum Router Rate
+C) Main React Render
+D) Monthly Refund Request
+Answer: A
+
+7. ১০০ জন $19 প্ল্যানে থাকলে MRR?
+A) $190
+B) $19,000
+C) $119
+D) $1,900
+Answer: D
+
+8. Freemium model কী?
+A) সব ফ্রি চিরকাল
+B) সব paid
+C) ফ্রি শুরু, বাড়তি feature-এ টাকা
+D) শুধু trial ছাড়া কিছু নেই
+Answer: C
+
+9. এই অ্যাপে কি আসল payment আছে?
+A) হ্যাঁ Stripe
+B) হ্যাঁ bKash
+C) না, demo upgrade
+D) হ্যাঁ card form
+Answer: C
+
+10. আসল অ্যাপে প্ল্যান বদলানো উচিত কখন?
+A) button click-এই
+B) server payment যাচাই করার পর
+C) page load-এ
+D) user অনুরোধেই localStorage-এ
+Answer: B
+
+11. Business প্ল্যানের দাম?
+A) $49/mo
+B) $19/mo
+C) $0
+D) $99/mo
+Answer: A
+
+12. await না দিয়ে upgradePlan ডাকলে ঝুঁকি?
+A) দ্রুত ও নিরাপদ
+B) CSS ভাঙবে
+C) কিছুই না
+D) server ব্যর্থ হলেও UI upgrade দেখাবে
+Answer: D
+
+13. বর্তমান UPDATE_PLAN-এর নিরাপত্তা সমস্যা?
+A) খুব ধীর
+B) CORS বন্ধ
+C) রং ভুল
+D) যে কেউ যেকোনো email-এর প্ল্যান বদলাতে পারে
+Answer: D
+
+14. Plan বদলালে Navbar-এর badge বদলায় কেন?
+A) CSS animation
+B) পেজ reload বাধ্যতামূলক
+C) global user state আপডেট হয়
+D) Sheet সরাসরি DOM বদলায়
+Answer: C
+
+15. Pricing ঠিক করার সময় কী বিবেচ্য?
+A) শুধু রং
+B) গ্রাহকের value ও নিজের খরচ
+C) ফাইল সংখ্যা
+D) commit সংখ্যা
+Answer: B
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

@@ -1,0 +1,116 @@
+Title: Class 14: Controlled Forms & Immutable State Updates — MCQ Quiz
+Description: useState ও controlled form দিয়ে Login এবং Client যোগ করার form।
+Total Questions: 15
+
+1. `useState` কী ফেরত দেয়?
+A) শুধু মান
+B) DOM element
+C) মান ও setter function
+D) Promise
+Answer: C
+
+2. Controlled input-এ input-এর মান কোথা থেকে আসে?
+A) HTML ফাইল
+B) React state
+C) cookie
+D) CSS
+Answer: B
+
+3. লেখা বদলালে state আপডেট হয় কোন prop-এ?
+A) onChange
+B) onLoad
+C) onScroll
+D) onHover
+Answer: A
+
+4. `e.target.value` কী?
+A) input-এর নাম
+B) form-এর URL
+C) button-এর রং
+D) input-এর বর্তমান লেখা
+Answer: D
+
+5. `e.preventDefault()` কেন?
+A) input মুছতে
+B) validation বন্ধ
+C) API বন্ধ
+D) form submit-এ পেজ reload আটকাতে
+Answer: D
+
+6. `{ ...form, name: "A" }` কী করে?
+A) form মুছে
+B) শুধু name রাখে
+C) কপি করে name বদলানো নতুন object
+D) মূল object বদলায়
+Answer: C
+
+7. `form.name = "A"` লিখলে কী সমস্যা?
+A) syntax error
+B) React re-render হবে না
+C) পেজ বন্ধ
+D) database মুছবে
+Answer: B
+
+8. State বদলালে কী হয়?
+A) component re-render হয়
+B) পেজ reload হয়
+C) npm install হয়
+D) কিছুই না
+Answer: A
+
+9. `useState("")` এর `""` কী?
+A) শুরুর মান
+B) key
+C) error
+D) class
+Answer: A
+
+10. Form submit ধরা হয় কোথায়?
+A) <div onSubmit>
+B) <label onSend>
+C) <input onSubmitForm>
+D) <form onSubmit>
+Answer: D
+
+11. `onSubmit={handleSubmit}` এ `()` না দেওয়ার কারণ?
+A) syntax নিষিদ্ধ
+B) গতি কমাতে
+C) render-এ নয়, ঘটনা ঘটলে চালাতে
+D) CSS-এর জন্য
+Answer: C
+
+12. `useNavigate` কী দেয়?
+A) API call
+B) কোড থেকে route বদলানোর function
+C) state
+D) toast
+Answer: B
+
+13. Controlled select-এ কোন prop দুটি লাগে?
+A) src ও alt
+B) value ও onChange
+C) href ও target
+D) id ও rel
+Answer: B
+
+14. Stub (সাময়িক নকল function) কেন ব্যবহার করলাম?
+A) আসল অংশ তৈরি হওয়ার আগে UI চালাতে
+B) নিরাপত্তা বাড়াতে
+C) production-এ রাখতে
+D) CSS দিতে
+Answer: A
+
+15. Form reset করা যায় কীভাবে?
+A) পেজ বন্ধ করে
+B) form.clear.all
+C) localStorage.clear বাধ্যতামূলক
+D) setForm-এ শুরুর object দিয়ে
+Answer: D
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

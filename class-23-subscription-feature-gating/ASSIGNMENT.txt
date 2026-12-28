@@ -1,0 +1,14 @@
+Title: Class 23: Multi-User SaaS Quotas & Subscription Feature Gating — Assignment
+Description: Subscription প্ল্যান অনুযায়ী feature gating এবং Settings/Billing পেজ।
+
+1. Server-side Gating
+Class: 23
+Description: addClient function-এ Users sheet থেকে প্ল্যান দেখে free workspace-এর ৫টির বেশি client আটকাও।
+Submit: Code.gs + পরীক্ষার screenshot
+Marks: 20
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

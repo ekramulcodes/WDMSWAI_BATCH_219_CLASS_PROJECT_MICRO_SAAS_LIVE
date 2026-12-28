@@ -1,0 +1,116 @@
+Title: Class 11: Environment Variables & LocalStorage Session Persistence — MCQ Quiz
+Description: Environment variable ব্যবহার এবং localStorage দিয়ে login session মনে রাখা।
+Total Questions: 15
+
+1. Vite-এ frontend-এ পাওয়া যায় এমন env variable-এর prefix?
+A) REACT_
+B) ENV_
+C) PUBLIC_ONLY_
+D) VITE_
+Answer: D
+
+2. Vite-এ env পড়া হয় কীভাবে?
+A) process.browser
+B) window.env()
+C) import.meta.env
+D) localStorage.env
+Answer: C
+
+3. `.env.example`-এর উদ্দেশ্য?
+A) আসল secret রাখা
+B) কোন variable লাগে তা দেখানো
+C) CSS রাখা
+D) build output
+Answer: B
+
+4. `.env` কি GitHub-এ push করা উচিত?
+A) না
+B) হ্যাঁ
+C) শুধু public repo-তে
+D) সবসময়
+Answer: A
+
+5. `VITE_` variable সম্পর্কে কোনটি সত্য?
+A) browser-এ যে কেউ দেখতে পারে
+B) সম্পূর্ণ গোপন
+C) শুধু server দেখে
+D) encrypt থাকে
+Answer: A
+
+6. localStorage কী ধরনের মান রাখে?
+A) object সরাসরি
+B) function
+C) DOM element
+D) string
+Answer: D
+
+7. Object রাখার আগে কী করতে হয়?
+A) JSON.parse
+B) Number
+C) JSON.stringify
+D) trim
+Answer: C
+
+8. পড়ার পর object বানাতে?
+A) JSON.stringify
+B) JSON.parse
+C) String
+D) split
+Answer: B
+
+9. ডাটা মুছতে কোন method?
+A) getItem
+B) removeItem
+C) setItem
+D) readItem
+Answer: B
+
+10. Refresh করলে localStorage-এর ডাটা কী হয়?
+A) থেকে যায়
+B) মুছে যায়
+C) server-এ যায়
+D) encrypt হয়
+Answer: A
+
+11. আমাদের session key-র নাম কী?
+A) user_id
+B) session.js
+C) token_key
+D) cf_user
+Answer: D
+
+12. localStorage-এর role-কে নিরাপত্তার জন্য বিশ্বাস করা যায়?
+A) হ্যাঁ
+B) শুধু admin হলে
+C) না, user বদলাতে পারে
+D) HTTPS হলে
+Answer: C
+
+13. `.env` বদলানোর পর Vite dev server-এ কী করবে?
+A) কিছুই না
+B) browser uninstall
+C) restart
+D) Git reset
+Answer: C
+
+14. `if (savedUser)` কেন?
+A) গতি বাড়াতে
+B) না থাকলে parse না করতে
+C) CSS দিতে
+D) logout করতে
+Answer: B
+
+15. GEMINI_API_KEY কোথায় রাখবে না?
+A) React-এর VITE_ variable-এ
+B) Script Properties-এ
+C) server-side secret store-এ
+D) Apps Script property-তে
+Answer: A
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

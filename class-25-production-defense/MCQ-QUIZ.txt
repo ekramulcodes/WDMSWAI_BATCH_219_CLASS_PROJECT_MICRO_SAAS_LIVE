@@ -1,0 +1,116 @@
+Title: Class 25: Production Build, Deployment & Micro-SaaS Capstone Defense — MCQ Quiz
+Description: Production deploy, documentation, সম্পূর্ণ প্রজেক্টের পর্যালোচনা ও final defense।
+Total Questions: 15
+
+1. Production build কমান্ড?
+A) npm run dev
+B) npm run build
+C) npm init
+D) git build
+Answer: B
+
+2. Vite build output কোথায়?
+A) dist
+B) src
+C) public-src
+D) node_modules
+Answer: A
+
+3. SPA deploy-এ rewrite কেন?
+A) database backup
+B) CSS minify
+C) API key বানাতে
+D) সব route-এ index.html দিতে
+Answer: D
+
+4. env variable production-এ কোথায় দেবে?
+A) README-তে secret
+B) index.html-এ
+C) hosting dashboard-এ
+D) CSS-এ
+Answer: C
+
+5. .gitignore-এ কী রাখা উচিত?
+A) src
+B) package.json
+C) node_modules, dist, .env
+D) README
+Answer: C
+
+6. এই প্রজেক্ট build-এর আগে কোন missing package যোগ করবে?
+A) lodash
+B) @vitejs/plugin-react
+C) jquery
+D) axios
+Answer: B
+
+7. Backend কোথায় চলে?
+A) Google Apps Script
+B) Vercel-এর static folder
+C) browser
+D) Netlify CSS
+Answer: A
+
+8. Frontend কোথায় host করা যায়?
+A) Gmail
+B) Google Sheet cell
+C) VS Code
+D) Vercel বা Netlify
+Answer: D
+
+9. Defense-এ tenant isolation কী দিয়ে দেখাবে?
+A) dark mode
+B) font বদল
+C) npm version
+D) দুই workspace-এর আলাদা ডাটা
+Answer: D
+
+10. Invoice Paid করলে ক্রম কী?
+A) UI → CSS → logout
+B) webhook → login → build
+C) API → Sheet আপডেট → webhook → UI refresh
+D) Sheet → npm → DOM
+Answer: C
+
+11. Viva: GEMINI key কেন React-এ নয়?
+A) React string রাখতে পারে না
+B) browser-এ সবাই দেখতে পাবে
+C) Gemini নিষেধ করে syntax-এ
+D) build ধীর হয়
+Answer: B
+
+12. README-তে কী থাকা ভালো?
+A) live URL, setup ও stack
+B) password
+C) API key
+D) customer ডাটা
+Answer: A
+
+13. Deploy-এর পর প্রথম কাজ?
+A) live URL-এ সব flow পরীক্ষা
+B) repo মুছা
+C) Sheet মুছা
+D) কিছুই না
+Answer: A
+
+14. Production-এর আগে কোনটি অবশ্যই বাকি?
+A) নতুন রং
+B) আরো emoji
+C) বড় logo
+D) server-side auth যাচাই
+Answer: D
+
+15. netlify.toml-এর base কী?
+A) backend
+B) docs
+C) frontend
+D) root-এর dist
+Answer: C
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

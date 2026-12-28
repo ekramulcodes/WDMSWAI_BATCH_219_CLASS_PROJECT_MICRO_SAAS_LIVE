@@ -1,0 +1,14 @@
+Title: Class 19: Google Apps Script REST Action Dispatcher (doPost) — Assignment
+Description: Apps Script doPost দিয়ে API router, Web App deploy ও frontend সংযোগ।
+
+1. Delete Client API
+Class: 19
+Description: DELETE_CLIENT action ও deleteClient function বানাও; শুধু নিজের workspace-এর সারি মুছবে। UI-তে button যোগ করো।
+Submit: Code.gs + ClientsCRM.jsx + demo video
+Marks: 25
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

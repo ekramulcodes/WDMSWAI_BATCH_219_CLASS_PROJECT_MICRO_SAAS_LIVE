@@ -1,0 +1,14 @@
+Title: Class 18: Google Sheets as a Multi-Tenant Relational Database — Assignment
+Description: Google Sheets-কে multi-tenant database বানানো এবং workspaceId দিয়ে ডাটা আলাদা রাখা।
+
+1. নিজের Database বানাও
+Class: 18
+Description: ৪টি tab সহ Google Sheet বানাও ও দুই workspace-এর sample ডাটা দাও। নকল ডাটা ব্যবহার করবে।
+Submit: Sheet-এর screenshot
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

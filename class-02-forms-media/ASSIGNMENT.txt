@@ -1,0 +1,14 @@
+Title: Class 02: Lead Capture Forms, Inputs & Native Validation — Assignment
+Description: Login form বানানো হয়েছে: label, email ও password input, role dropdown এবং ব্রাউজারের নিজস্ব validation।
+
+1. Lead Capture Form
+Class: 2
+Description: নাম, email, phone, service (select), message (textarea) সহ contact form বানাও। সব input-এ label ও উপযুক্ত validation দাও।
+Submit: contact.html
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

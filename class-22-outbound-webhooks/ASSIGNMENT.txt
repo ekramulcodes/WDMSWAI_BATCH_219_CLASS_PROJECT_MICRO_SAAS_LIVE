@@ -1,0 +1,14 @@
+Title: Class 22: Outbound Webhooks & Zapier / Make / Slack Integrations — Assignment
+Description: Outbound webhook দিয়ে client.created ও invoice.paid event অন্য সার্ভিসে পাঠানো।
+
+1. Webhook পরীক্ষা
+Class: 22
+Description: webhook.site-এ client.created ও invoice.paid event পাঠাও। শুধু নকল ডাটা ব্যবহার করবে।
+Submit: দুটি payload-এর screenshot
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

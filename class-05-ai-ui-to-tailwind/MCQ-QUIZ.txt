@@ -1,0 +1,116 @@
+Title: Class 05: AI-Assisted UI Generation & Refactoring to Clean Tailwind — MCQ Quiz
+Description: AI-এর তৈরি কাঁচা কোড audit করে semantic ও responsive Tailwind কোডে refactor করা।
+Total Questions: 15
+
+1. AI-generated কোড পাওয়ার পর প্রথম কাজ কী?
+A) সরাসরি deploy
+B) পড়ে audit করা
+C) সব মুছে ফেলা
+D) না পড়ে commit
+Answer: B
+
+2. `<div onclick="go()">Click</div>` কেন খারাপ?
+A) keyboard ও screen reader-এ button হিসেবে কাজ করে না
+B) div নিষিদ্ধ
+C) onclick নেই
+D) লেখা ইংরেজি
+Answer: A
+
+3. ক্লিকযোগ্য navigation-এর সঠিক element কোনটি?
+A) <div>
+B) <span>
+C) <p>
+D) <a href>
+Answer: D
+
+4. `txtBig`, `box1` class-এর সমস্যা কী?
+A) খুব দ্রুত
+B) semantic বেশি
+C) অর্থহীন ও কোনো style নেই
+D) SEO বাড়ায়
+Answer: C
+
+5. ভালো prompt-এ কী থাকা উচিত?
+A) এক শব্দ
+B) API key
+C) স্পষ্ট প্রযুক্তি, গঠন ও শর্ত
+D) ব্যক্তিগত password
+Answer: C
+
+6. AI-কে prompt দেওয়ার সময় কোনটি দেওয়া যাবে না?
+A) design বর্ণনা
+B) secret key ও customer-এর ব্যক্তিগত ডাটা
+C) রঙের নাম
+D) layout চাহিদা
+Answer: B
+
+7. `focus:ring-4` কেন গুরুত্বপূর্ণ?
+A) keyboard user focus দেখতে পায়
+B) লোড দ্রুত হয়
+C) ডাটা সেভ হয়
+D) ছবি বড় হয়
+Answer: A
+
+8. Refactor মানে কী?
+A) নতুন bug যোগ করা
+B) server বন্ধ করা
+C) database মুছা
+D) আচরণ ঠিক রেখে কোডের গঠন উন্নত করা
+Answer: D
+
+9. AI কোডে অস্তিত্বহীন function কল থাকলে কী হবে?
+A) নিজে থেকে তৈরি হবে
+B) কিছুই হবে না
+C) পেজ দ্রুত হবে
+D) runtime error
+Answer: D
+
+10. Heading hierarchy যাচাই মানে কী?
+A) ফন্টের রং
+B) ফাইলের নাম
+C) h1, h2, h3 ক্রম ঠিক আছে কি না
+D) Git branch
+Answer: C
+
+11. AI-এর দেওয়া library ব্যবহারের আগে কী করবে?
+A) চোখ বন্ধ করে install
+B) আছে কি না ও নিরাপদ কি না যাচাই
+C) সব package install
+D) কিছুই না
+Answer: B
+
+12. `max-w-3xl` hero-তে কেন?
+A) লাইন অতিরিক্ত লম্বা হওয়া আটকাতে
+B) ছবি লোড করতে
+C) database যোগ করতে
+D) animation দিতে
+Answer: A
+
+13. কোডের দায়ভার কার?
+A) যে developer ব্যবহার করছে
+B) AI tool-এর
+C) browser-এর
+D) কারোই না
+Answer: A
+
+14. Inline style এড়ানোর কারণ কী?
+A) inline style কাজ করে না
+B) browser block করে
+C) SEO বন্ধ হয়
+D) reuse ও রক্ষণাবেক্ষণ সহজ রাখা
+Answer: D
+
+15. Semantic refactor-এ hero-র মোড়ক হিসেবে কী ব্যবহার করলে ভালো?
+A) <br>
+B) <b>
+C) <section>
+D) <i>
+Answer: C
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

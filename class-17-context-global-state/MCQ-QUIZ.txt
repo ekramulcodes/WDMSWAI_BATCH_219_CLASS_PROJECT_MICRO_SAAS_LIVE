@@ -1,0 +1,116 @@
+Title: Class 17: Global Auth, Role & Plan State with React Context — MCQ Quiz
+Description: Context API দিয়ে পুরো অ্যাপের জন্য auth state (AuthContext)।
+Total Questions: 15
+
+1. Context API কোন সমস্যা সমাধান করে?
+A) CSS conflict
+B) প্রতি স্তরে props পাঠানো
+C) database backup
+D) image resize
+Answer: B
+
+2. Context তৈরি করতে?
+A) createContext()
+B) useRoute()
+C) makeStore()
+D) newState()
+Answer: A
+
+3. Context পড়তে কোন hook?
+A) useEffect
+B) useNavigate
+C) useMemo
+D) useContext
+Answer: D
+
+4. `Provider`-এর `value` কী?
+A) CSS মান
+B) URL
+C) ভেতরের component যা পাবে
+D) version
+Answer: C
+
+5. `children` কী?
+A) database সারি
+B) npm package
+C) component-এর ভেতরে রাখা elements
+D) route path
+Answer: C
+
+6. AuthContext কী কী দেয়?
+A) clients, invoices
+B) user, login, logout, upgradePlan, loading
+C) theme, font
+D) url, port
+Answer: B
+
+7. `useAuth` কী?
+A) custom hook
+B) React built-in component
+C) API endpoint
+D) CSS class
+Answer: A
+
+8. `loading` শুরুতে true কেন?
+A) spinner সবসময় রাখতে
+B) API বন্ধ রাখতে
+C) font-এর জন্য
+D) storage পড়ার আগে সিদ্ধান্ত না নিতে
+Answer: D
+
+9. `login()` কী করে?
+A) শুধু toast
+B) server delete
+C) route বানায়
+D) storage-এ সেভ ও state সেট
+Answer: D
+
+10. `logout()` কী করে?
+A) পেজ uninstall
+B) Sheet মুছে
+C) storage মুছে user null
+D) plan বাড়ায়
+Answer: C
+
+11. `upgradePlan` কী বদলায়?
+A) role
+B) user-এর plan
+C) email
+D) workspaceId
+Answer: B
+
+12. AuthProvider-এর বাইরের component useAuth ডাকলে কী পায়?
+A) undefined
+B) admin user
+C) খালি string
+D) সঠিক user
+Answer: A
+
+13. নতুন custom hook-এর নাম কী দিয়ে শুরু হয়?
+A) use
+B) get
+C) hook_
+D) on
+Answer: A
+
+14. main.jsx-এ সবচেয়ে বাইরে কী?
+A) App
+B) Toaster
+C) LandingPage
+D) BrowserRouter
+Answer: D
+
+15. State global করা উচিত কখন?
+A) প্রতিটি input-এর জন্য
+B) কখনো না
+C) অনেক component-এর দরকার হলে
+D) শুধু CSS-এর জন্য
+Answer: C
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

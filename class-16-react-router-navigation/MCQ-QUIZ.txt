@@ -1,0 +1,116 @@
+Title: Class 16: Client-Side Routing & Programmatic Navigation — MCQ Quiz
+Description: React Router দিয়ে পেজ navigation এবং role অনুযায়ী Navbar।
+Total Questions: 15
+
+1. SPA-তে route বদলালে কী হয়?
+A) পেজ reload ছাড়া component বদলায়
+B) পুরো পেজ reload
+C) server restart
+D) নতুন window
+Answer: A
+
+2. পুরো অ্যাপকে কী দিয়ে মোড়াতে হয়?
+A) RouteProvider-less div
+B) Toaster
+C) StrictForm
+D) BrowserRouter
+Answer: D
+
+3. `<Routes>`-এর কাজ?
+A) CSS route
+B) API call
+C) URL মিলিয়ে সঠিক Route দেখানো
+D) login
+Answer: C
+
+4. `path="/"` কোন পেজ?
+A) Login
+B) হোম/Landing
+C) Billing
+D) 404
+Answer: B
+
+5. `<Link to="/login">` আর `<a href>`-এর পার্থক্য?
+A) Link কাজ করে না
+B) Link পেজ reload করে না
+C) a দ্রুত
+D) পার্থক্য নেই
+Answer: B
+
+6. `element` prop-এ কী দেয়?
+A) JSX component
+B) URL string
+C) CSS
+D) number
+Answer: A
+
+7. Navbar `<Routes>`-এর বাইরে রাখার কারণ?
+A) লুকাতে
+B) route বানাতে
+C) login আটকাতে
+D) সব পেজে দেখাতে
+Answer: D
+
+8. `{user ? A : B}` কী করে?
+A) দুটোই দেখায়
+B) কিছুই না
+C) login থাকলে A, না থাকলে B
+D) loop
+Answer: C
+
+9. `{cond && <Link/>}` কখন দেখায়?
+A) false হলে
+B) সবসময়
+C) cond true হলে
+D) কখনো না
+Answer: C
+
+10. Invoices লিংক কোন role দেখে?
+A) team_member
+B) admin ও agency_owner
+C) সবাই
+D) কেউ না
+Answer: B
+
+11. লিংক লুকালেই কি পেজ সুরক্ষিত?
+A) না, URL টাইপ করে যাওয়া যায়
+B) হ্যাঁ
+C) শুধু মোবাইলে
+D) HTTPS হলে হ্যাঁ
+Answer: A
+
+12. Routing library-র নাম?
+A) react-hot-toast
+B) lucide-react
+C) vite
+D) react-router-dom
+Answer: D
+
+13. `/dashboard` পেজ কোন component?
+A) LandingPage
+B) Login
+C) Navbar
+D) Dashboard
+Answer: D
+
+14. `min-h-screen` কী?
+A) সর্বোচ্চ প্রস্থ
+B) ছোট ফন্ট
+C) অন্তত পুরো স্ক্রিনের উচ্চতা
+D) sticky
+Answer: C
+
+15. Deploy-এ `/clients` refresh করলে 404 এড়াতে কী লাগে?
+A) আরো CSS
+B) সব path index.html-এ rewrite
+C) বেশি component
+D) localStorage
+Answer: B
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

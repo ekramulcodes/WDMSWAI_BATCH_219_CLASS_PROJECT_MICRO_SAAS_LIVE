@@ -1,0 +1,116 @@
+Title: Class 06: Interactive SaaS Components, Modals & Micro-Animations — MCQ Quiz
+Description: FAQ accordion, hover effect ও ছোট animation যোগ করা।
+Total Questions: 15
+
+1. JavaScript ছাড়া accordion বানাতে কোন element?
+A) <accordion>
+B) <dialog-box>
+C) <details>
+D) <menu-open>
+Answer: C
+
+2. `<summary>` কী?
+A) পেজের footer
+B) details-এর ক্লিকযোগ্য শিরোনাম
+C) SEO বর্ণনা
+D) form label
+Answer: B
+
+3. `group-open:rotate-45` কখন কাজ করে?
+A) parent `group` খোলা অবস্থায়
+B) hover-এ
+C) পেজ লোডে
+D) কখনো না
+Answer: A
+
+4. `hover:-translate-y-1` কী করে?
+A) নিচে সরায়
+B) লুকায়
+C) ঘোরায়
+D) hover-এ সামান্য ওপরে সরায়
+Answer: D
+
+5. `duration-300` মানে কী?
+A) ৩০০ সেকেন্ড
+B) ৩০০ pixel
+C) ৩০০ বার
+D) ৩০০ মিলিসেকেন্ড
+Answer: D
+
+6. `hover:shadow-lg` কী দেয়?
+A) বড় ফন্ট
+B) বড় margin
+C) বড় ছায়া
+D) বড় ছবি
+Answer: C
+
+7. `cursor-pointer` কী করে?
+A) ক্লিক বন্ধ করে
+B) মাউস কার্সরকে হাত বানায়
+C) লেখা select করে
+D) রং বদলায়
+Answer: B
+
+8. `space-y-3` কী করে?
+A) child-দের মাঝে উল্লম্ব ফাঁক
+B) অনুভূমিক ফাঁক
+C) ৩টি কলাম
+D) ৩টি সারি মুছে
+Answer: A
+
+9. DaisyUI কী?
+A) Tailwind-এর component library
+B) database
+C) JavaScript runtime
+D) hosting
+Answer: A
+
+10. Animation বেশি দিলে কী সমস্যা?
+A) SEO দ্বিগুণ হয়
+B) কোড ছোট হয়
+C) কোনো সমস্যা নেই
+D) মনোযোগ নষ্ট ও performance খারাপ হতে পারে
+Answer: D
+
+11. `details` খোলা থাকলে কোন attribute যোগ হয়?
+A) active
+B) checked
+C) open
+D) visible
+Answer: C
+
+12. Modal-এর উদ্দেশ্য কী?
+A) database বানানো
+B) পেজের ওপরে আলাদা dialog দেখানো
+C) URL বদলানো
+D) CSS compile
+Answer: B
+
+13. `transition` না থাকলে hover পরিবর্তন কেমন হবে?
+A) হবেই না
+B) হঠাৎ
+C) ধীরে
+D) উল্টো
+Answer: B
+
+14. FAQ section কেন ব্যবসায় সাহায্য করে?
+A) সাধারণ আপত্তি ও প্রশ্নের উত্তর দেয়
+B) server-এর খরচ নেয়
+C) payment নেয়
+D) code compile করে
+Answer: A
+
+15. Reusable UI অংশকে কী বলা যায়?
+A) variable
+B) endpoint
+C) cell
+D) component
+Answer: D
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

@@ -1,0 +1,14 @@
+Title: Class 14: Controlled Forms & Immutable State Updates — Assignment
+Description: useState ও controlled form দিয়ে Login এবং Client যোগ করার form।
+
+1. Client Form উন্নতি
+Class: 14
+Description: phone field যোগ করো, email input-এ type="email" দাও এবং Clear button বানাও।
+Submit: ClientsCRM.jsx
+Marks: 15
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

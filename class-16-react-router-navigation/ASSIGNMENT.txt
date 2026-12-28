@@ -1,0 +1,14 @@
+Title: Class 16: Client-Side Routing & Programmatic Navigation — Assignment
+Description: React Router দিয়ে পেজ navigation এবং role অনুযায়ী Navbar।
+
+1. 404 Page
+Class: 16
+Description: অজানা URL-এর জন্য NotFound পেজ ও path="*" route যোগ করো।
+Submit: App.jsx + NotFound.jsx
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

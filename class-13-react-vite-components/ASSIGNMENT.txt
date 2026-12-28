@@ -1,0 +1,14 @@
+Title: Class 13: React + Vite + DaisyUI Setup & Reusable Component Architecture — Assignment
+Description: React ও Vite শুরু: component, JSX, map ও key, Tailwind v4 ও DaisyUI দিয়ে Landing Page।
+
+1. Testimonial Component
+Class: 13
+Description: data array ও map ব্যবহার করে Testimonials component বানিয়ে LandingPage-এ বসাও।
+Submit: Testimonials.jsx
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

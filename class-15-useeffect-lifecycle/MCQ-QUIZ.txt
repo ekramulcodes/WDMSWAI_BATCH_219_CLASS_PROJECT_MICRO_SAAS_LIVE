@@ -1,0 +1,116 @@
+Title: Class 15: Side Effects & Workspace Data Synchronization (useEffect) — MCQ Quiz
+Description: useEffect দিয়ে Dashboard ও CRM পেজে ডাটা আনা এবং dependency array।
+Total Questions: 15
+
+1. `useEffect` কখন চলে?
+A) import-এর আগে
+B) শুধু click-এ
+C) build-এর সময়
+D) render-এর পরে
+Answer: D
+
+2. খালি dependency `[]` মানে?
+A) প্রতি render-এ
+B) কখনো না
+C) শুধু mount-এ
+D) প্রতি সেকেন্ডে
+Answer: C
+
+3. `[user]` dependency মানে?
+A) শুধু একবার
+B) user বদলালে আবার চলে
+C) user মুছে
+D) কখনো না
+Answer: B
+
+4. Dependency array না দিলে effect কখন চলে?
+A) প্রতি render-এর পরে
+B) একবার
+C) কখনো না
+D) শুধু unmount-এ
+Answer: A
+
+5. Effect-এ প্রতিবার state বদলালে ও dependency না থাকলে কী হতে পারে?
+A) অসীম loop
+B) দ্রুত অ্যাপ
+C) CSS ঠিক হবে
+D) logout
+Answer: A
+
+6. Dashboard কোন action দিয়ে stats আনে?
+A) LOGIN
+B) ADD_CLIENT
+C) UPDATE_PLAN
+D) GET_STATS
+Answer: D
+
+7. CRM কোন action দিয়ে client আনে?
+A) GET_STATS
+B) SAVE_WEBHOOK
+C) GET_CLIENTS
+D) ADD_INVOICE
+Answer: C
+
+8. `.then()` কী?
+A) loop
+B) Promise সফল হলে চলে
+C) CSS rule
+D) route
+Answer: B
+
+9. কেন workspaceId পাঠানো হয়?
+A) CSS বদলাতে
+B) নিজের workspace-এর ডাটা আনতে
+C) build করতে
+D) font লোডে
+Answer: B
+
+10. ডাটা আসার আগে তালিকার মান কী?
+A) খালি array
+B) null object error
+C) undefined function
+D) 100টি item
+Answer: A
+
+11. `[]` দিয়ে শুরু না করলে `clients.filter` কী করতে পারে?
+A) সব দেখাবে
+B) dark mode দেবে
+C) কিছুই না
+D) error দিতে পারে
+Answer: D
+
+12. Data fetching কোন ধরনের কাজ?
+A) pure render
+B) styling
+C) side effect
+D) routing
+Answer: C
+
+13. Client যোগের পর তালিকা আপডেট হয় কীভাবে?
+A) পেজ বন্ধ
+B) CSS refresh
+C) loadClients() আবার কল
+D) নিজে থেকে Sheet push করে
+Answer: C
+
+14. `<div>${stats.revenue}</div>` JSX-এ `$` কী?
+A) template literal বাধ্যতামূলক
+B) সাধারণ ডলার চিহ্ন
+C) jQuery
+D) error
+Answer: B
+
+15. Request বেশি হলে Apps Script-এ কী ঝুঁকি?
+A) quota শেষ হওয়া
+B) ফন্ট বদল
+C) HTML মুছে যাওয়া
+D) কিছুই না
+Answer: A
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

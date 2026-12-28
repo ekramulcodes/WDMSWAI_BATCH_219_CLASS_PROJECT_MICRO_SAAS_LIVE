@@ -1,0 +1,116 @@
+Title: Class 22: Outbound Webhooks & Zapier / Make / Slack Integrations — MCQ Quiz
+Description: Outbound webhook দিয়ে client.created ও invoice.paid event অন্য সার্ভিসে পাঠানো।
+Total Questions: 15
+
+1. Webhook কী?
+A) browser plugin
+B) CSS effect
+C) ঘটনা ঘটলে URL-এ স্বয়ংক্রিয় HTTP request
+D) database index
+Answer: C
+
+2. Outbound মানে?
+A) বাইরে থেকে আসে
+B) আমাদের অ্যাপ থেকে বাইরে যায়
+C) অ্যাপ বন্ধ
+D) local only
+Answer: B
+
+3. আমাদের দুটি event কোনটি?
+A) client.created ও invoice.paid
+B) user.deleted ও page.view
+C) login.failed ও build.done
+D) sheet.open ও sheet.close
+Answer: A
+
+4. Payload-এ কী কী থাকে?
+A) html, css
+B) user, password
+C) port, host
+D) event, timestamp, data
+Answer: D
+
+5. Webhook URL কোথায় সংরক্ষিত?
+A) Users tab
+B) index.html
+C) .env.example
+D) Webhooks tab
+Answer: D
+
+6. কোন workspace-এর webhook চলবে কীভাবে ঠিক হয়?
+A) সবারটা চলে
+B) random
+C) workspaceId মিলিয়ে
+D) email domain দিয়ে
+Answer: C
+
+7. পরীক্ষার জন্য সহজ tool?
+A) Photoshop
+B) webhook.site
+C) Excel chart
+D) Figma
+Answer: B
+
+8. `muteHttpExceptions: true` কী করে?
+A) error status-এ exception ছোড়ে না
+B) request পাঠায় না
+C) সব error ঠিক করে
+D) key লুকায়
+Answer: A
+
+9. client.created কোন function থেকে trigger?
+A) addClient
+B) handleLogin
+C) getStats
+D) updatePlan
+Answer: A
+
+10. invoice.paid কোন function থেকে?
+A) addInvoice
+B) getStats
+C) saveWebhook
+D) markInvoicePaid
+Answer: D
+
+11. API আর webhook-এর পার্থক্য?
+A) কোনো পার্থক্য নেই
+B) webhook শুধু GET
+C) API-তে আমরা চাই, webhook-এ ঘটনা ঘটলে পাঠানো হয়
+D) API শুধু email
+Answer: C
+
+12. Zapier/Make কী কাজে?
+A) React compile
+B) webhook দিয়ে অন্য অ্যাপে automation
+C) font design
+D) DNS
+Answer: B
+
+13. public webhook.site-এ কী পাঠাবে না?
+A) test নাম
+B) আসল customer ডাটা
+C) নকল amount
+D) demo event
+Answer: B
+
+14. `rows.forEach((row, idx)` -এ `idx > 0` কেন?
+A) header বাদ দিতে
+B) প্রথম webhook রাখতে না পারতে
+C) loop থামাতে
+D) sort করতে
+Answer: A
+
+15. Webhook পাঠানো হয় কোন method-এ?
+A) GET
+B) DELETE
+C) HEAD
+D) POST
+Answer: D
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

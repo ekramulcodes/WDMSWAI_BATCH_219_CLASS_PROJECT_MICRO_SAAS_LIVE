@@ -1,0 +1,116 @@
+Title: Class 04: Flexbox Navigation & Responsive Grid Layouts — MCQ Quiz
+Description: Flexbox দিয়ে navigation এবং responsive Grid দিয়ে features ও pricing সাজানো।
+Total Questions: 15
+
+1. Flexbox মূলত কয় মাত্রায় সাজায়?
+A) এক মাত্রা
+B) দুই মাত্রা
+C) তিন মাত্রা
+D) শূন্য
+Answer: A
+
+2. Grid কীসের জন্য বেশি উপযুক্ত?
+A) শুধু লেখার রং
+B) শুধু একটি লাইন
+C) database query
+D) সারি ও কলাম দুটোই
+Answer: D
+
+3. `justify-between` কী করে?
+A) সব মাঝখানে জড়ো করে
+B) উল্টো সাজায়
+C) item-গুলো দুই প্রান্তে ছড়িয়ে দেয়
+D) লুকায়
+Answer: C
+
+4. `flex`-এ `items-center` সাধারণত কোন দিকে align করে?
+A) শুধু অনুভূমিকে
+B) cross axis (উল্লম্বে মাঝে)
+C) পেজের নিচে
+D) কোনো দিকে নয়
+Answer: B
+
+5. `grid md:grid-cols-3` মোবাইলে কয় কলাম?
+A) ৩
+B) ১
+C) ২
+D) ০
+Answer: B
+
+6. Tailwind কোন পদ্ধতি অনুসরণ করে?
+A) mobile-first
+B) desktop-only
+C) print-first
+D) tablet-only
+Answer: A
+
+7. `gap-6` কী দেয়?
+A) বাইরের border
+B) ৬টি কলাম
+C) ৬px ফন্ট
+D) item-গুলোর মাঝে ফাঁক
+Answer: D
+
+8. `md` breakpoint ডিফল্টে কত?
+A) 320px
+B) 1920px
+C) 768px
+D) 100px
+Answer: C
+
+9. `lg:col-span-2` কী করে?
+A) ২টি নতুন grid বানায়
+B) ২ সারি লুকায়
+C) lg স্ক্রিনে ২ কলাম জুড়ে থাকে
+D) ২ গুণ ফন্ট
+Answer: C
+
+10. `grid-cols-3` মানে কী?
+A) তিনটি সারি
+B) তিনটি সমান কলাম
+C) তিন pixel
+D) তৃতীয় item
+Answer: B
+
+11. Navbar-এ সাধারণত কোনটি সুবিধাজনক?
+A) flex
+B) table
+C) float
+D) br
+Answer: A
+
+12. Responsive পরীক্ষা করতে DevTools-এ কী ব্যবহার করবে?
+A) network tab
+B) console.log
+C) sources breakpoint
+D) device toolbar
+Answer: D
+
+13. `h-16` কী নির্ধারণ করে?
+A) প্রস্থ
+B) heading level
+C) লুকানো
+D) উচ্চতা
+Answer: D
+
+14. `mb-20` কী?
+A) ওপরের padding
+B) বাম border
+C) নিচের margin
+D) font weight
+Answer: C
+
+15. তিনটি pricing card পাশাপাশি রাখতে কোনটি সবচেয়ে সহজ?
+A) অনেক <br>
+B) grid
+C) spaces
+D) <center>
+Answer: B
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

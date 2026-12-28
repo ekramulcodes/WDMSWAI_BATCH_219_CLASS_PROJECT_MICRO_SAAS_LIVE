@@ -1,0 +1,14 @@
+Title: Class 25: Production Build, Deployment & Micro-SaaS Capstone Defense — Assignment
+Description: Production deploy, documentation, সম্পূর্ণ প্রজেক্টের পর্যালোচনা ও final defense।
+
+1. Final Capstone Defense
+Class: 25
+Description: নিজের niche অনুযায়ী ClientFlow Pro deploy করো, README লেখো, ৫ মিনিটের demo video বানাও এবং viva-র জন্য প্রস্তুত হও।
+Submit: Live URL + GitHub repo + video
+Marks: 100
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

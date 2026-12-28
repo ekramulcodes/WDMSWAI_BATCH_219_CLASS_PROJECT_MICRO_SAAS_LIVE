@@ -1,0 +1,116 @@
+Title: Class 10: Asynchronous Fetch & Centralized API Wrapper (api.js) — MCQ Quiz
+Description: async/await ও fetch দিয়ে কেন্দ্রীয় API wrapper (api.js) এবং CORS সমস্যা এড়ানো।
+Total Questions: 15
+
+1. `fetch()` কী ফেরত দেয়?
+A) String
+B) Array
+C) Promise
+D) Boolean
+Answer: C
+
+2. `await` কোথায় সাধারণত ব্যবহার হয়?
+A) CSS-এ
+B) async function বা module-এ
+C) HTML tag-এ
+D) .env-এ
+Answer: B
+
+3. নতুন ডাটা পাঠাতে কোন method?
+A) POST
+B) HEAD
+C) OPTIONS
+D) TRACE
+Answer: A
+
+4. `JSON.stringify` কী করে?
+A) string-কে object বানায়
+B) ডাটা মুছে
+C) encrypt করে
+D) object-কে JSON string বানায়
+Answer: D
+
+5. `response.json()` কী করে?
+A) JSON ফাইল বানায়
+B) request পাঠায়
+C) header বদলায়
+D) response body parse করে object দেয়
+Answer: D
+
+6. `Content-Type: text/plain` ব্যবহারের কারণ?
+A) ডাটা ছোট করা
+B) password লুকানো
+C) CORS preflight এড়ানো
+D) CSS লোড
+Answer: C
+
+7. CORS preflight কোন method-এ হয়?
+A) GET
+B) OPTIONS
+C) PUT
+D) DELETE
+Answer: B
+
+8. `throw new Error()` করলে কী হয়?
+A) caller-এর catch-এ যায়
+B) চুপচাপ চলতে থাকে
+C) পেজ reload হয়
+D) ডাটা save হয়
+Answer: A
+
+9. `payload = {}` কী?
+A) default parameter
+B) global variable
+C) CSS class
+D) import
+Answer: A
+
+10. API wrapper-এর মূল সুবিধা?
+A) কোড বেশি হয়
+B) internet লাগে না
+C) database লাগে না
+D) request logic এক জায়গায়
+Answer: D
+
+11. আমাদের request body-তে কী কী যায়?
+A) html, css, js
+B) name, age
+C) action, token, payload
+D) url, port
+Answer: C
+
+12. `if (!data.success)` কী যাচাই করে?
+A) internet speed
+B) server ব্যর্থতা জানিয়েছে কি না
+C) browser version
+D) screen size
+Answer: B
+
+13. Endpoint মানে কী?
+A) ফাইলের শেষ লাইন
+B) request পাঠানোর URL
+C) CSS breakpoint
+D) database cell
+Answer: B
+
+14. fetch কি HTTP 500 হলে নিজে থেকে reject করে?
+A) না
+B) হ্যাঁ
+C) শুধু POST-এ
+D) শুধু Chrome-এ
+Answer: A
+
+15. webhook.site-এ কী ধরনের ডাটা পাঠাবে?
+A) আসল password
+B) API key
+C) customer-এর তথ্য
+D) শুধু নকল test ডাটা
+Answer: D
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

@@ -1,0 +1,116 @@
+Title: Class 19: Google Apps Script REST Action Dispatcher (doPost) — MCQ Quiz
+Description: Apps Script doPost দিয়ে API router, Web App deploy ও frontend সংযোগ।
+Total Questions: 15
+
+1. Apps Script web app-এ POST request কোন function ধরে?
+A) doGet
+B) onOpen
+C) main
+D) doPost
+Answer: D
+
+2. Request body কোথায় থাকে?
+A) e.url
+B) window.body
+C) e.postData.contents
+D) req.query only
+Answer: C
+
+3. `switch (action)` কী করে?
+A) database বদলায়
+B) action অনুযায়ী handler বাছে
+C) CSS switch
+D) role বদলায়
+Answer: B
+
+4. অচেনা action হলে?
+A) success false ও "Unknown action"
+B) সব মুছে
+C) login হয়
+D) কিছুই ফেরত দেয় না
+Answer: A
+
+5. Deploy-এর ধরন কী?
+A) Web app
+B) Add-on
+C) Library
+D) Macro
+Answer: A
+
+6. "Who has access" কী দিতে হবে?
+A) Only myself
+B) Nobody
+C) Admin only
+D) Anyone
+Answer: D
+
+7. Code বদলানোর পর web app আপডেট করতে?
+A) শুধু browser refresh
+B) npm install
+C) New version deploy
+D) Sheet rename
+Answer: C
+
+8. Web app URL-এর শেষে সাধারণত কী থাকে?
+A) .html
+B) /exec
+C) .gs
+D) /admin
+Answer: B
+
+9. URL কোথায় রাখবে?
+A) index.css
+B) frontend/.env
+C) Sheet-এর notes
+D) package.json-এর name
+Answer: B
+
+10. `markInvoicePaid`-এ কলাম ৫ কী?
+A) status
+B) amount
+C) clientName
+D) id
+Answer: A
+
+11. `getRange(i + 1, 5)` এ `+1` কেন?
+A) কলাম যোগ করতে
+B) header মুছতে
+C) random
+D) Sheet-এর সারি ১ থেকে গোনা হয়
+Answer: D
+
+12. `ADD_INVOICE` কোন function চালায়?
+A) addClient
+B) getStats
+C) addInvoice
+D) updatePlan
+Answer: C
+
+13. Backend-এ try/catch কেন?
+A) গতি বাড়াতে
+B) CORS বন্ধ করতে
+C) error-ও JSON হিসেবে ফেরত দিতে
+D) login বাদ দিতে
+Answer: C
+
+14. Frontend-এ action-এর নামে বানান ভুল হলে?
+A) নিজে ঠিক হবে
+B) Unknown action error
+C) CSS ভাঙবে
+D) সব success
+Answer: B
+
+15. বর্তমান Code.gs কি token যাচাই করে?
+A) না
+B) হ্যাঁ, প্রতিবার
+C) শুধু LOGIN-এ
+D) শুধু AI-তে
+Answer: A
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

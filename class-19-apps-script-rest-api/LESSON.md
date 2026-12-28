@@ -1,0 +1,135 @@
+# Class 19: Google Apps Script REST Action Dispatcher (`doPost`)
+
+| | |
+|---|---|
+| **Module** | ClientFlow Pro Micro-SaaS Capstone |
+| **Start from** | `class-18-sheets-multitenant-db/project` |
+| **End result** | `class-19-apps-script-rest-api/project` |
+| **Time plan** | 20 min concept · 65 min live coding · 15 min Q&A & git commit |
+
+---
+
+## 🎯 এই ক্লাসে কী শিখবে
+`doPost` দিয়ে REST-এর মতো action router, deploy, frontend সংযোগ।
+
+## 🧰 ক্লাসের আগে মেন্টরের সেটআপ
+1. পুরো `backend/Code.gs` editor-এ paste করো ও Save।
+2. **Deploy → New deployment → Web app**: Execute as **Me**, Who has access **Anyone**।
+3. `/exec` URL কপি → `frontend/.env`:
+```bash
+VITE_GAS_WEB_APP_URL=https://script.google.com/macros/s/XXXX/exec
+```
+4. `npm run dev` আবার চালু করো (env বদলালে restart লাগে)।
+5. `services/api.js`-এর stub মুছে ক্লাস ১০-এর আসল কোড বসাও।
+6. ⚠️ Code বদলালে **Manage deployments → Edit → New version**, না হলে পুরোনো কোড চলবে।
+
+## 💻 কোড
+#### 📄 `backend/Code.gs` (ফাইলের লাইন 4–36)
+
+```js
+function doPost(e) {
+  try {
+    const req = JSON.parse(e.postData.contents);
+    const { action, payload } = req;
+
+    switch (action) {
+      case "LOGIN":
+        return jsonResponse(handleLogin(payload));
+      case "GET_STATS":
+        return jsonResponse(getStats(payload.workspaceId));
+      case "GET_CLIENTS":
+        return jsonResponse({ success: true, clients: getRowsByWorkspace("Clients", payload.workspaceId) });
+      case "ADD_CLIENT":
+        return jsonResponse(addClient(payload));
+      case "AI_FOLLOWUP":
+        return jsonResponse(generateAiFollowup(payload.client));
+      case "GET_INVOICES":
+        return jsonResponse({ success: true, invoices: getRowsByWorkspace("Invoices", payload.workspaceId) });
+      case "ADD_INVOICE":
+        return jsonResponse(addInvoice(payload));
+      case "MARK_INVOICE_PAID":
+        return jsonResponse(markInvoicePaid(payload.id));
+      case "UPDATE_PLAN":
+        return jsonResponse(updatePlan(payload));
+      case "SAVE_WEBHOOK":
+        return jsonResponse(saveWebhook(payload));
+      default:
+        return jsonResponse({ success: false, message: "Unknown action" });
+    }
+  } catch (err) {
+    return jsonResponse({ success: false, message: err.toString() });
+  }
+}
+```
+
+**লাইন বাই লাইন ব্যাখ্যা:**
+
+- **লাইন 4** `function doPost(e) {` — Web app-এ POST এলে Google এই function চালায়।
+- **লাইন 5** `try {` — try।
+- **লাইন 6** `const req = JSON.parse(e.postData.contents);` — Body-র text থেকে JSON।
+- **লাইন 7** `const { action, payload } = req;` — `action` ও `payload` আলাদা (`token` আসে কিন্তু ব্যবহার হয় না)।
+- **লাইন 9** `switch (action) {` — Action অনুযায়ী শাখা।
+- **লাইন 10–11** `case "LOGIN":` … — Login।
+- **লাইন 12–13** `case "GET_STATS":` … — Dashboard stats।
+- **লাইন 14–15** `case "GET_CLIENTS":` … — Client তালিকা।
+- **লাইন 16–17** `case "ADD_CLIENT":` … — Client যোগ।
+- **লাইন 18–19** `case "AI_FOLLOWUP":` … — AI (ক্লাস ২১)।
+- **লাইন 20–21** `case "GET_INVOICES":` … — Invoice তালিকা।
+- **লাইন 22–23** `case "ADD_INVOICE":` … — Invoice যোগ।
+- **লাইন 24–25** `case "MARK_INVOICE_PAID":` … — Paid করা।
+- **লাইন 26–27** `case "UPDATE_PLAN":` … — প্ল্যান বদল (ক্লাস ২৪)।
+- **লাইন 28–29** `case "SAVE_WEBHOOK":` … — Webhook save (ক্লাস ২২)।
+- **লাইন 30–31** `default:` … — অচেনা action।
+- **লাইন 33–34** `} catch (err) {` … — যেকোনো error JSON হিসেবে ফেরত।
+
+*(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
+
+#### 📄 `backend/Code.gs` (ফাইলের লাইন 88–99)
+
+```js
+function markInvoicePaid(id) {
+  const sheet = SS.getSheetByName("Invoices");
+  const data = sheet.getDataRange().getValues();
+  for (let i = 1; i < data.length; i++) {
+    if (data[i][0] === id) {
+      sheet.getRange(i + 1, 5).setValue("Paid");
+      triggerWebhook(data[i][1], "invoice.paid", { id, clientName: data[i][2], amount: data[i][3] });
+      return { success: true };
+    }
+  }
+  return { success: false, message: "Invoice not found" };
+}
+```
+
+**লাইন বাই লাইন ব্যাখ্যা:**
+
+- **লাইন 88** `function markInvoicePaid(id) {` — Invoice Paid করা।
+- **লাইন 89–90** `const sheet = SS.getSheetByName("Invoices");` … — সব সারি।
+- **লাইন 91** `for (let i = 1; i < data.length; i++) {` — header বাদ দিয়ে loop।
+- **লাইন 92** `if (data[i][0] === id) {` — id মিলছে?
+- **লাইন 93** `sheet.getRange(i + 1, 5).setValue("Paid");` — Sheet-এর সারি ১ থেকে গোনা, তাই `i + 1`; কলাম ৫ = status।
+- **লাইন 94** `triggerWebhook(data[i][1], "invoice.paid", { id, clientName: data[i][2], amount: data[i][3] });` — Webhook।
+- **লাইন 95** `return { success: true };` — সফল।
+- **লাইন 98** `return { success: false, message: "Invoice not found" };` — না পেলে।
+
+*(খালি লাইন আর শুধু closing tag / bracket লাইনগুলো আগের ব্লক বন্ধ করে।)*
+
+## ⚙️ কিভাবে কাজ করে
+React → `fetch POST` → `doPost` → `switch` → Sheet → JSON → React।
+
+## ⭐ ফাইনাল প্রজেক্টের জন্য গুরুত্বপূর্ণ
+Action-এর নাম frontend ও backend-এ অক্ষরে অক্ষরে মিলতে হবে।
+
+---
+
+## 📝 কুইজ ও অ্যাসাইনমেন্ট
+
+- কুইজ (15টি MCQ): [MCQ-QUIZ.txt](MCQ-QUIZ.txt)
+- অ্যাসাইনমেন্ট: [ASSIGNMENT.txt](ASSIGNMENT.txt)
+
+## ✅ ক্লাস শেষে Git commit
+
+```bash
+git add .
+git commit -m "feat(class-19-apps-script-rest-api): complete lesson milestone"
+```

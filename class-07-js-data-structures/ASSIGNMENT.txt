@@ -1,0 +1,14 @@
+Title: Class 07: ES6 Data Structures & Dynamic Pricing/CRM Rendering — Assignment
+Description: JavaScript array, object ও function দিয়ে প্ল্যানের তালিকা, client search এবং paid revenue হিসাব।
+
+1. Invoice Helper Functions
+Class: 7
+Description: getUnpaidTotal(invoices) ও getClientsByStatus(clients, status) function লেখো এবং Console-এ পরীক্ষা করো।
+Submit: JS ফাইল + Console screenshot
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

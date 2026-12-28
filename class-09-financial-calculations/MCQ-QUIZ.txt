@@ -1,0 +1,116 @@
+Title: Class 09: Dynamic Financial Calculations & KPI Aggregations — MCQ Quiz
+Description: filter ও reduce দিয়ে Total Clients, Open Leads, Paid Revenue ও conversion rate হিসাব।
+Total Questions: 15
+
+1. Paid Revenue হিসাবে কোন invoice ধরা হয়?
+A) সব invoice
+B) status "Paid"
+C) Unpaid
+D) আজকের গুলো
+Answer: B
+
+2. Open Leads বলতে কী গোনা হয়?
+A) status "Lead" client
+B) সব client
+C) Active Client
+D) invoice
+Answer: A
+
+3. Total Clients কীভাবে পাওয়া যায়?
+A) clients.sum
+B) clients.total()
+C) clients[0]
+D) clients.length
+Answer: D
+
+4. যোগফল বের করতে সবচেয়ে উপযুক্ত?
+A) includes
+B) trim
+C) reduce
+D) push
+Answer: C
+
+5. `[500, 200].reduce((s, n) => s + n, 0)` = ?
+A) 500
+B) 0
+C) 700
+D) "500200"
+Answer: C
+
+6. `"500" + "200"` এর ফল কী?
+A) 700
+B) "500200"
+C) NaN
+D) error
+Answer: B
+
+7. তাই amount যোগের আগে কী দরকার?
+A) Number()
+B) String()
+C) Boolean()
+D) Date()
+Answer: A
+
+8. Conversion rate-এ ০ দিয়ে ভাগ আটকাতে কী করা হলো?
+A) সবসময় ১০০
+B) try ছাড়া ভাগ
+C) অ্যাপ বন্ধ
+D) clients.length থাকলে তবেই ভাগ
+Answer: D
+
+9. `Math.round(66.7)` = ?
+A) 66
+B) 66.7
+C) 70
+D) 67
+Answer: D
+
+10. KPI মানে কী?
+A) Key Program Interface
+B) Known Public Input
+C) Key Performance Indicator
+D) Kernel Process ID
+Answer: C
+
+11. `{ totalClients: clients.length, activeLeads }`-এ activeLeads কী?
+A) syntax error
+B) shorthand property
+C) function
+D) array
+Answer: B
+
+12. Stats হিসাব ফাইনাল অ্যাপে কোথায় হয়?
+A) Code.gs-এর getStats
+B) index.css
+C) vite.config.js
+D) Navbar.jsx
+Answer: A
+
+13. filter-এর পর কিছু না মিললে কী পাওয়া যায়?
+A) খালি array
+B) null
+C) error
+D) 0
+Answer: A
+
+14. খালি array-তে reduce শুরুর মান 0 থাকলে ফল?
+A) error
+B) undefined
+C) null
+D) 0
+Answer: D
+
+15. Frontend ও backend-এর stats key না মিললে কী হবে?
+A) নিজে ঠিক হবে
+B) CSS ভেঙে যাবে
+C) Dashboard-এ মান দেখাবে না
+D) Git বন্ধ হবে
+Answer: C
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

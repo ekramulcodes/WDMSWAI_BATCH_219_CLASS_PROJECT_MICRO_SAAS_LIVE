@@ -1,0 +1,116 @@
+Title: Class 21: AI-Powered B2B Lead Follow-Up Generator (Gemini 2.5 Flash) — MCQ Quiz
+Description: Apps Script থেকে Gemini API দিয়ে client follow-up email draft তৈরি।
+Total Questions: 15
+
+1. কোন AI API ব্যবহার করেছি?
+A) Stripe
+B) Gemini
+C) Twilio
+D) Maps
+Answer: B
+
+2. API call কোথা থেকে হয়?
+A) Apps Script server থেকে
+B) React browser থেকে
+C) CSS থেকে
+D) Sheet cell থেকে
+Answer: A
+
+3. কেন server থেকে?
+A) CSS-এর জন্য
+B) ছবি দেখাতে
+C) offline চলতে
+D) API key গোপন রাখতে
+Answer: D
+
+4. Key কোথায় রাখা হয়?
+A) index.html
+B) VITE_ variable
+C) Script Properties
+D) GitHub README
+Answer: C
+
+5. Server থেকে HTTP request করতে Apps Script-এ কী?
+A) window.fetch
+B) axios.browser
+C) UrlFetchApp.fetch
+D) SpreadsheetApp.fetch
+Answer: C
+
+6. Prompt কী?
+A) error message
+B) model-কে দেওয়া নির্দেশ
+C) database key
+D) route
+Answer: B
+
+7. Prompt-এ client-এর তথ্য বসানো হয় কী দিয়ে?
+A) template literal
+B) CSS variable
+C) regex only
+D) SQL
+Answer: A
+
+8. উত্তরের লেখা কোথায় থাকে?
+A) data.reply.html
+B) result.message[5]
+C) response.url
+D) candidates[0].content.parts[0].text
+Answer: D
+
+9. Model 404 / no longer available দিলে কী করবে?
+A) কোড মুছে ফেলো
+B) key publish করো
+C) CSS বদলাও
+D) docs দেখে বর্তমান model নাম দাও
+Answer: D
+
+10. AI-এর draft পাঠানোর আগে কী করা উচিত?
+A) অন্ধভাবে পাঠানো
+B) database মুছা
+C) মানুষ পড়ে যাচাই করবে
+D) password যোগ
+Answer: C
+
+11. Clipboard-এ কপি করতে?
+A) document.save
+B) navigator.clipboard.writeText
+C) localStorage.copy
+D) window.paste
+Answer: B
+
+12. `whitespace-pre-line` কী করে?
+A) line break বজায় রাখে
+B) লেখা লুকায়
+C) বড় হাতের করে
+D) space সব মুছে line এক করে
+Answer: A
+
+13. `{aiDraft && (...)}` কখন box দেখায়?
+A) draft থাকলে
+B) সবসময়
+C) draft না থাকলে
+D) logout-এ
+Answer: A
+
+14. API key স্ক্রিন শেয়ারে দেখা গেলে?
+A) কিছু করতে হবে না
+B) README-তে লেখো
+C) ব্রাউজার বদলাও
+D) সাথে সাথে revoke করে নতুন বানাও
+Answer: D
+
+15. Frontend AI-এর জন্য কোন action পাঠায়?
+A) GEMINI_KEY
+B) GET_AI_TOKEN
+C) AI_FOLLOWUP
+D) SAVE_AI
+Answer: C
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

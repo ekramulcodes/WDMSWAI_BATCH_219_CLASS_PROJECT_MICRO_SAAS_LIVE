@@ -1,0 +1,116 @@
+Title: Class 01: Semantic HTML5 & SaaS Landing Page Skeleton — MCQ Quiz
+Description: Semantic HTML5 দিয়ে ClientFlow Pro-র landing page-এর কাঠামো বানানো হয়েছে: header, nav, hero, features, pricing ও footer।
+Total Questions: 15
+
+1. `<!DOCTYPE html>` কী বোঝায়?
+A) পেজের শিরোনাম
+B) ডকুমেন্টটি HTML5
+C) CSS ফাইলের লিংক
+D) JavaScript চালু করা
+Answer: B
+
+2. পেজের মূল কনটেন্ট কোন tag-এ থাকে?
+A) <main>
+B) <head>
+C) <meta>
+D) <link>
+Answer: A
+
+3. একটি পেজে প্রধান শিরোনাম হিসেবে কোনটি একবার ব্যবহার করা উচিত?
+A) <h6>
+B) <title>
+C) <header>
+D) <h1>
+Answer: D
+
+4. <head> অংশের কনটেন্ট সম্পর্কে কোনটি সঠিক?
+A) সবই স্ক্রিনে দেখা যায়
+B) শুধু ছবি থাকে
+C) পেজের তথ্য থাকে, স্ক্রিনে দেখা যায় না
+D) footer থাকে
+Answer: C
+
+5. মোবাইল responsive-এর জন্য কোন meta দরকার?
+A) description
+B) charset
+C) viewport
+D) author
+Answer: C
+
+6. `charset="UTF-8"` কেন দেওয়া হয়?
+A) পেজ দ্রুত করতে
+B) বিশেষ চিহ্ন ও বাংলা ঠিকভাবে দেখাতে
+C) পেজ encrypt করতে
+D) SEO শিরোনাম দিতে
+Answer: B
+
+7. Navigation মেনুর semantic tag কোনটি?
+A) <nav>
+B) <menuitem>
+C) <div>
+D) <span>
+Answer: A
+
+8. `href="#pricing"` ক্লিক করলে কী হয়?
+A) pricing.html খোলে
+B) পেজ reload হয়
+C) নতুন tab খোলে
+D) একই পেজের id="pricing" অংশে যায়
+Answer: D
+
+9. `&copy;` কী দেখায়?
+A) & চিহ্ন
+B) copy button
+C) কিছুই না
+D) © চিহ্ন
+Answer: D
+
+10. স্বতন্ত্র feature card-এর জন্য উপযুক্ত tag কোনটি?
+A) <br>
+B) <meta>
+C) <article>
+D) <title>
+Answer: C
+
+11. `lang="en"` কার কাজে লাগে?
+A) শুধু database
+B) screen reader ও search engine
+C) Git
+D) server firewall
+Answer: B
+
+12. `aria-label` কেন ব্যবহার হয়?
+A) screen reader-কে element-এর নাম জানাতে
+B) রং বদলাতে
+C) ফন্ট লোড করতে
+D) animation দিতে
+Answer: A
+
+13. ব্রাউজার ট্যাবের ছোট আইকনকে কী বলে?
+A) favicon
+B) thumbnail
+C) banner
+D) avatar
+Answer: A
+
+14. অবিন্যস্ত (bullet) তালিকার tag কোনটি?
+A) <ol>
+B) <li>
+C) <dl>
+D) <ul>
+Answer: D
+
+15. ClientFlow Pro-র Free প্ল্যানে কয়টি client রাখা যায়?
+A) ১টি
+B) ১০টি
+C) ৫টি
+D) সীমাহীন
+Answer: C
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

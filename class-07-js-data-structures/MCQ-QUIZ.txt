@@ -1,0 +1,116 @@
+Title: Class 07: ES6 Data Structures & Dynamic Pricing/CRM Rendering — MCQ Quiz
+Description: JavaScript array, object ও function দিয়ে প্ল্যানের তালিকা, client search এবং paid revenue হিসাব।
+Total Questions: 15
+
+1. `export const PLANS = [...]`-এ PLANS কী?
+A) string
+B) number
+C) boolean
+D) array
+Answer: D
+
+2. Object-এর মান পড়া হয় কীভাবে?
+A) plan->price
+B) plan:price
+C) plan.price
+D) price(plan)
+Answer: C
+
+3. `Infinity` এখানে কী বোঝায়?
+A) শূন্য client
+B) সীমাহীন client
+C) error
+D) অজানা নাম
+Answer: B
+
+4. `filter` কী ফেরত দেয়?
+A) শর্ত মানা item-এর নতুন array
+B) প্রথম item
+C) true/false
+D) যোগফল
+Answer: A
+
+5. `reduce` সাধারণত কী করে?
+A) array থেকে একটি মান বানায়
+B) array উল্টায়
+C) item মুছে
+D) নতুন file বানায়
+Answer: A
+
+6. `trim()` কী করে?
+A) সব অক্ষর সরায়
+B) বড় হাতের করে
+C) সংখ্যা বানায়
+D) শুরু ও শেষের space সরায়
+Answer: D
+
+7. `includes()` কী ফেরত দেয়?
+A) index সবসময়
+B) নতুন array
+C) true বা false
+D) object
+Answer: C
+
+8. `Number("200")` এর ফল?
+A) "200" string
+B) 200 সংখ্যা
+C) NaN
+D) undefined
+Answer: B
+
+9. `inv.amount || 0` কখন 0 দেয়?
+A) সবসময়
+B) amount falsy হলে
+C) amount বড় হলে
+D) কখনো না
+Answer: B
+
+10. অন্য ফাইলে function ব্যবহার করতে কী লাগে?
+A) export ও import
+B) copy ও paste বাধ্যতামূলক
+C) print
+D) alert
+Answer: A
+
+11. `(c) => c.status` কী?
+A) class
+B) loop
+C) comment
+D) arrow function
+Answer: D
+
+12. `===` আর `==` এর পার্থক্য কী?
+A) কোনো পার্থক্য নেই
+B) == বেশি কঠোর
+C) === type সহ তুলনা করে
+D) === assign করে
+Answer: C
+
+13. মূল array না বদলে নতুন ফল দেয় এমন function-কে কী বলে?
+A) broken function
+B) global function
+C) pure function
+D) dead code
+Answer: C
+
+14. `reduce((sum, inv) => sum + inv.amount, 0)`-এর শেষের 0 কী?
+A) index
+B) শুরুর মান
+C) সর্বোচ্চ মান
+D) error code
+Answer: B
+
+15. `//` দিয়ে শুরু লাইন কী?
+A) comment
+B) import
+C) variable
+D) URL request
+Answer: A
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

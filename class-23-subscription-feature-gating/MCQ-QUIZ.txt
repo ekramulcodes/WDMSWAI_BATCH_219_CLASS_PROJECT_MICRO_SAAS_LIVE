@@ -1,0 +1,116 @@
+Title: Class 23: Multi-User SaaS Quotas & Subscription Feature Gating — MCQ Quiz
+Description: Subscription প্ল্যান অনুযায়ী feature gating এবং Settings/Billing পেজ।
+Total Questions: 15
+
+1. Feature gating মানে?
+A) দরজা design
+B) server gate hardware
+C) CSS grid
+D) প্ল্যান অনুযায়ী feature চালু/বন্ধ
+Answer: D
+
+2. Free প্ল্যানে ৬ষ্ঠ client যোগ করলে?
+A) যোগ হয়
+B) account মুছে
+C) আটকে upgrade বার্তা
+D) অ্যাপ বন্ধ
+Answer: C
+
+3. সঠিক শর্ত কোনটি?
+A) user.plan = "free" || 5
+B) user.plan === "free" && clients.length >= 5
+C) clients > free
+D) plan.length === 5
+Answer: B
+
+4. AI Draft কোন প্ল্যানে?
+A) Pro ও Business
+B) শুধু Free
+C) সবাই
+D) কেউ না
+Answer: A
+
+5. `&&` মানে?
+A) দুই শর্তই সত্য
+B) যেকোনো একটি
+C) উল্টো
+D) যোগ
+Answer: A
+
+6. প্ল্যানের তিনটি মান?
+A) basic, gold, vip
+B) lead, paid, unpaid
+C) admin, owner, member
+D) free, pro, business
+Answer: D
+
+7. বর্তমান প্ল্যানের button কোন class পায়?
+A) btn-outline
+B) btn-disabled-hidden
+C) btn-primary
+D) alert
+Answer: C
+
+8. Webhook input-এর type?
+A) email
+B) url
+C) number
+D) date
+Answer: B
+
+9. `/billing` কারা দেখতে পারে?
+A) সবাই
+B) admin ও agency_owner
+C) team_member শুধু
+D) visitor
+Answer: B
+
+10. শুধু frontend gating-এর দুর্বলতা?
+A) সরাসরি API call করে পাশ কাটানো যায়
+B) দেখতে খারাপ
+C) React চলে না
+D) কোনো দুর্বলতা নেই
+Answer: A
+
+11. সঠিক সমাধান?
+A) CSS দিয়ে লুকানো
+B) localStorage encrypt-ই যথেষ্ট
+C) font বদল
+D) server-এও প্ল্যান যাচাই
+Answer: D
+
+12. Gating-এর business উদ্দেশ্য?
+A) user তাড়ানো
+B) bug বানানো
+C) upgrade-এ উৎসাহ ও খরচ নিয়ন্ত্রণ
+D) SEO
+Answer: C
+
+13. `["free","pro","business"].map` কী বানায়?
+A) তিনটি পেজ
+B) তিনটি sheet
+C) তিনটি button
+D) তিনজন user
+Answer: C
+
+14. `plan.toUpperCase()` "pro" থেকে?
+A) "Pro"
+B) "PRO"
+C) "pro"
+D) error
+Answer: B
+
+15. Usage limit-এর উদাহরণ কোনটি?
+A) client সংখ্যা সীমা
+B) ফন্টের রং
+C) ফাইলের নাম
+D) route path
+Answer: A
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

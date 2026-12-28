@@ -1,0 +1,14 @@
+Title: Class 03: Tailwind CSS Setup, Design Tokens & Typography — Assignment
+Description: Tailwind CSS পরিচিতি: utility class দিয়ে navbar, hero ও pricing card সাজানো, brand color ও font সেটআপ, @apply।
+
+1. Login পেজে Tailwind
+Class: 3
+Description: login.html-কে Tailwind দিয়ে মাঝখানে card আকারে style করো, focus state সহ।
+Submit: login.html + screenshot
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

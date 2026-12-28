@@ -1,0 +1,116 @@
+Title: Class 03: Tailwind CSS Setup, Design Tokens & Typography — MCQ Quiz
+Description: Tailwind CSS পরিচিতি: utility class দিয়ে navbar, hero ও pricing card সাজানো, brand color ও font সেটআপ, @apply।
+Total Questions: 15
+
+1. Tailwind CSS কী ধরনের framework?
+A) component-only JavaScript
+B) backend
+C) database
+D) utility-first
+Answer: D
+
+2. `bg-blue-600` কী করে?
+A) লেখা নীল করে
+B) border নীল করে
+C) background নীল রং দেয়
+D) ছবি বসায়
+Answer: C
+
+3. `md:text-5xl` কখন কাজ করে?
+A) শুধু মোবাইলে
+B) md breakpoint ও তার বড় স্ক্রিনে
+C) শুধু print-এ
+D) সবসময় মোবাইলে
+Answer: B
+
+4. `hover:bg-blue-700` কখন প্রযোজ্য?
+A) মাউস ওপরে নিলে
+B) পেজ লোডে
+C) ক্লিকের পরে সবসময়
+D) স্ক্রল করলে
+Answer: A
+
+5. `max-w-6xl mx-auto` কী করে?
+A) সর্বোচ্চ প্রস্থ সীমিত করে মাঝখানে রাখে
+B) পুরো স্ক্রিন লাল করে
+C) ফন্ট বড় করে
+D) element লুকায়
+Answer: A
+
+6. `sticky top-0` মানে কী?
+A) পেজের নিচে থাকে
+B) অদৃশ্য হয়
+C) ঘুরতে থাকে
+D) স্ক্রল করলেও ওপরে আটকে থাকে
+Answer: D
+
+7. CDN দিয়ে Tailwind ব্যবহার কোথায় উপযুক্ত?
+A) বড় production অ্যাপ
+B) database
+C) শেখা ও prototype
+D) server script
+Answer: C
+
+8. `tailwind.config.js`-এর `content` কী?
+A) পেজের লেখা
+B) কোন ফাইলের class scan হবে
+C) database-এর ডাটা
+D) API URL
+Answer: B
+
+9. নিজের brand color যোগ করা হয় কোথায়?
+A) package.json scripts
+B) theme.extend.colors
+C) index.html title
+D) .gitignore
+Answer: B
+
+10. `@apply` দিয়ে কী করা যায়?
+A) CSS class-এর ভেতরে utility ব্যবহার
+B) API call
+C) npm package ইনস্টল
+D) HTML validate
+Answer: A
+
+11. `devDependencies` কী?
+A) user-এর ডাটা
+B) browser extension
+C) secret key
+D) শুধু development-এ লাগা package
+Answer: D
+
+12. `rounded-full` কী করে?
+A) পুরো প্রস্থ
+B) পুরো উচ্চতা
+C) পুরো গোল কোণা
+D) বড় ফন্ট
+Answer: C
+
+13. `transition` class কেন?
+A) পেজ বদলাতে
+B) ডাটা আনতে
+C) পরিবর্তন মসৃণ করতে
+D) font বদলাতে
+Answer: C
+
+14. এই ক্লাসে CDN থাকায় `brand-600` পেজে কাজ করে না কেন?
+A) brand রং নিষিদ্ধ
+B) CDN আমাদের tailwind.config.js পড়ে না
+C) browser পুরোনো
+D) HTML ভুল
+Answer: B
+
+15. `text-slate-500` কী নিয়ন্ত্রণ করে?
+A) লেখার রং
+B) লেখার আকার
+C) লেখার অবস্থান
+D) ফন্ট পরিবার
+Answer: A
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।

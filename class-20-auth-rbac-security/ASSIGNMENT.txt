@@ -1,0 +1,14 @@
+Title: Class 20: Authentication & Role-Based Access Control (ProtectedRoute.jsx) — Assignment
+Description: Protected route, role-based access control এবং Invoice পেজ।
+
+1. Role পরীক্ষা
+Class: 20
+Description: তিন role-এর user দিয়ে প্রতিটি route পরীক্ষা করে table বানাও এবং লেখো কেন শুধু frontend guard যথেষ্ট নয়।
+Submit: table + ১ অনুচ্ছেদ
+Marks: 10
+
+Student Instructions:
+- কাজটি নিজে করবে; সাহায্য নিলে কী সাহায্য নিয়েছ তা লিখে দাও।
+- কোডের প্রতিটি লাইন ব্যাখ্যা করতে পারতে হবে।
+- API key, password বা আসল মানুষের তথ্য জমা দেবে না।
+- নির্ধারিত সময়ের মধ্যে জমা দাও।

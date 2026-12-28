@@ -1,0 +1,116 @@
+Title: Class 08: Real-Time Search & Multi-Field Pipeline Filtering — MCQ Quiz
+Description: Real-time, case-insensitive search ও pipeline status অনুযায়ী filter।
+Total Questions: 15
+
+1. Case-insensitive search-এর জন্য কী করা হয়?
+A) দুই পাশই toLowerCase()
+B) parseInt()
+C) JSON.parse()
+D) reverse()
+Answer: A
+
+2. `input` event কখন ঘটে?
+A) শুধু submit-এ
+B) পেজ বন্ধে
+C) শুধু blur-এ
+D) প্রতিবার লেখা বদলালে
+Answer: D
+
+3. Dropdown-এর পরিবর্তন ধরতে কোন event?
+A) load
+B) scroll
+C) change
+D) resize
+Answer: C
+
+4. `!status.value || c.status === status.value` মানে কী?
+A) সবসময় খালি
+B) কিছু না বাছলে সব, নাহলে মিল থাকা গুলো
+C) শুধু Lead
+D) error
+Answer: B
+
+5. `textContent` `innerHTML`-এর চেয়ে নিরাপদ কেন?
+A) দ্রুত type করে
+B) HTML হিসেবে চালায় না
+C) CSS যোগ করে
+D) database-এ রাখে
+Answer: B
+
+6. `document.querySelector("#q")` কী খোঁজে?
+A) id="q" element
+B) class="q" element
+C) q tag সবসময়
+D) সব input
+Answer: A
+
+7. পুরোনো তালিকা মুছতে কী করা হলো?
+A) list.delete()
+B) list = 0
+C) clear.list()
+D) list.innerHTML = ""
+Answer: D
+
+8. Pipeline status-এর সঠিক তিনটি মান কোনটি?
+A) New, Old, Done
+B) Paid, Unpaid, Lead
+C) Lead, Proposal Sent, Active Client
+D) Free, Pro, Business
+Answer: C
+
+9. `<script type="module">` কেন?
+A) CSS লিখতে
+B) SEO-র জন্য
+C) import ব্যবহার করতে
+D) image দেখাতে
+Answer: C
+
+10. `forEach` কী করে?
+A) নতুন filtered array দেয়
+B) প্রতি item-এ function চালায়
+C) যোগফল দেয়
+D) sort করে
+Answer: B
+
+11. দুটি filter পরপর লাগানোকে কী বলে?
+A) method chaining
+B) recursion
+C) hoisting
+D) casting
+Answer: A
+
+12. Search খালি থাকলে `includes("")` কী দেয়?
+A) false, কিছুই দেখায় না
+B) error
+C) undefined
+D) true, তাই সব দেখায়
+Answer: D
+
+13. React-এ filtered list আলাদা state না রেখে কী করা হয়েছে?
+A) localStorage-এ রাখা
+B) server-এ পাঠানো
+C) DOM থেকে পড়া
+D) প্রতি render-এ হিসাব
+Answer: D
+
+14. Backtick string-এ variable বসায় কীভাবে?
+A) {{name}}
+B) %name%
+C) ${name}
+D) <name>
+Answer: C
+
+15. `appendChild` কী করে?
+A) element মুছে
+B) element-কে parent-এর ভেতরে যোগ করে
+C) event থামায়
+D) page reload করে
+Answer: B
+
+Student Instructions:
+- সময় ১৫ মিনিট, মোট ১৫ নম্বর (প্রতি প্রশ্নে ১)।
+- প্রতিটি প্রশ্নে একটিই সঠিক উত্তর; ভালো করে পড়ে বেছে নাও।
+- কুইজ চলাকালীন অন্য tab, বই, নোট, মোবাইল বা AI tool ব্যবহার করা যাবে না।
+- কারও সাথে আলোচনা করবে না এবং প্রশ্নের screenshot শেয়ার করবে না।
+- পেজ refresh বা back করবে না; ইন্টারনেট সমস্যা হলে সাথে সাথে mentor-কে জানাও।
+- Submit করার আগে সব উত্তর একবার দেখে নাও।
